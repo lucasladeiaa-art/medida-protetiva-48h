@@ -334,6 +334,8 @@ footer .disc{color:var(--soft);font-size:.95rem;border-top:1px solid var(--line-
 .btn-pass:hover{filter:brightness(1.07);color:#04151c}
 @media (min-width:900px){.btn-pass{order:0}}
 @media (min-width:900px){.nav{width:auto;order:0}}
+.top .btn-top{min-height:2.5rem;padding:.5rem 1rem;font-size:.92rem;white-space:nowrap}
+@media (max-width:560px){.top{gap:.5rem}.top small{display:none}.top .brand{margin-right:auto;letter-spacing:.08em;font-size:.72rem;gap:.45rem}.top .btn-top{padding:.5rem .85rem}}
 </style>
 <script type="application/ld+json" data-seo="1">
 {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Início","item":"https://lucasladeia.com.br/"},{"@type":"ListItem","position":2,"name":"Medida protetiva: primeiras 48 horas","item":"https://lucasladeia.com.br/medida-protetiva-48h/"}]}
@@ -349,6 +351,7 @@ footer .disc{color:var(--soft);font-size:.95rem;border-top:1px solid var(--line-
       Rede de Proteção
     </a>
     <small>Imperatriz-MA</small>
+    <a class="btn primary btn-top" href="https://wa.me/5599981703994?text=Vim%20pelo%20site%2C%20triagem%20de%20medida%20protetiva." data-cta="whatsapp-header" aria-label="Conversar pelo WhatsApp" rel="noopener">Conversar</a>
     <button type="button" class="busca-btn" id="buscaBtn" style="width:2.6rem;height:2.6rem;display:inline-grid;place-items:center;padding:0;flex:none;border-radius:12px" aria-label="Buscar" aria-expanded="false" aria-controls="busca-painel" aria-haspopup="dialog"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg></button>
     <nav class="nav" aria-label="Seções do site"><ul><li><a href="../">Início</a></li><li><a href="../medida-protetiva/">Medida protetiva</a></li><li><a href="../criminal/">Criminal</a></li><li><a href="../cac/">CAC</a></li><li><a href="../familia/">Família</a></li><li><a href="../materiais/">Guias de Proteção</a></li><li><a href="../mundo-em-disputa/">Mundo em Disputa</a></li><li><a href="../artigos/">Artigos</a></li></ul></nav>
   </header>
@@ -537,7 +540,8 @@ footer .disc{color:var(--soft);font-size:.95rem;border-top:1px solid var(--line-
       <p class="kicker"><b>05</b> Triagem</p>
       <h2 id="t-triagem">Três perguntas para a triagem</h2>
       <p class="note measure">As respostas não ficam salvas nesta página. Elas só vão na mensagem, se você decidir enviar. Não precisa contar o caso por escrito.</p>
-      <form id="form-triagem" novalidate>
+      <form id="form-triagem" method="get" action="https://wa.me/5599981703994" novalidate>
+      <input type="hidden" name="text" value="PROTEÇÃO&#10;&#10;Vim pelo site, triagem de medida protetiva. Gostaria de orientação.">
         <fieldset>
           <legend>Quando você foi intimado?</legend>
           <div class="opts">
@@ -567,6 +571,7 @@ footer .disc{color:var(--soft);font-size:.95rem;border-top:1px solid var(--line-
           Enviar respostas
         </button>
         <p class="msg" id="msg" role="status" aria-live="polite"></p>
+        <noscript><p class="privacy">Sem JavaScript, o botão de envio abre a conversa com a palavra-chave da área. Conte a sua situação na própria mensagem.</p></noscript>
         <p class="privacy">Ao enviar, abre uma conversa com a palavra PROTEÇÃO e as suas três respostas. Você revisa a mensagem antes de mandar.</p>
       </form>
     </section>
@@ -583,7 +588,7 @@ footer .disc{color:var(--soft);font-size:.95rem;border-top:1px solid var(--line-
       <a href="https://www.instagram.com/ladeiadvogadosfamilia/" rel="noopener">@ladeiadvogadosfamilia</a>
       <a href="https://www.instagram.com/rededeprotecaoficial/" rel="noopener">@rededeprotecaoficial</a>
     </div>
-    <p class="disc">Este conteúdo é informativo e não substitui a consulta com um advogado. Cada caso depende da leitura da decisão e dos documentos. Texto revisado em 03/11/2026, com base na Lei 11.340/2006 e suas alterações.<br>Se você estiver passando por um sofrimento muito grande, o CVV atende 24 horas pelo telefone 188.</p>
+    <p class="disc">Conteúdo informativo, em conformidade com o Provimento CFOAB 205/2021 e o Código de Ética e Disciplina da OAB. Não substitui consulta jurídica e não é oferta de serviços.<br>Este conteúdo é informativo e não substitui a consulta com um advogado. Cada caso depende da leitura da decisão e dos documentos. Texto revisado em 03/11/2026, com base na Lei 11.340/2006 e suas alterações.<br>Se você estiver passando por um sofrimento muito grande, o CVV atende 24 horas pelo telefone 188.</p>
   </div>
 </footer>
 

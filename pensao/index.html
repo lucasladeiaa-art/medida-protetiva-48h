@@ -348,6 +348,8 @@ footer .disc{color:var(--soft);font-size:.95rem;border-top:1px solid var(--line-
 .arts a span{display:block;font:500 .88rem/1.3 var(--sans);color:var(--muted);margin-top:.35rem}
 .contato-ponte{margin-top:1.4rem;padding-top:1.2rem;border-top:1px solid var(--line-2)}
 .contato-ponte p{margin:0 0 1rem;color:var(--muted);font-size:1.05rem}
+.top .btn-top{min-height:2.5rem;padding:.5rem 1rem;font-size:.92rem;white-space:nowrap}
+@media (max-width:560px){.top{gap:.5rem}.top small{display:none}.top .brand{margin-right:auto;letter-spacing:.08em;font-size:.72rem;gap:.45rem}.top .btn-top{padding:.5rem .85rem}}
 </style>
 <script type="application/ld+json" data-seo="1">
 {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Início","item":"https://lucasladeia.com.br/"},{"@type":"ListItem","position":2,"name":"Família","item":"https://lucasladeia.com.br/familia/"},{"@type":"ListItem","position":3,"name":"Triagem: pensão alimentícia","item":"https://lucasladeia.com.br/pensao/"}]}
@@ -363,6 +365,7 @@ footer .disc{color:var(--soft);font-size:.95rem;border-top:1px solid var(--line-
       Rede de Proteção
     </a>
     <small>Imperatriz-MA</small>
+    <a class="btn primary btn-top" href="https://wa.me/5599981703994?text=Vim%20pelo%20site%2C%20%C3%A1rea%20Fam%C3%ADlia%2C%20pens%C3%A3o%20aliment%C3%ADcia." data-cta="whatsapp-header" aria-label="Conversar pelo WhatsApp" rel="noopener">Conversar</a>
     <button type="button" class="busca-btn" id="buscaBtn" style="width:2.6rem;height:2.6rem;display:inline-grid;place-items:center;padding:0;flex:none;border-radius:12px" aria-label="Buscar" aria-expanded="false" aria-controls="busca-painel" aria-haspopup="dialog"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg></button>
     <nav class="nav" aria-label="Seções do site"><ul><li><a href="../">Início</a></li><li><a href="../medida-protetiva/">Medida protetiva</a></li><li><a href="../criminal/">Criminal</a></li><li><a href="../cac/">CAC</a></li><li><a href="../familia/">Família</a></li><li><a href="../materiais/">Guias de Proteção</a></li><li><a href="../mundo-em-disputa/">Mundo em Disputa</a></li><li><a href="../artigos/">Artigos</a></li></ul></nav>
   </header>
@@ -406,7 +409,8 @@ footer .disc{color:var(--soft);font-size:.95rem;border-top:1px solid var(--line-
       <p class="kicker"><b>01</b> Triagem</p>
       <h2 id="t-triagem">Três perguntas para organizar a situação</h2>
       <p class="note measure">As respostas não ficam salvas nesta página. Elas só montam a orientação abaixo e, se você quiser, a mensagem de contato.</p>
-      <form id="form-triagem" novalidate>
+      <form id="form-triagem" method="get" action="https://wa.me/5599981703994" novalidate>
+      <input type="hidden" name="text" value="FAMÍLIA&#10;&#10;Vim pelo site, triagem de pensão alimentícia. Gostaria de orientação.">
 
         <fieldset>
           <legend>Qual é a sua situação agora?</legend>
@@ -437,6 +441,7 @@ footer .disc{color:var(--soft);font-size:.95rem;border-top:1px solid var(--line-
 
         <button type="submit" class="btn primary send">Ver orientação</button>
         <p class="msg" id="msg" role="status" aria-live="polite"></p>
+        <noscript><p class="privacy">Sem JavaScript, o botão de envio abre a conversa com a palavra-chave da área. Conte a sua situação na própria mensagem.</p></noscript>
       </form>
 
       <div class="resultado" id="resultado" hidden aria-live="polite">
@@ -478,7 +483,7 @@ footer .disc{color:var(--soft);font-size:.95rem;border-top:1px solid var(--line-
       <a href="https://www.instagram.com/ladeiadvogadosfamilia/" rel="noopener">@ladeiadvogadosfamilia</a>
       <a href="https://www.instagram.com/rededeprotecaoficial/" rel="noopener">@rededeprotecaoficial</a>
     </div>
-    <p class="disc">Este conteúdo é informativo e não substitui a consulta com um advogado. Cada caso depende dos fatos, das provas e da decisão judicial. Texto revisado em 09/11/2026.<br>Se você estiver passando por um sofrimento muito grande, o CVV atende 24 horas pelo telefone 188.</p>
+    <p class="disc">Conteúdo informativo, em conformidade com o Provimento CFOAB 205/2021 e o Código de Ética e Disciplina da OAB. Não substitui consulta jurídica e não é oferta de serviços.<br>Este conteúdo é informativo e não substitui a consulta com um advogado. Cada caso depende dos fatos, das provas e da decisão judicial. Texto revisado em 09/11/2026.<br>Se você estiver passando por um sofrimento muito grande, o CVV atende 24 horas pelo telefone 188.</p>
   </div>
 </footer>
 
