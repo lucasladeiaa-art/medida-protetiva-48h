@@ -35,6 +35,12 @@ var EXTRA={
   {k:'Consumidor',title:'Nome em cadastro por dívida que eu não reconheço: o que fazer?',summary:'O cadastro precisa ser verdadeiro e comunicado por escrito antes da inscrição.',href:GP+'meu-nome-foi-incluido-em-cadastro-por-divida-que-nao-reconheco.html'},
   {k:'Guia do Passageiro',title:'Compromisso perdido por atraso: indenização',summary:'Lucros cessantes e perda de uma chance: o que diferencia as duas e que provas reunir.',href:GP+'voo-atrasado-compromisso-perdido-indenizacao.html'}],
  con:[
+  {k:'Conexão',title:'A mente que conta histórias',summary:'Susan David: quando o pensamento soa como verdade.',href:u('../../conexao/agilidade-emocional-como-a-mente-fabrica-historias.html')},
+  {k:'Conexão',title:'Como se afastar do pensamento sem fugir dele',summary:'Susan David: nomear a emoção e abrir espaço antes de agir.',href:u('../../conexao/agilidade-emocional-a-tecnica-de-se-afastar-do-pensamento.html')},
+  {k:'Conexão',title:'Falar de fora e atravessar a crise',summary:'Susan David e Ethan Kross: a voz de fora nas horas difíceis.',href:u('../../conexao/agilidade-emocional-falar-de-fora-e-atravessar-a-crise.html')},
+  {k:'Conexão',title:'O que depende de você, segundo Epicteto',summary:'Epicteto: separar o que está em suas mãos do que não está.',href:u('../../conexao/epicteto-o-que-depende-de-voce.html')},
+  {k:'Conexão',title:'Marco Aurélio e a cidadela interior',summary:'Marco Aurélio: o refúgio que ninguém tira de você.',href:u('../../conexao/marco-aurelio-a-cidadela-interior.html')},
+  {k:'Conexão',title:'Machado de Assis e o autoengano elegante',summary:'Machado de Assis: as desculpas que contamos a nós mesmos.',href:u('../../conexao/machado-de-assis-o-autoengano-elegante.html')},
   {k:'Conexão',title:'Medo da falsa acusação: o que fazer agora',summary:'O que o medo faz com quem foi acusado e o primeiro passo para atravessá-lo.',href:u('../../conexao/medo.html')},
   {k:'Conexão',title:'Raiva: o que fazer antes de responder',summary:'O impulso de responder agora e o preço que ele cobra no processo.',href:u('../../conexao/raiva.html')},
   {k:'Conexão',title:'Ciúme e traição: o que fazer antes de decidir o divórcio',summary:'Decidir com a cabeça fria, antes de qualquer passo jurídico.',href:u('../../conexao/ciume.html')},

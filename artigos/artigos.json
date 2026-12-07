@@ -1,5 +1,296 @@
 [
   {
+    "title": "Escola Base: a acusação que a imprensa condenou antes da Justiça",
+    "slug": "escola-base-a-acusacao-que-a-imprensa-condenou-antes-da-justica",
+    "area": "mundo-em-disputa",
+    "date": "2026-12-07",
+    "summary": "Em 1994, donos de uma escola infantil foram apontados como abusadores. O inquérito foi arquivado por falta de provas. O que a lei diz hoje sobre antecipar culpa.",
+    "cover": "img/escola-base-a-acusacao-que-a-imprensa-condenou-antes-da-justica.webp",
+    "coverAlt": "Sala de educação infantil vazia à noite, com cadeirinhas coloridas e desenhos na parede, e jornais espalhados pelo chão",
+    "reading": 4,
+    "linha": "D",
+    "tagline": "O inquérito foi arquivado. A escola, não.",
+    "posterTitle": "Escola Base",
+    "related": [
+      "fui-acusado-hoje-o-que-preservar-nas-primeiras-24-horas",
+      "acusado-falsamente-o-que-fazer-antes-de-depor",
+      "boletim-de-ocorrencia-inquerito-e-processo-qual-a-diferenca"
+    ],
+    "ordem": 8
+  },
+  {
+    "title": "Gugu Liberato: o testamento, a união que ninguém registrou e uma herança de cinco anos",
+    "slug": "gugu-liberato-o-testamento-e-a-uniao-estavel-que-ninguem-registrou",
+    "area": "mundo-em-disputa",
+    "date": "2026-12-07",
+    "summary": "Gugu deixou testamento, e ainda assim a herança virou disputa por união estável. O que o testamento resolve e o que só um registro em vida resolveria.",
+    "cover": "img/gugu-liberato-o-testamento-e-a-uniao-estavel-que-ninguem-registrou.webp",
+    "coverAlt": "Mesa escura com um envelope lacrado com cera, um microfone antigo, um porta-joias e um porta-retrato virado para baixo, sob a luz de uma luminária",
+    "reading": 4,
+    "linha": "C",
+    "tagline": "O testamento dizia quem herdava. Não dizia quem tinha sido família.",
+    "posterTitle": "O Testamento",
+    "related": [
+      "uniao-estavel-sem-contrato-o-que-acontece-com-o-patrimonio",
+      "comunhao-parcial-o-que-entra-na-partilha",
+      "divorcio-em-cartorio-quando-e-possivel"
+    ],
+    "ordem": 9
+  },
+  {
+    "title": "Larissa Manoela: o dinheiro da atriz mirim e a empresa dos pais",
+    "slug": "larissa-manoela-o-dinheiro-da-atriz-mirim-e-a-empresa-dos-pais",
+    "area": "mundo-em-disputa",
+    "date": "2026-12-07",
+    "summary": "Aos 13 anos, ela já sustentava uma empresa; aos 22, descobriu ter 2% dela. O que a lei diz sobre quem administra o dinheiro de um filho que trabalha.",
+    "cover": "img/larissa-manoela-o-dinheiro-da-atriz-mirim-e-a-empresa-dos-pais.webp",
+    "coverAlt": "Mesa de madeira à noite com uma claquete de cinema, um livro-caixa de couro aberto, um molho de chaves e um cofrinho, sob a luz de uma luminária",
+    "reading": 4,
+    "linha": "C",
+    "tagline": "Ela fazia o dinheiro. A empresa era dos pais.",
+    "posterTitle": "Atriz Mirim",
+    "related": [
+      "pensao-acaba-aos-18-ou-aos-21",
+      "comunhao-parcial-o-que-entra-na-partilha",
+      "avos-podem-ser-obrigados-a-pagar-pensao"
+    ],
+    "ordem": 10
+  },
+  {
+    "title": "Suzane von Richthofen: por que a lei tirou dela a herança dos pais",
+    "slug": "suzane-von-richthofen-por-que-a-lei-tirou-dela-a-heranca",
+    "area": "mundo-em-disputa",
+    "date": "2026-12-07",
+    "summary": "Condenada pela morte dos pais, ela foi declarada indigna de herdar. O que é a indignidade, quem pode pedi-la e o que a lei passou a prever em 2023.",
+    "cover": "img/suzane-von-richthofen-por-que-a-lei-tirou-dela-a-heranca.webp",
+    "coverAlt": "Pasta de couro com um lacre de cera partido e uma chave antiga sobre uma mesa escura, com um portão de ferro visto pela janela",
+    "reading": 3,
+    "linha": "C",
+    "tagline": "Quem tira a vida não herda a casa.",
+    "posterTitle": "Indigna",
+    "related": [
+      "comunhao-parcial-o-que-entra-na-partilha",
+      "uniao-estavel-sem-contrato-o-que-acontece-com-o-patrimonio",
+      "gugu-liberato-o-testamento-e-a-uniao-estavel-que-ninguem-registrou"
+    ],
+    "ordem": 11
+  },
+  {
+    "title": "Robinho: a pena italiana cumprida no Brasil",
+    "slug": "robinho-a-pena-italiana-cumprida-no-brasil",
+    "area": "mundo-em-disputa",
+    "date": "2026-12-07",
+    "summary": "A Itália condenou; o Brasil não extradita brasileiro nato. O STJ homologou a sentença e transferiu a execução da pena, decisão confirmada pelo STF.",
+    "cover": "img/robinho-a-pena-italiana-cumprida-no-brasil.webp",
+    "coverAlt": "Vestiário de futebol vazio à noite, com uma camisa dobrada no banco, uma pasta processual e dois passaportes sob a luz fria",
+    "reading": 3,
+    "linha": "D",
+    "tagline": "A fronteira não apagou a sentença.",
+    "posterTitle": "A Pena",
+    "related": [
+      "fui-ameacada-como-pedir-medida-protetiva",
+      "prisao-preventiva-sem-condenacao",
+      "audiencia-de-custodia-o-que-acontece-nas-primeiras-24-horas"
+    ],
+    "ordem": 12
+  },
+  {
+    "title": "Sean Goldman: o menino entre dois países e a convenção que decide para onde a criança volta",
+    "slug": "sean-goldman-o-menino-entre-dois-paises",
+    "area": "mundo-em-disputa",
+    "date": "2026-12-07",
+    "summary": "Sean veio ao Brasil com a mãe e não voltou aos EUA. Após cinco anos de disputa, o STF mandou cumprir a Convenção da Haia. Em 2025, o Supremo fixou a exceção da violência doméstica.",
+    "cover": "img/sean-goldman-o-menino-entre-dois-paises.webp",
+    "coverAlt": "Mochila infantil, um avião de brinquedo e dois passaportes sobre o banco vazio de um aeroporto à noite",
+    "reading": 4,
+    "linha": "C",
+    "tagline": "Cinco anos, dois países, uma criança.",
+    "posterTitle": "Dois Países",
+    "related": [
+      "guarda-compartilhada-e-15-dias-em-cada-casa",
+      "moro-no-exterior-preciso-voltar-brasil",
+      "convivencia-com-o-filho-como-exigir"
+    ],
+    "ordem": 13
+  },
+  {
+    "title": "Daniel Alves: condenado, absolvido e à espera do Supremo espanhol",
+    "slug": "daniel-alves-condenado-absolvido-e-o-recurso-no-supremo-espanhol",
+    "area": "mundo-em-disputa",
+    "date": "2026-12-07",
+    "summary": "Condenado em primeira instância, absolvido na apelação por falta de prova suficiente, com recurso no Supremo espanhol. O que separa “não provado” de “não aconteceu”.",
+    "cover": "img/daniel-alves-condenado-absolvido-e-o-recurso-no-supremo-espanhol.webp",
+    "coverAlt": "Sala de tribunal europeu vazia, com bancos de madeira, um processo aberto e um par de óculos sobre a mesa, sob luz fria",
+    "reading": 4,
+    "linha": "D",
+    "tagline": "Absolvido não é o mesmo que desmentido.",
+    "posterTitle": "Em Recurso",
+    "related": [
+      "nao-havia-cameras-no-local-como-demonstrar-onde-eu-estava",
+      "acusado-falsamente-o-que-fazer-antes-de-depor",
+      "prisao-preventiva-sem-condenacao"
+    ],
+    "ordem": 14
+  },
+  {
+    "title": "Gal Costa: a união estável, o filho e a casa vendida para encerrar a herança",
+    "slug": "gal-costa-a-uniao-estavel-reconhecida-e-a-disputa-com-o-filho",
+    "area": "mundo-em-disputa",
+    "date": "2026-12-07",
+    "summary": "A companheira e o filho de Gal Costa disputaram o espólio até um acordo meio a meio e a venda da casa. O que a lei garante a quem viveu em união estável.",
+    "cover": "img/gal-costa-a-uniao-estavel-reconhecida-e-a-disputa-com-o-filho.webp",
+    "coverAlt": "Microfone antigo, um estojo de violão fechado, papéis e uma aliança sobre uma mesa escura, sob a luz quente de um abajur",
+    "reading": 3,
+    "linha": "C",
+    "tagline": "Uma voz, uma casa, duas versões de família.",
+    "posterTitle": "A Casa de Gal",
+    "related": [
+      "uniao-estavel-sem-contrato-o-que-acontece-com-o-patrimonio",
+      "comunhao-parcial-o-que-entra-na-partilha",
+      "gugu-liberato-o-testamento-e-a-uniao-estavel-que-ninguem-registrou"
+    ],
+    "ordem": 15
+  },
+  {
+    "title": "Ana Hickmann: a medida protetiva, o divórcio e as dívidas de um casamento de 25 anos",
+    "slug": "ana-hickmann-medida-protetiva-divorcio-e-dividas",
+    "area": "mundo-em-disputa",
+    "date": "2026-12-07",
+    "summary": "Um episódio de violência doméstica abriu processo criminal, medida protetiva, divórcio e disputa patrimonial. Como esses caminhos correm juntos, e separados.",
+    "cover": "img/ana-hickmann-medida-protetiva-divorcio-e-dividas.webp",
+    "coverAlt": "Corredor de casa à noite com papéis e um envelope sobre um aparador e dois molhos de chaves separados, sob a luz de um abajur",
+    "reading": 4,
+    "linha": "D",
+    "tagline": "Um fato, quatro processos.",
+    "posterTitle": "Duas Chaves",
+    "related": [
+      "medida-protetiva-intimacao-divorcio-como-atravessar-a-crise",
+      "lei-maria-da-penha-sem-acordo-cesta-basica-ou-multa",
+      "comunhao-parcial-o-que-entra-na-partilha"
+    ],
+    "ordem": 16
+  },
+  {
+    "title": "Boletim de ocorrência, inquérito e processo: qual a diferença?",
+    "slug": "boletim-de-ocorrencia-inquerito-e-processo-qual-a-diferenca",
+    "area": "criminal",
+    "date": "2026-12-07",
+    "summary": "Boletim é registro, inquérito é investigação e processo começa com a denúncia recebida. Cada fase tem um responsável, um prazo e uma postura certa.",
+    "cover": "img/boletim-de-ocorrencia-inquerito-e-processo-qual-a-diferenca.webp",
+    "coverAlt": "Mesa de madeira à noite com um caderno fino, uma pasta amarrada com barbante e uma pilha de autos encadernados, lado a lado, sob a luz de uma luminária e chuva na janela",
+    "reading": 2
+  },
+  {
+    "title": "Fui chamado como testemunha. E se eu virar investigado?",
+    "slug": "chamado-como-testemunha-medo-de-virar-investigado",
+    "area": "criminal",
+    "date": "2026-12-07",
+    "summary": "Quem é intimado como testemunha deve comparecer e dizer a verdade. Quando a pergunta toca a própria conduta, existe o direito de não responder, sem mentir.",
+    "cover": "img/chamado-como-testemunha-medo-de-virar-investigado.webp",
+    "coverAlt": "Sala de depoimento vazia e escura, com uma cadeira afastada de uma mesa simples, um copo de água e papéis sob uma lâmpada pendente",
+    "reading": 2
+  },
+  {
+    "title": "Fui intimado por aplicativo de mensagens. Isso vale?",
+    "slug": "fui-intimado-por-aplicativo-de-mensagens-isso-vale",
+    "area": "criminal",
+    "date": "2026-12-07",
+    "summary": "A citação por aplicativo pode valer no processo penal, se a identidade do destinatário for comprovada. Confira o processo antes de responder e não deixe o prazo correr.",
+    "cover": "img/fui-intimado-por-aplicativo-de-mensagens-isso-vale.webp",
+    "coverAlt": "Celular sobre a mesa escura com uma notificação na tela, ao lado de um envelope vermelho e de um par de óculos, sob uma luminária e chuva na janela",
+    "reading": 2
+  },
+  {
+    "title": "Audiência de custódia: o que acontece nas primeiras 24 horas",
+    "slug": "audiencia-de-custodia-o-que-acontece-nas-primeiras-24-horas",
+    "area": "criminal",
+    "date": "2026-12-07",
+    "summary": "Em até 24 horas após a prisão, o juiz ouve o preso com defesa e Ministério Público e decide: relaxar, converter em preventiva ou conceder liberdade provisória.",
+    "cover": "img/audiencia-de-custodia-o-que-acontece-nas-primeiras-24-horas.webp",
+    "coverAlt": "Sala de audiência vazia à noite, com uma cadeira diante de uma mesa e um monitor aceso em luz azul, sob uma lâmpada pendente",
+    "reading": 3
+  },
+  {
+    "title": "Acordo de não persecução penal: quando cabe e quando não cabe",
+    "slug": "acordo-de-nao-persecucao-penal-quando-cabe-e-quando-nao-cabe",
+    "area": "criminal",
+    "date": "2026-12-07",
+    "summary": "O ANPP exige confissão, crime sem violência ou grave ameaça e pena mínima inferior a 4 anos. Não cabe na violência doméstica nem contra a mulher por razões de gênero.",
+    "cover": "img/acordo-de-nao-persecucao-penal-quando-cabe-e-quando-nao-cabe.webp",
+    "coverAlt": "Mesa de madeira à noite com um acordo em branco, uma caneta-tinteiro, óculos e uma pasta amarrada com fita, sob a luz de uma luminária",
+    "reading": 3
+  },
+  {
+    "title": "Medida protetiva com tornozeleira: o que muda",
+    "slug": "medida-protetiva-com-tornozeleira-o-que-muda",
+    "area": "medida-protetiva",
+    "date": "2026-12-07",
+    "summary": "Desde 2026, a monitoração eletrônica está no rol das medidas protetivas, com áreas de exclusão e alerta à vítima. Violar a área ou o aparelho aumenta a pena do art. 24-A.",
+    "cover": "img/medida-protetiva-com-tornozeleira-o-que-muda.webp",
+    "coverAlt": "Tornozeleira eletrônica sobre uma mesa escura, ao lado de uma pasta de papéis e de um molho de chaves, com chuva na janela",
+    "reading": 2
+  },
+  {
+    "title": "Tenho medida protetiva. Como buscar minhas coisas em casa?",
+    "slug": "tenho-medida-protetiva-como-buscar-minhas-coisas-em-casa",
+    "area": "medida-protetiva",
+    "date": "2026-12-07",
+    "summary": "Quem foi afastado do lar não deve voltar para buscar pertences por conta própria. O pedido de retirada acompanhada é feito ao juiz, com lista objetiva dos itens.",
+    "cover": "img/tenho-medida-protetiva-como-buscar-minhas-coisas-em-casa.webp",
+    "coverAlt": "Corredor escuro de uma casa com uma caixa de papelão aberta no chão, roupas dobradas ao lado e a porta fechada, sob a luz de um abajur",
+    "reading": 2
+  },
+  {
+    "title": "Alienação parental ou conflito da separação?",
+    "slug": "alienacao-parental-ou-conflito-da-separacao",
+    "area": "familia",
+    "date": "2026-12-07",
+    "summary": "A Lei 12.318/2010 descreve condutas concretas de alienação parental. Conflito comum não basta, e denúncia de violência só entra no rol quando for falsa.",
+    "cover": "img/alienacao-parental-ou-conflito-da-separacao.webp",
+    "coverAlt": "Desenho infantil de uma casa e uma família rasgado ao meio sobre uma mesa escura, ao lado de um caderno e uma caneta, sob uma luminária",
+    "reading": 3
+  },
+  {
+    "title": "Os avós podem ser obrigados a pagar pensão?",
+    "slug": "avos-podem-ser-obrigados-a-pagar-pensao",
+    "area": "familia",
+    "date": "2026-12-07",
+    "summary": "A obrigação alimentar dos avós é complementar e subsidiária (Súmula 596 do STJ). Só aparece quando os pais não podem pagar, total ou parcialmente.",
+    "cover": "img/avos-podem-ser-obrigados-a-pagar-pensao.webp",
+    "coverAlt": "Mesa coberta por uma toalha de crochê com um par de óculos, uma carteira de couro gasta e um caderno, sob a luz de um abajur e chuva na janela",
+    "reading": 2
+  },
+  {
+    "title": "Divórcio em cartório: quando é possível?",
+    "slug": "divorcio-em-cartorio-quando-e-possivel",
+    "area": "familia",
+    "date": "2026-12-07",
+    "summary": "O divórcio consensual pode ser feito por escritura, com advogado. Com filhos menores, desde 2024 também, se guarda, convivência e alimentos já foram decididos em juízo.",
+    "cover": "img/divorcio-em-cartorio-quando-e-possivel.webp",
+    "coverAlt": "Mesa de cartório à noite com uma escritura, uma caneta-tinteiro, um selo de cera e duas alianças separadas, sob a luz de uma luminária",
+    "reading": 2
+  },
+  {
+    "title": "Guarda compartilhada é 15 dias em cada casa?",
+    "slug": "guarda-compartilhada-e-15-dias-em-cada-casa",
+    "area": "familia",
+    "date": "2026-12-07",
+    "summary": "Guarda compartilhada é responsabilidade conjunta. O tempo deve ser equilibrado conforme a rotina e o interesse da criança, não necessariamente dividido ao meio.",
+    "cover": "img/guarda-compartilhada-e-15-dias-em-cada-casa.webp",
+    "coverAlt": "Mochila escolar e um par de tênis infantis no chão de um quarto escuro, ao lado de uma mesa com abajur aceso e um calendário na parede",
+    "reading": 2
+  },
+  {
+    "title": "Sair de casa antes do divórcio é abandono de lar?",
+    "slug": "sair-de-casa-antes-do-divorcio-abandono-de-lar",
+    "area": "familia",
+    "date": "2026-12-07",
+    "summary": "Sair de casa não transfere a propriedade. O risco é a usucapião familiar do art. 1.240-A, depois de dois anos de abandono do lar sem oposição.",
+    "cover": "img/sair-de-casa-antes-do-divorcio-abandono-de-lar.webp",
+    "coverAlt": "Porta de casa entreaberta para uma noite de chuva, com uma mala encostada na parede do corredor iluminado por um abajur",
+    "reading": 2
+  },
+  {
     "title": "Taylor Swift e os deepfakes: quando a imagem falsa tem o seu rosto",
     "slug": "taylor-swift-e-os-deepfakes-quando-a-imagem-falsa-tem-o-seu-rosto",
     "area": "mundo-em-disputa",
