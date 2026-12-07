@@ -427,7 +427,7 @@
     "summary": "O conselho da OpenAI demitiu Sam Altman em novembro de 2023. Quatro dias depois, um acordo previa a volta dele. Em 2026, a ação de Elon Musk foi extinta por ter sido ajuizada fora do prazo.",
     "cover": "img/sam-altman-e-a-openai-o-conselho-que-demitiu-e-a-empresa-que-o-trouxe-de-volta.webp",
     "coverAlt": "Sala de reunião envidraçada e vazia à noite, com cadeiras de couro, um notebook aceso e um crachá em branco sobre a mesa, e a cidade sob chuva na janela",
-    "reading": 4,
+    "reading": 7,
     "linha": "B",
     "tagline": "O papel dava o poder ao conselho. A empresa decidiu outra coisa.",
     "posterTitle": "O Conselho",
@@ -446,7 +446,7 @@
     "summary": "Elizabeth Holmes foi condenada em 2022 por fraudar investidores da Theranos e absolvida das acusações relativas a pacientes. A pena, de 11 anos e 3 meses, foi depois reduzida. Ela cumpre a sentença no Texas.",
     "cover": "img/elizabeth-holmes-e-a-theranos-a-fraude-a-condenacao-e-a-pena.webp",
     "coverAlt": "Laboratório vazio à noite, com uma lamparina de mesa acesa sobre um frasco de sangue, um aparelho fechado e papéis em branco, e chuva na janela",
-    "reading": 4,
+    "reading": 7,
     "linha": "D",
     "tagline": "A promessa era uma gota de sangue. A condenação foi por o que se disse aos investidores.",
     "posterTitle": "Theranos",
@@ -522,7 +522,7 @@
     "summary": "Condenada pela morte dos pais, ela foi declarada indigna de herdar. O que é a indignidade, quem pode pedi-la e o que a lei passou a prever em 2023.",
     "cover": "img/suzane-von-richthofen-por-que-a-lei-tirou-dela-a-heranca.webp",
     "coverAlt": "Pasta de couro com um lacre de cera partido e uma chave antiga sobre uma mesa escura, com um portão de ferro visto pela janela",
-    "reading": 3,
+    "reading": 4,
     "linha": "C",
     "tagline": "Quem tira a vida não herda a casa.",
     "posterTitle": "Indigna",
@@ -541,7 +541,7 @@
     "summary": "A Itália condenou; o Brasil não extradita brasileiro nato. O STJ homologou a sentença e transferiu a execução da pena, decisão confirmada pelo STF.",
     "cover": "img/robinho-a-pena-italiana-cumprida-no-brasil.webp",
     "coverAlt": "Vestiário de futebol vazio à noite, com uma camisa dobrada no banco, uma pasta processual e dois passaportes sob a luz fria",
-    "reading": 3,
+    "reading": 4,
     "linha": "D",
     "tagline": "A fronteira não apagou a sentença.",
     "posterTitle": "A Pena",
@@ -598,7 +598,7 @@
     "summary": "A companheira e o filho de Gal Costa disputaram o espólio até um acordo meio a meio e a venda da casa. O que a lei garante a quem viveu em união estável.",
     "cover": "img/gal-costa-a-uniao-estavel-reconhecida-e-a-disputa-com-o-filho.webp",
     "coverAlt": "Microfone antigo, um estojo de violão fechado, papéis e uma aliança sobre uma mesa escura, sob a luz quente de um abajur",
-    "reading": 3,
+    "reading": 4,
     "linha": "C",
     "tagline": "Uma voz, uma casa, duas versões de família.",
     "posterTitle": "A Casa de Gal",
@@ -666,7 +666,7 @@
     "summary": "Em até 24 horas após a prisão, o juiz ouve o preso com defesa e Ministério Público e decide: relaxar, converter em preventiva ou conceder liberdade provisória.",
     "cover": "img/audiencia-de-custodia-o-que-acontece-nas-primeiras-24-horas.webp",
     "coverAlt": "Sala de audiência vazia à noite, com uma cadeira diante de uma mesa e um monitor aceso em luz azul, sob uma lâmpada pendente",
-    "reading": 3
+    "reading": 2
   },
   {
     "title": "Acordo de não persecução penal: quando cabe e quando não cabe",
@@ -676,7 +676,7 @@
     "summary": "O ANPP exige confissão, crime sem violência ou grave ameaça e pena mínima inferior a 4 anos. Não cabe na violência doméstica nem contra a mulher por razões de gênero.",
     "cover": "img/acordo-de-nao-persecucao-penal-quando-cabe-e-quando-nao-cabe.webp",
     "coverAlt": "Mesa de madeira à noite com um acordo em branco, uma caneta-tinteiro, óculos e uma pasta amarrada com fita, sob a luz de uma luminária",
-    "reading": 3
+    "reading": 2
   },
   {
     "title": "Medida protetiva com tornozeleira: o que muda",
@@ -706,7 +706,7 @@
     "summary": "A Lei 12.318/2010 descreve condutas concretas de alienação parental. Conflito comum não basta, e denúncia de violência só entra no rol quando for falsa.",
     "cover": "img/alienacao-parental-ou-conflito-da-separacao.webp",
     "coverAlt": "Desenho infantil de uma casa e uma família rasgado ao meio sobre uma mesa escura, ao lado de um caderno e uma caneta, sob uma luminária",
-    "reading": 3
+    "reading": 2
   },
   {
     "title": "Os avós podem ser obrigados a pagar pensão?",
@@ -756,7 +756,7 @@
     "summary": "Em janeiro de 2024, imagens sexuais falsas da cantora, criadas por inteligência artificial, se espalharam pelo X. Uma delas foi vista 47 milhões de vezes antes de sair do ar. O que a lei brasileira prevê para montagens desse tipo e por que a pena aumenta na violência psicológica contra a mulher com uso de IA.",
     "cover": "img/taylor-swift-e-os-deepfakes-quando-a-imagem-falsa-tem-o-seu-rosto.webp",
     "coverAlt": "Celular virado sobre uma mesa escura ao lado de um espelho de mão que reflete apenas uma silhueta pixelada, com chuva na janela",
-    "reading": 3,
+    "reading": 5,
     "linha": "B",
     "tagline": "Nenhuma foto foi tirada. O dano foi real.",
     "posterTitle": "Rosto Falso",
@@ -775,7 +775,7 @@
     "summary": "De 2008 a 2021, a cantora não decidiu sozinha sobre o próprio dinheiro, a carreira e partes íntimas da vida. Uma juíza de Los Angeles encerrou o arranjo em novembro de 2021. O que a lei brasileira permite, e o que não alcança, quando uma família pede a curatela de um adulto.",
     "cover": "img/britney-spears-13-anos-sob-curatela-e-quem-decide-pela-vida-de-um-adulto.webp",
     "coverAlt": "Camarim vazio à noite, com espelho de lâmpadas, um microfone, uma pilha de autos amarrada e uma gaiola de porta aberta",
-    "reading": 3,
+    "reading": 5,
     "linha": "C",
     "tagline": "Treze anos de curatela. Trinta minutos de audiência.",
     "posterTitle": "Livre",
@@ -794,7 +794,7 @@
     "summary": "Em dezembro de 2023, a Justiça inglesa concluiu que o grupo do Daily Mirror obteve ilegalmente informações sobre o príncipe Harry em 15 reportagens, com invasão de telefone. O que o caso diz sobre sigilo das comunicações e o que prevê a lei brasileira.",
     "cover": "img/principe-harry-e-a-caixa-postal-invadida-pelos-tabloides.webp",
     "coverAlt": "Celular antigo sobre jornais dobrados numa mesa de madeira à noite, ao lado de um gravador e de uma luminária verde, com Londres sob chuva na janela",
-    "reading": 3,
+    "reading": 5,
     "linha": "B",
     "tagline": "Quinze reportagens, uma caixa postal e uma Corte que disse basta.",
     "posterTitle": "Caixa Postal",
@@ -813,7 +813,7 @@
     "summary": "Ela disse não. Meses depois, uma das vozes do novo ChatGPT soava, segundo ela, “assustadoramente parecida” com a sua. A OpenAI negou a imitação e suspendeu a voz. O que a lei brasileira protege quando a semelhança é a sua.",
     "cover": "img/scarlett-johansson-a-voz-que-ela-recusou-emprestar.webp",
     "coverAlt": "Cabine de gravação escura com um microfone de estúdio, um caderno fechado sobre a mesa e um celular exibindo uma onda sonora",
-    "reading": 3,
+    "reading": 5,
     "linha": "B",
     "tagline": "Ela disse não. A voz apareceu mesmo assim.",
     "posterTitle": "Sky",
@@ -832,7 +832,7 @@
     "summary": "Uma busca escrita com erro, “hos long to die in cold”, ocupou o centro de um julgamento por homicídio nos Estados Unidos. A defesa dizia 2h27. A perita da acusação dizia 6h24. O que o caso ensina sobre prova digital e o que diria a lei brasileira.",
     "cover": "img/karen-read-a-busca-no-celular-entre-2h27-e-6h24.webp",
     "coverAlt": "Celular caído na neve à noite, com a tela acesa, e luzes de viatura desfocadas ao fundo",
-    "reading": 4,
+    "reading": 5,
     "linha": "A",
     "tagline": "Um celular, dois horários, uma vida em julgamento.",
     "posterTitle": "2h27",
@@ -851,7 +851,7 @@
     "summary": "Rupert Murdoch quis mudar um fundo familiar irrevogável para deixar só um filho no comando da Fox News. Um comissário de Nevada viu má-fé, e a família terminou num acordo bilionário. O que a lei brasileira diz sobre herança, legítima e planejamento em vida.",
     "cover": "img/murdoch-o-fundo-irrevogavel-e-a-heranca-que-o-pai-quis-reescrever.webp",
     "coverAlt": "Mesa longa de reunião à noite, com cadeiras vazias e um livro de couro lacrado com cera vermelha sob uma luminária, e a cidade sob chuva na janela",
-    "reading": 3,
+    "reading": 6,
     "linha": "C",
     "tagline": "Um patriarca, quatro herdeiros e um papel que dizia irrevogável.",
     "posterTitle": "Irrevogável",
@@ -870,7 +870,7 @@
     "summary": "A gravação ambiental feita por quem participa da conversa pode ser lícita. Veja o que o STF decide, quais cuidados tomar e o que nunca gravar.",
     "cover": "img/gravar-o-ambiente-no-celular-vale-como-prova.webp",
     "coverAlt": "Celular sobre uma mesa de madeira à noite, com uma onda de áudio iluminada na tela e um ponto vermelho, ao lado de uma janela com chuva e uma cadeira vazia ao fundo",
-    "reading": 2
+    "reading": 3
   },
   {
     "title": "A mensagem apagou no meu celular. Dá para recuperar antes que suma de vez?",
@@ -910,7 +910,7 @@
     "summary": "Quando a imagem de tela é contestada, a ata notarial e o hash ajudam a demonstrar que o arquivo existia e não foi mexido. Veja quando e como usá-los.",
     "cover": "img/o-print-nao-basta-ata-notarial-e-codigo-hash.webp",
     "coverAlt": "Mesa de madeira à noite com envelopes lacrados com cera, um pendrive, uma lupa de latão e uma pasta de couro, sob luminária e chuva na janela",
-    "reading": 2
+    "reading": 3
   },
   {
     "title": "O dano já aconteceu. O que documentar para pedir indenização?",
@@ -1020,7 +1020,7 @@
     "summary": "O print pode valer como prova, mas raramente se sustenta sozinho. Veja o que a lei diz sobre a imagem de tela, a ata notarial e o código hash, e o que preservar desde já.",
     "cover": "img/tenho-os-prints-da-conversa-isso-vale-como-prova.webp",
     "coverAlt": "Celular com conversa desfocada sobre a mesa, ao lado de imagens impressas e uma lupa, à noite, com chuva na janela",
-    "reading": 7
+    "reading": 6
   },
   {
     "title": "Ela apagou as mensagens. E agora?",
@@ -1040,7 +1040,7 @@
     "summary": "Gravar a conversa de que você participa é diferente de captar a conversa dos outros. Veja o que a Lei 9.296/1996 permite, o limite que não pode ser cruzado e como preservar a gravação.",
     "cover": "img/posso-gravar-a-conversa-sem-ela-saber.webp",
     "coverAlt": "Celular sobre a mesa com uma onda de áudio iluminada na tela, ao lado de uma xícara e de um caderno, com chuva na janela",
-    "reading": 7
+    "reading": 6
   },
   {
     "title": "Perfil falso ou conversa forjada: quando entra a perícia?",
@@ -1140,7 +1140,7 @@
     "summary": "Em Londres, a Justiça concluiu que um jornal podia chamar Johnny Depp de agressor. Na Virgínia, um júri decidiu que Amber Heard o difamou. Como as regras do processo explicam dois resultados opostos, e o que mudaria no Brasil.",
     "cover": "img/depp-heard-dois-tribunais-dois-veredictos.webp",
     "coverAlt": "Duas salas vazias ligadas por uma porta aberta: à esquerda uma cadeira sob luz vermelha, à direita outra cadeira junto a uma janela com chuva",
-    "reading": 7,
+    "reading": 9,
     "linha": "B",
     "tagline": "Um casamento. Dois países. Dois veredictos opostos.",
     "posterTitle": "Duas Verdades",
@@ -1169,7 +1169,7 @@
     "summary": "Só o juiz revoga a medida protetiva. Entenda a diferença entre a medida e o processo criminal, a retratação da representação, por que a reconciliação não encerra a medida e o que nunca fazer.",
     "cover": "img/pessoa-que-pediu-a-medida-protetiva-desistiu.webp",
     "coverAlt": "Mulher de costas sentada em um banco diante de uma delegacia ao anoitecer, segurando um papel dobrado, sob chuva",
-    "reading": 6
+    "reading": 7
   },
   {
     "title": "Como recuperar um celular, computador ou documento apreendido em uma investigação?",
@@ -1189,7 +1189,7 @@
     "summary": "Quem usa sozinho um imóvel comum pode ter de compensar o outro. Veja quando cabe, o que pesa na análise, como ficam filhos e despesas e os caminhos de acordo, notificação, ação e venda do imóvel.",
     "cover": "img/ex-ficou-com-a-casa-aluguel-uso-exclusivo.webp",
     "coverAlt": "Pessoa de costas sob guarda-chuva, segurando chaves, diante de um prédio residencial à noite com uma única janela acesa",
-    "reading": 6
+    "reading": 5
   },
   {
     "title": "Terminamos a união estável sem contrato nem documentos. O que acontece com o patrimônio?",
@@ -1209,7 +1209,7 @@
     "summary": "Entra o que foi adquirido durante o casamento, mesmo no nome de um só. Ficam fora bens anteriores, heranças e doações. Veja o que acontece se um dos dois vender ou transferir bens antes do divórcio e como se preparar.",
     "cover": "img/comunhao-parcial-o-que-entra-na-partilha.webp",
     "coverAlt": "Mesa à noite com caderno aberto, chaves de carro e de casa e uma pilha de documentos, sob luz de luminária e chuva na janela",
-    "reading": 14
+    "reading": 13
   },
   {
     "title": "Ele não paga a pensão dos filhos. Como exigir na Justiça?",
@@ -1259,7 +1259,7 @@
     "summary": "Com mandado, a polícia pode entrar de dia e apreender o que se relaciona ao fato. Veja o que o mandado deve conter, como a busca deve ser feita, seus direitos durante a diligência e o que evitar.",
     "cover": "img/mandado-de-busca-e-apreensao-o-que-a-policia-pode-fazer.webp",
     "coverAlt": "Corredor escuro de uma casa visto por dentro, com silhuetas desfocadas atrás do vidro da porta e reflexos de luz azul e roxa, sob chuva",
-    "reading": 9
+    "reading": 8
   },
   {
     "title": "A polícia levou meu celular durante uma busca. Pode acessar todas as minhas conversas?",
@@ -1289,7 +1289,7 @@
     "summary": "A defesa tem direito de examinar e copiar os elementos já documentados. Veja onde o inquérito fica, o que acontece quando a polícia o encerra e o que o Ministério Público pode fazer depois.",
     "cover": "img/como-consultar-inquerito-policial.webp",
     "coverAlt": "Mão sobre uma pasta grossa de autos com marcadores, em um balcão de madeira iluminado por luminária, com chuva na janela ao fundo",
-    "reading": 14
+    "reading": 13
   },
   {
     "title": "Recebi uma citação criminal. O que acontece agora e qual é o prazo para a defesa?",
@@ -1309,7 +1309,7 @@
     "summary": "A Lei Maria da Penha não fixa um prazo próprio: vale o que está na sua decisão. Como contar o prazo, a diferença entre manifestação e recurso e o que uma defesa costuma conter.",
     "cover": "img/como-contestar-medida-protetiva-prazo-para-defesa.webp",
     "coverAlt": "Mãos segurando um documento judicial sob a luz de uma luminária numa mesa de cozinha à noite, com chuva na janela",
-    "reading": 10
+    "reading": 9
   },
   {
     "title": "Fui ameaçada hoje: como pedir uma medida protetiva e em quanto tempo o juiz decide?",
@@ -1339,7 +1339,7 @@
     "summary": "Do ponto de vista de quem pediu a proteção: o que conta como descumprimento, como registrar sem perder a prova e o que o juiz pode determinar, da ampliação das medidas à monitoração eletrônica.",
     "cover": "img/ele-descumpriu-a-medida-protetiva-o-que-fazer.webp",
     "coverAlt": "Vista de dentro de casa, por uma janela com cortina, de uma rua molhada à noite com as luzes traseiras de um carro ao fundo",
-    "reading": 8
+    "reading": 7
   },
   {
     "title": "Como pedir a revogação ou a revisão de uma medida protetiva? O que precisa ser demonstrado?",
@@ -1349,7 +1349,7 @@
     "summary": "A medida vale enquanto houver risco. O pedido de revogação ou de ajuste parcial gira em torno disso: o que mudou, como provar e o que nunca fazer enquanto o juiz não decide.",
     "cover": "img/como-pedir-revogacao-ou-revisao-de-medida-protetiva.webp",
     "coverAlt": "Homem de costas subindo a escadaria de um prédio clássico do fórum ao anoitecer, com pasta de documentos, sob chuva fina",
-    "reading": 8
+    "reading": 9
   },
   {
     "title": "Atrasei a pensão: posso ser preso? Em quantos dias?",
@@ -1379,7 +1379,7 @@
     "summary": "O que diz o art. 24-A da Lei Maria da Penha, o que acontece quando a própria pessoa protegida procura o contato e quais cuidados práticos fazem diferença depois de um descumprimento.",
     "cover": "img/descumpri-medida-protetiva-e-agora.webp",
     "coverAlt": "Mão segurando um celular à noite, com uma mensagem na tela",
-    "reading": 13
+    "reading": 12
   },
   {
     "title": "Sou CAC, tenho porte ou registro e recebi uma medida protetiva. O que acontece com minhas armas e com meu CR?",
@@ -1409,7 +1409,7 @@
     "summary": "Guarda compartilhada não é metade para cada um e não elimina a pensão. Entenda como as despesas do filho se dividem.",
     "cover": "img/guarda-compartilhada-paga-pensao.webp",
     "coverAlt": "Mochila e tênis de criança junto à porta, com duas chaves penduradas e chuva na janela",
-    "reading": 11
+    "reading": 10
   },
   {
     "title": "Fui intimado da medida protetiva e mandei mensagem. E agora?",
@@ -1429,7 +1429,7 @@
     "summary": "Contato, armas, descumprimento, filhos, prazo e antecedentes: as perguntas de quem acabou de ser intimado.",
     "cover": "img/medida-protetiva-primeiras-48-horas.webp",
     "coverAlt": "Envelope de intimação sobre a mesa, em luz baixa",
-    "reading": 3
+    "reading": 5
   },
   {
     "title": "Saí de casa por causa de uma medida protetiva. Perco a guarda dos meus filhos ou o meu imóvel?",
@@ -1479,7 +1479,7 @@
     "summary": "O que a medida protetiva registra, o que aparece numa certidão de antecedentes e como ela pode repercutir em concurso, emprego e viagem.",
     "cover": "img/medida-protetiva-aparece-em-antecedentes-concurso-emprego-viagem.webp",
     "coverAlt": "Passaporte e certidão sobre uma mesa escura, com luzes de aeroporto ao fundo",
-    "reading": 14
+    "reading": 13
   },
   {
     "title": "Tenho medida protetiva e ela chegou no mesmo lugar que eu: e agora?",
@@ -1489,7 +1489,7 @@
     "summary": "Chegar primeiro não protege ninguém. O que conta é o que você faz depois de perceber a presença dela.",
     "cover": "img/ela-chegou-no-mesmo-lugar-medida-protetiva.webp",
     "coverAlt": "Mesa vazia junto à janela chuvosa de um restaurante à noite, com um homem saindo pela porta",
-    "reading": 13
+    "reading": 12
   },
   {
     "title": "Perdi o emprego e pago pensão. O que fazer?",
@@ -1499,6 +1499,6 @@
     "summary": "A obrigação não para sozinha quando o emprego acaba. O caminho é pedir a revisão ao juiz logo e pagar o que for possível enquanto isso.",
     "cover": "img/perdi-o-emprego-e-pago-pensao-o-que-fazer.webp",
     "coverAlt": "Homem de costas numa cozinha escura, com uma caixa de pertences do trabalho sobre a mesa e chuva na janela",
-    "reading": 12
+    "reading": 11
   }
 ]
