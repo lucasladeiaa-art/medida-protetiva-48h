@@ -199,3 +199,17 @@
 .p-tag { color: #E9E1D2; background: rgba(10,10,12,.55); border-color: rgba(232,226,214,.22); }
 .p-tag-i { color: #D9CBB0; }
 @media (hover: hover) { .poster:hover img { filter: saturate(.85) brightness(.92) contrast(1.05); } }
+
+/* Off-screen rows skip layout until the person approaches (TBT). */
+.row,
+.convite-conexao,
+.caminhos,
+.guias-band,
+#sobre,
+#como-funciona,
+#faq,
+.fechamento,
+#contato {
+  content-visibility: auto;
+  contain-intrinsic-size: auto 22rem;
+}
