@@ -1,5 +1,5 @@
 /* Maleta e Triagem: gavetas da home. Carregadas só ao tocar no botão. Nada sai do aparelho. */
-var V='20261207m1',d=document,w=window;
+var V='20261207m2',d=document,w=window;
 var calmo=w.matchMedia&&w.matchMedia('(prefers-reduced-motion: reduce)').matches;
 function u(p){return new URL(p,import.meta.url).href}
 function art(s){return u('../../artigos/'+s+'.html')}
@@ -114,7 +114,7 @@ export function maleta(cenaId){
   var passo='<p class="gv-l">Escolha a área. O que vem aqui é o primeiro passo, com a fonte de cada número.</p>'+chips+'<div class="gv-passo" aria-live="polite">'+(area?htmlPasso(area):'')+'</div>';
   var pdf='<p class="gv-l">Escolha os prints ou as fotos, na ordem. O PDF é montado no seu aparelho: nenhuma imagem sai daqui.</p>'+
    '<label class="gv-bt gv-pri gv-file"><input type="file" accept="image/*" multiple id="gv-img">Escolher imagens</label>'+
-   '<ol class="gv-mini" id="gv-lista"></ol><div class="gv-row"><button type="button" class="gv-bt gv-pri" id="gv-pdf" disabled>Gerar PDF</button><button type="button" class="gv-bt gv-sec" id="gv-limpa" hidden>Limpar</button></div><p class="gv-st2" id="gv-st" aria-live="polite"></p>'+
+   '<ol class="gv-mini" id="gv-lista"></ol><div class="gv-row"><button type="button" class="gv-bt gv-pri" id="gv-pdf" disabled>Gerar PDF</button><button type="button" class="gv-bt gv-sec" id="gv-limpa" hidden>Limpar</button></div><p class="gv-st2" id="gv-st" aria-live="polite"></p><div class="gv-saida" id="gv-saida" hidden></div>'+
    '<p class="gv-nota">No PJe do Tribunal de Justiça do Maranhão, cada arquivo anexado vai até 10 MB, em PDF, PNG, MP3, OGG ou MP4. Cada tribunal define o seu limite.</p>'+fontes(['pje']);
   var vid='<ol class="gv-ol"><li>Guarde o vídeo original como está. Converta sempre uma cópia.</li><li>O formato aceito no PJe do TJMA é MP4, até 10 MB por anexo.</li><li>Vídeo curto: o conversor da Caixa de Ferramentas transforma em MP4 no próprio aparelho. Vídeo longo: use o computador.</li><li>Vídeo maior que o limite pode seguir pelo PJe Mídias, enviado pelo advogado do processo, também em MP4.</li></ol>'+
    '<a class="gv-bt gv-pri" href="'+u('../../caixa-de-ferramentas/#f-video')+'">Abrir o conversor de vídeo</a>'+fontes(['pje','pjm']);
@@ -135,20 +135,48 @@ var pdfLib=null;
 function carregaPdfLib(){if(w.PDFLib)return Promise.resolve(w.PDFLib);if(pdfLib)return pdfLib;pdfLib=new Promise(function(ok,no){var s=d.createElement('script');s.src=u('../../caixa-de-ferramentas/vendor/pdf-lib.min.js');s.onload=function(){w.PDFLib?ok(w.PDFLib):no()};s.onerror=function(){pdfLib=null;no()};d.head.appendChild(s)});return pdfLib}
 function jpeg(f,max){return new Promise(function(ok,no){var url=URL.createObjectURL(f),im=new Image();im.onload=function(){var k=Math.min(1,max/Math.max(im.naturalWidth,im.naturalHeight)),cw=Math.round(im.naturalWidth*k),ch=Math.round(im.naturalHeight*k),c=d.createElement('canvas');c.width=cw;c.height=ch;var x=c.getContext('2d');x.fillStyle='#fff';x.fillRect(0,0,cw,ch);x.drawImage(im,0,0,cw,ch);URL.revokeObjectURL(url);c.toBlob(function(b){if(!b)return no();b.arrayBuffer().then(function(a){ok({b:a,w:cw,h:ch})})},'image/jpeg',.82)};im.onerror=function(){URL.revokeObjectURL(url);no()};im.src=url})}
 function mb(n){return (n/1048576).toLocaleString('pt-BR',{maximumFractionDigits:1})+' MB'}
+function inApp(){var ua=navigator.userAgent||'';if(/Instagram/i.test(ua))return 'instagram';if(/FBAN|FBAV|FB_IAB/i.test(ua))return 'facebook';return ''}
+function podeCompartilhar(file){try{return !!(file&&navigator.canShare&&navigator.canShare({files:[file]}))}catch(e){return false}}
+function copiarTexto(txt,btn,okTxt,voltaTxt){function ok(){btn.textContent=okTxt;setTimeout(function(){btn.textContent=voltaTxt},2200)}function falha(){var t=d.createElement('textarea');t.value=txt;t.setAttribute('readonly','');t.style.cssText='position:fixed;left:-9999px;top:0';d.body.appendChild(t);t.select();try{d.execCommand('copy');ok()}catch(e){btn.textContent='Não deu para copiar'}t.remove()}if(navigator.clipboard&&navigator.clipboard.writeText)navigator.clipboard.writeText(txt).then(ok).catch(falha);else falha()}
 function ferramentaPdf(r){
- var inp=r.querySelector('#gv-img'),lista=r.querySelector('#gv-lista'),go=r.querySelector('#gv-pdf'),lp=r.querySelector('#gv-limpa'),st=r.querySelector('#gv-st'),itens=[];
- function desenha(){lista.innerHTML='';itens.forEach(function(f,i){var li=d.createElement('li');li.innerHTML='<span class="gv-n">'+(i+1)+'</span><span class="gv-nm"></span><button type="button" aria-label="Subir">↑</button><button type="button" aria-label="Tirar">✕</button>';li.querySelector('.gv-nm').textContent=f.name;var bs=li.querySelectorAll('button');bs[0].disabled=i===0;bs[0].addEventListener('click',function(){itens.splice(i-1,0,itens.splice(i,1)[0]);desenha()});bs[1].addEventListener('click',function(){itens.splice(i,1);desenha()});lista.appendChild(li)});go.disabled=!itens.length;lp.hidden=!itens.length;if(itens.length){st.textContent=itens.length+(itens.length>1?' imagens na ordem acima.':' imagem.');carregaPdfLib().catch(function(){})}else st.textContent=''}
- inp.addEventListener('change',function(){[].forEach.call(inp.files||[],function(f){if(/^image\//.test(f.type))itens.push(f)});inp.value='';desenha()});
+ var inp=r.querySelector('#gv-img'),lista=r.querySelector('#gv-lista'),go=r.querySelector('#gv-pdf'),lp=r.querySelector('#gv-limpa'),st=r.querySelector('#gv-st'),saida=r.querySelector('#gv-saida'),itens=[],blobUrl='',revT=0;
+ function soltaUrl(){if(revT)clearTimeout(revT);revT=0;if(blobUrl){URL.revokeObjectURL(blobUrl);blobUrl=''}}
+ function escondeSaida(){saida.hidden=true;saida.innerHTML='';soltaUrl()}
+ function desenha(){lista.innerHTML='';itens.forEach(function(f,i){var li=d.createElement('li');li.innerHTML='<span class="gv-n">'+(i+1)+'</span><span class="gv-nm"></span><button type="button" aria-label="Subir">↑</button><button type="button" aria-label="Tirar">✕</button>';li.querySelector('.gv-nm').textContent=f.name;var bs=li.querySelectorAll('button');bs[0].disabled=i===0;bs[0].addEventListener('click',function(){itens.splice(i-1,0,itens.splice(i,1)[0]);desenha()});bs[1].addEventListener('click',function(){itens.splice(i,1);desenha()});lista.appendChild(li)});go.disabled=!itens.length;lp.hidden=!itens.length;if(!itens.length){st.textContent='';escondeSaida()}else{if(saida.hidden)st.textContent=itens.length+(itens.length>1?' imagens na ordem acima.':' imagem.');carregaPdfLib().catch(function(){})}}
+ inp.addEventListener('change',function(){[].forEach.call(inp.files||[],function(f){if(/^image\//.test(f.type))itens.push(f)});inp.value='';escondeSaida();desenha()});
  lp.addEventListener('click',function(){itens=[];desenha()});
- go.addEventListener('click',function(){if(!itens.length)return;go.disabled=true;st.textContent='Montando o PDF no seu aparelho…';
+ function mostraSaida(bl,nome){
+  soltaUrl();
+  blobUrl=URL.createObjectURL(bl);
+  var url=blobUrl;
+  revT=setTimeout(function(){if(blobUrl===url){URL.revokeObjectURL(url);blobUrl='';revT=0}},60000);
+  var file=null;try{file=new File([bl],nome,{type:'application/pdf',lastModified:Date.now()})}catch(e){}
+  var compartilhavel=podeCompartilhar(file),app=inApp();
+  st.textContent='Pronto: '+nome+', '+mb(bl.size)+'.'+(bl.size>10485760?' Passou de 10 MB: divida as imagens em dois PDFs.':'');
+  var h='';
+  if(app==='instagram')h+='<p class="gv-ig">No navegador do Instagram o download pode não funcionar. Toque em <b class="gv-kbd">⋮</b> e escolha “Abrir no navegador”.</p>';
+  else if(app==='facebook')h+='<p class="gv-ig">No navegador do Facebook o download pode não funcionar. Toque em <b class="gv-kbd">⋮</b> e escolha “Abrir no navegador”.</p>';
+  h+='<div class="gv-row gv-saida-bts">';
+  if(compartilhavel)h+='<button type="button" class="gv-bt gv-pri" id="gv-share">Compartilhar / salvar PDF</button>';
+  h+='<a class="gv-bt '+(compartilhavel?'gv-sec':'gv-pri')+'" id="gv-baixar" download="'+esc(nome)+'" href="'+url+'">Baixar PDF</a>';
+  h+='<a class="gv-bt gv-sec" id="gv-abrir" href="'+url+'" target="_blank" rel="noopener">Abrir o PDF</a>';
+  if(app)h+='<button type="button" class="gv-bt gv-sec" id="gv-copia">Copiar o link desta página</button>';
+  h+='</div>';
+  saida.innerHTML=h;saida.hidden=false;
+  if(compartilhavel)saida.querySelector('#gv-share').addEventListener('click',function(){navigator.share({files:[file],title:nome}).catch(function(e){if(e&&e.name==='AbortError')return;st.textContent='Não deu para compartilhar. Tente baixar ou abrir o PDF.'})});
+  if(app)saida.querySelector('#gv-copia').addEventListener('click',function(){copiarTexto(location.origin+location.pathname,saida.querySelector('#gv-copia'),'Link copiado','Copiar o link desta página')});
+  saida.scrollIntoView({block:'nearest',behavior:calmo?'auto':'smooth'});
+  if(!app){var a=saida.querySelector('#gv-baixar');try{a.click()}catch(e){}}
+ }
+ go.addEventListener('click',function(){if(!itens.length)return;go.disabled=true;escondeSaida();st.textContent='Montando o PDF no seu aparelho…';
   carregaPdfLib().then(function(L){return L.PDFDocument.create().then(function(doc){var A4=[595.28,841.89],M=28,ch=Promise.resolve();
    itens.forEach(function(f,i){ch=ch.then(function(){st.textContent='Imagem '+(i+1)+' de '+itens.length+'…';return jpeg(f,2000).then(function(j){return doc.embedJpg(j.b).then(function(im){var p=doc.addPage(A4),k=Math.min((A4[0]-2*M)/j.w,(A4[1]-2*M)/j.h),wd=j.w*k,ht=j.h*k;p.drawImage(im,{x:(A4[0]-wd)/2,y:(A4[1]-ht)/2,width:wd,height:ht})})})})});
    return ch.then(function(){doc.setTitle('Provas organizadas');doc.setProducer('lucasladeia.com.br, gerado no aparelho');return doc.save()})})}).then(function(bytes){
-   var bl=new Blob([bytes],{type:'application/pdf'}),a=d.createElement('a'),dt=new Date(),nome='provas-'+dt.getFullYear()+'-'+String(dt.getMonth()+1).padStart(2,'0')+'-'+String(dt.getDate()).padStart(2,'0')+'.pdf';
-   a.href=URL.createObjectURL(bl);a.download=nome;d.body.appendChild(a);a.click();setTimeout(function(){URL.revokeObjectURL(a.href);a.remove()},4000);
-   st.textContent='Pronto: '+nome+', '+mb(bl.size)+'.'+(bl.size>10485760?' Passou de 10 MB: divida as imagens em dois PDFs.':'');go.disabled=false})
+   var bl=new Blob([bytes],{type:'application/pdf'}),dt=new Date(),nome='provas-'+dt.getFullYear()+'-'+String(dt.getMonth()+1).padStart(2,'0')+'-'+String(dt.getDate()).padStart(2,'0')+'.pdf';
+   mostraSaida(bl,nome);go.disabled=false})
   .catch(function(){st.textContent='Não deu certo com essas imagens. Tente menos imagens por vez ou use a Caixa de Ferramentas.';go.disabled=false})});
 }
+
 
 /* ---------- TRIAGEM ---------- */
 var Q1=[

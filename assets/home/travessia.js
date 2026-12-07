@@ -28,7 +28,7 @@ sec.addEventListener('touchstart',function(e){if(e.target.closest('.hud,a,button
 sec.addEventListener('touchend',function(e){if(x0==null)return;var t=e.changedTouches[0],dx=t.clientX-x0,dy=t.clientY-y0;x0=null;if(Math.abs(dx)>50&&Math.abs(dx)>Math.abs(dy)*1.4)vai(Math.max(0,Math.min(cenas.length-1,idx+(dx<0?1:-1))))},{passive:true});
 sec.addEventListener('keydown',function(e){if(e.target.closest('input,textarea'))return;if(e.key==='ArrowRight')vai(Math.min(cenas.length-1,idx+1));else if(e.key==='ArrowLeft')vai(Math.max(0,idx-1))});
 var JB=(d.currentScript&&d.currentScript.src)||location.href,GV=null;
-function gaveta(){if(!GV)GV=import(new URL('gaveta.js?v=20261207m1',JB).href).catch(function(e){GV=null;throw e});return GV}
+function gaveta(){if(!GV)GV=import(new URL('gaveta.js?v=20261207m2',JB).href).catch(function(e){GV=null;throw e});return GV}
 sec.querySelector('.lado-maleta').addEventListener('click',function(){gaveta().then(function(m){m.maleta(cena(idx).dataset.id)}).catch(function(){location.href=new URL('../../caixa-de-ferramentas/',JB).href})});
 sec.querySelector('.lado-triagem').addEventListener('click',function(){gaveta().then(function(m){m.triagem()}).catch(function(){})});
 [].forEach.call(sec.querySelectorAll('.lado'),function(b){b.addEventListener('pointerenter',function(){gaveta().catch(function(){})},{once:true})});
