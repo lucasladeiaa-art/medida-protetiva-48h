@@ -1,5 +1,185 @@
 [
   {
+    "title": "Posso perder a guarda do meu filho?",
+    "slug": "posso-perder-a-guarda-do-meu-filho",
+    "area": "familia",
+    "date": "2026-12-07",
+    "summary": "A guarda pode ser alterada por descumprimento, risco ou alienação parental, sempre pelo interesse do filho. Veja o que a lei diz e o que fazer.",
+    "cover": "img/posso-perder-a-guarda-do-meu-filho.webp",
+    "coverAlt": "Mochila escolar infantil pendurada em uma cadeira vazia numa cozinha escura, com luz azul vinda da janela",
+    "reading": 2
+  },
+  {
+    "title": "Quero me separar, mas a outra pessoa não aceita. E agora?",
+    "slug": "quero-me-separar-mas-a-outra-pessoa-nao-aceita",
+    "area": "familia",
+    "date": "2026-12-07",
+    "summary": "O divórcio não depende da concordância do outro cônjuge. Sem acordo, é pedido ao juiz, e a partilha pode vir depois.",
+    "cover": "img/quero-me-separar-mas-a-outra-pessoa-nao-aceita.webp",
+    "coverAlt": "Duas alianças sobre uma mesa de madeira escura, afastadas uma da outra, sob uma luz azul fria vinda da janela",
+    "reading": 2
+  },
+  {
+    "title": "Quem fica na casa depois da separação?",
+    "slug": "quem-fica-na-casa-depois-da-separacao",
+    "area": "familia",
+    "date": "2026-12-07",
+    "summary": "Não há regra automática sobre quem fica na casa. Veja os critérios usados, a separação de corpos e o aluguel pelo uso exclusivo.",
+    "cover": "img/quem-fica-na-casa-depois-da-separacao.webp",
+    "coverAlt": "Sala de estar vazia à noite com um sofá e caixas de mudança fechadas, iluminada por luz azul da rua",
+    "reading": 2
+  },
+  {
+    "title": "Herança entra na partilha do divórcio?",
+    "slug": "heranca-entra-na-partilha",
+    "area": "familia",
+    "date": "2026-12-07",
+    "summary": "Na comunhão parcial, a herança de um só fica fora da partilha. Rendimentos dela e herança deixada ao casal entram. Veja as regras.",
+    "cover": "img/heranca-entra-na-partilha.webp",
+    "coverAlt": "Caixa de madeira antiga aberta sobre uma mesa escura com papéis amarelados e uma chave, sob luz azul",
+    "reading": 2
+  },
+  {
+    "title": "O imóvel está no nome dele. Tenho direito?",
+    "slug": "imovel-no-nome-dele-tenho-direito",
+    "area": "familia",
+    "date": "2026-12-07",
+    "summary": "Imóvel comprado durante o casamento ou a união estável entra na partilha mesmo no nome de um só. Veja exceções e financiamento.",
+    "cover": "img/imovel-no-nome-dele-tenho-direito.webp",
+    "coverAlt": "Chave de casa sobre uma escritura dobrada numa mesa escura, com a janela azul de um prédio ao fundo",
+    "reading": 2
+  },
+  {
+    "title": "Quero mudar de cidade com meu filho. Preciso da autorização do outro?",
+    "slug": "quero-mudar-de-cidade-com-meu-filho",
+    "area": "familia",
+    "date": "2026-12-07",
+    "summary": "Mudar a residência do filho para outro município exige consentimento dos dois pais ou autorização judicial. Veja o que o juiz avalia.",
+    "cover": "img/quero-mudar-de-cidade-com-meu-filho.webp",
+    "coverAlt": "Caixas de mudança e uma mochila infantil junto à porta de um apartamento escuro, luz azul da rua na janela",
+    "reading": 2
+  },
+  {
+    "title": "Moramos em cidades diferentes. Como fica a convivência com meu filho?",
+    "slug": "moramos-em-cidades-diferentes-como-fica-a-convivencia",
+    "area": "familia",
+    "date": "2026-12-07",
+    "summary": "Pais em cidades diferentes: a convivência se adapta com férias, feriados, períodos maiores e contato por vídeo. Veja como fixar.",
+    "cover": "img/moramos-em-cidades-diferentes-como-fica-a-convivencia.webp",
+    "coverAlt": "Estrada noturna vista do banco de trás de um carro, com luzes azuis distantes e uma mochila infantil no assento",
+    "reading": 2
+  },
+  {
+    "title": "O outro genitor não devolveu meu filho no dia combinado. O que fazer?",
+    "slug": "o-ex-nao-devolveu-meu-filho-no-dia-combinado",
+    "area": "familia",
+    "date": "2026-12-07",
+    "summary": "Filho não devolvido no dia combinado: registre, tente contato e, se a retenção continuar, peça ao juiz a entrega com urgência.",
+    "cover": "img/o-ex-nao-devolveu-meu-filho-no-dia-combinado.webp",
+    "coverAlt": "Relógio de parede marcando quase meia-noite numa sala escura, com um par de chinelos junto à porta, luz azul",
+    "reading": 2
+  },
+  {
+    "title": "Meu filho não quer ir para a casa do outro genitor. E agora?",
+    "slug": "meu-filho-nao-quer-ir-para-a-casa-do-outro-genitor",
+    "area": "familia",
+    "date": "2026-12-07",
+    "summary": "Recusa do filho em ir ao outro genitor: ouvir, investigar a causa e levar ao juiz, sem forçar nem usar a recusa como arma.",
+    "cover": "img/meu-filho-nao-quer-ir-para-a-casa-do-outro-genitor.webp",
+    "coverAlt": "Quarto infantil escuro com uma mochila no chão ao lado da cama, iluminado por luz azul de uma luminária",
+    "reading": 2
+  },
+  {
+    "title": "Posso viajar ao exterior com meu filho sem autorização do outro genitor?",
+    "slug": "viagem-ao-exterior-com-filho-sem-autorizacao-do-outro",
+    "area": "familia",
+    "date": "2026-12-07",
+    "summary": "Viagem internacional com um dos pais exige autorização do outro com firma reconhecida ou autorização judicial. Veja como pedir.",
+    "cover": "img/viagem-ao-exterior-com-filho-sem-autorizacao-do-outro.webp",
+    "coverAlt": "Passaporte e cartão de embarque sobre uma mala infantil num saguão de aeroporto escuro iluminado de azul",
+    "reading": 2
+  },
+  {
+    "title": "O outro genitor decide escola e saúde do meu filho sem me consultar. Pode?",
+    "slug": "o-outro-genitor-decide-escola-e-saude-sem-me-consultar",
+    "area": "familia",
+    "date": "2026-12-07",
+    "summary": "Guarda compartilhada exige decisões conjuntas sobre escola e saúde. Escolas e clínicas devem informar os dois pais. Veja como agir.",
+    "cover": "img/o-outro-genitor-decide-escola-e-saude-sem-me-consultar.webp",
+    "coverAlt": "Duas folhas de formulário sobre uma mesa escura de cozinha, sob a luz azul de uma luminária",
+    "reading": 2
+  },
+  {
+    "title": "Ele passou bens para o nome de parentes antes da separação. O que posso fazer?",
+    "slug": "bens-transferidos-para-parentes-antes-da-separacao",
+    "area": "familia",
+    "date": "2026-12-07",
+    "summary": "Transferências simuladas para esvaziar a partilha podem ser anuladas. Veja os sinais, as provas e as medidas de proteção.",
+    "cover": "img/bens-transferidos-para-parentes-antes-da-separacao.webp",
+    "coverAlt": "Pasta com documentos de transferência e chaves de carro sobre uma mesa escura, com luz azul vinda da janela",
+    "reading": 2
+  },
+  {
+    "title": "Descobri uma conta ou investimento escondido. Entra na partilha?",
+    "slug": "conta-ou-investimento-escondido-entra-na-partilha",
+    "area": "familia",
+    "date": "2026-12-07",
+    "summary": "Valores acumulados durante a união entram na partilha mesmo em conta de um só. Veja como provar e pedir informações bancárias.",
+    "cover": "img/conta-ou-investimento-escondido-entra-na-partilha.webp",
+    "coverAlt": "Extrato bancário dobrado sob uma calculadora numa mesa escura, iluminado por uma tela azul de notebook",
+    "reading": 2
+  },
+  {
+    "title": "Tenho empresa e vou me divorciar. O que acontece com as quotas e os lucros?",
+    "slug": "tenho-empresa-e-vou-me-divorciar",
+    "area": "familia",
+    "date": "2026-12-07",
+    "summary": "Quotas adquiridas durante a união se comunicam, mas o ex-cônjuge recebe o valor apurado, não a posição de sócio. Veja as regras.",
+    "cover": "img/tenho-empresa-e-vou-me-divorciar.webp",
+    "coverAlt": "Mesa de escritório escura com um contrato social, uma caneta e um carimbo, sob a luz azul de uma janela urbana",
+    "reading": 2
+  },
+  {
+    "title": "O outro ganha mais do que declara. Como provar a renda para a pensão?",
+    "slug": "o-outro-ganha-mais-do-que-declara-na-pensao",
+    "area": "familia",
+    "date": "2026-12-07",
+    "summary": "A pensão segue os recursos reais de quem paga. Veja como sinais de padrão de vida e informações oficiais ajudam a provar a renda.",
+    "cover": "img/o-outro-ganha-mais-do-que-declara-na-pensao.webp",
+    "coverAlt": "Chave de carro e um celular com foto de praia sobre uma mesa escura, sob luz azul e violeta",
+    "reading": 2
+  },
+  {
+    "title": "Escola, plano de saúde e atividades entram na pensão?",
+    "slug": "escola-plano-de-saude-e-atividades-entram-na-pensao",
+    "area": "familia",
+    "date": "2026-12-07",
+    "summary": "A pensão cobre necessidades do filho, incluindo educação. Despesas extras dependem do acordo ou da decisão. Veja como organizar.",
+    "cover": "img/escola-plano-de-saude-e-atividades-entram-na-pensao.webp",
+    "coverAlt": "Mochila escolar, chuteira infantil e um cartão em branco sobre uma superfície escura, luz azul e violeta",
+    "reading": 2
+  },
+  {
+    "title": "Posso pagar as despesas do meu filho direto em vez de depositar a pensão?",
+    "slug": "posso-pagar-as-despesas-direto-em-vez-de-depositar-a-pensao",
+    "area": "familia",
+    "date": "2026-12-07",
+    "summary": "Pagar despesas diretamente só abate a pensão se o acordo ou a decisão permitirem. Veja o risco e como mudar a forma de pagamento.",
+    "cover": "img/posso-pagar-as-despesas-direto-em-vez-de-depositar-a-pensao.webp",
+    "coverAlt": "Pilha de recibos ao lado de um celular com aplicativo de banco, numa mesa escura sob luz azul",
+    "reading": 2
+  },
+  {
+    "title": "Já sou casado. Posso mudar o regime de bens?",
+    "slug": "mudar-o-regime-de-bens-depois-de-casado",
+    "area": "familia",
+    "date": "2026-12-07",
+    "summary": "O regime de bens pode ser alterado depois do casamento, com autorização judicial e pedido motivado dos dois. Veja o procedimento.",
+    "cover": "img/mudar-o-regime-de-bens-depois-de-casado.webp",
+    "coverAlt": "Mãos de um casal com alianças sobre uma folha em branco numa mesa escura, sem rostos visíveis",
+    "reading": 2
+  },
+  {
     "title": "Posso perder meus filhos por causa da medida protetiva?",
     "slug": "medida-protetiva-posso-perder-meus-filhos",
     "area": "medida-protetiva",
