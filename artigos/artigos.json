@@ -1,5 +1,215 @@
 [
   {
+    "title": "Posso perder meus filhos por causa da medida protetiva?",
+    "slug": "medida-protetiva-posso-perder-meus-filhos",
+    "area": "medida-protetiva",
+    "date": "2026-12-07",
+    "summary": "A medida protetiva não retira a guarda sozinha, mas pode restringir visitas e influenciar a decisão de guarda. Entenda o que a lei diz.",
+    "cover": "img/medida-protetiva-posso-perder-meus-filhos.webp",
+    "coverAlt": "Par de tênis infantis ao lado de uma porta fechada, em um corredor escuro iluminado por uma faixa de luz azul",
+    "reading": 3
+  },
+  {
+    "title": "Medida protetiva tem prazo para acabar?",
+    "slug": "medida-protetiva-tem-prazo-para-acabar",
+    "area": "medida-protetiva",
+    "date": "2026-12-07",
+    "summary": "A medida protetiva vigora enquanto persistir o risco, segundo a Lei Maria da Penha. Veja quando ela termina e como pedir revisão.",
+    "cover": "img/medida-protetiva-tem-prazo-para-acabar.webp",
+    "coverAlt": "Calendário de parede escuro com dias riscados, iluminado de lado por luz azul fria sobre uma mesa vazia",
+    "reading": 2
+  },
+  {
+    "title": "Recebi medida protetiva. Posso trabalhar normalmente?",
+    "slug": "medida-protetiva-posso-trabalhar-normalmente",
+    "area": "medida-protetiva",
+    "date": "2026-12-07",
+    "summary": "A medida protetiva não proíbe trabalhar, mas pode proibir lugares e aproximação. Veja o que fazer se o trabalho coincide com a pessoa protegida.",
+    "cover": "img/medida-protetiva-posso-trabalhar-normalmente.webp",
+    "coverAlt": "Mesa de escritório à noite com crachá, chaves e celular, luz azul vindo de uma janela com a cidade ao fundo",
+    "reading": 2
+  },
+  {
+    "title": "Sofro violência psicológica. Como provar?",
+    "slug": "violencia-psicologica-como-provar",
+    "area": "medida-protetiva",
+    "date": "2026-12-07",
+    "summary": "A violência psicológica é crime (CP, art. 147-B) e forma de violência da Lei Maria da Penha. Veja como documentar e pedir proteção.",
+    "cover": "img/violencia-psicologica-como-provar.webp",
+    "coverAlt": "Celular sobre um lençol amarrotado, com a tela acesa em luz azul num quarto escuro, sem rosto visível",
+    "reading": 2
+  },
+  {
+    "title": "Fui intimado de uma medida protetiva e não consigo ver o processo. Como saber o que foi decidido?",
+    "slug": "fui-intimado-da-medida-protetiva-nao-consigo-ver-o-processo",
+    "area": "medida-protetiva",
+    "date": "2026-12-07",
+    "summary": "Processos de medida protetiva costumam ser sigilosos. Veja como acessar a decisão e os autos por advogado e o que cumprir enquanto isso.",
+    "cover": "img/fui-intimado-da-medida-protetiva-nao-consigo-ver-o-processo.webp",
+    "coverAlt": "Tela de computador com uma página de consulta processual vazia e um cadeado, em sala escura com luz azul",
+    "reading": 2
+  },
+  {
+    "title": "A medida protetiva foi revogada. Ainda fica alguma coisa contra mim?",
+    "slug": "medida-protetiva-revogada-o-que-fica-registrado",
+    "area": "medida-protetiva",
+    "date": "2026-12-07",
+    "summary": "Com a revogação, as restrições acabam. Inquéritos e processos sobre os mesmos fatos seguem seu curso. Veja o que conferir depois.",
+    "cover": "img/medida-protetiva-revogada-o-que-fica-registrado.webp",
+    "coverAlt": "Documento sobre uma mesa escura com um carimbo ao lado, iluminado por uma luz azul suave vinda da janela",
+    "reading": 2
+  },
+  {
+    "title": "Ele me segue e aparece onde estou, mas nunca ameaçou. Isso é crime?",
+    "slug": "ele-me-persegue-mas-nunca-ameacou-isso-e-crime",
+    "area": "medida-protetiva",
+    "date": "2026-12-07",
+    "summary": "Perseguir alguém de forma reiterada, invadindo sua liberdade ou privacidade, é crime mesmo sem ameaça. Saiba como registrar e se proteger.",
+    "cover": "img/ele-me-persegue-mas-nunca-ameacou-isso-e-crime.webp",
+    "coverAlt": "Rua urbana à noite vista por trás de uma janela, com um carro parado ao longe sob a luz azul de um poste",
+    "reading": 2
+  },
+  {
+    "title": "Ele vigia meu celular, minhas redes e minha localização. O que posso fazer?",
+    "slug": "ele-vigia-meu-celular-e-minha-localizacao",
+    "area": "medida-protetiva",
+    "date": "2026-12-07",
+    "summary": "Controlar celular, redes e localização é violência psicológica e pode ser crime. Veja como proteger o aparelho com segurança e pedir proteção.",
+    "cover": "img/ele-vigia-meu-celular-e-minha-localizacao.webp",
+    "coverAlt": "Celular sobre uma mesa escura com um ponto de localização aceso na tela e reflexo azul, sem pessoas na cena",
+    "reading": 2
+  },
+  {
+    "title": "Tenho medo de voltar para casa. O que fazer antes da medida protetiva?",
+    "slug": "tenho-medo-de-voltar-para-casa-o-que-fazer",
+    "area": "medida-protetiva",
+    "date": "2026-12-07",
+    "summary": "Diante do medo de voltar para casa: 190 em emergência, 180 para orientação. A lei garante proteção policial e permite afastar o agressor do lar.",
+    "cover": "img/tenho-medo-de-voltar-para-casa-o-que-fazer.webp",
+    "coverAlt": "Porta de apartamento entreaberta em um corredor escuro, com uma faixa de luz azul no chão e um molho de chaves no tapete",
+    "reading": 2
+  },
+  {
+    "title": "Ele ficou com meus documentos, meu cartão e meu dinheiro. Isso é violência?",
+    "slug": "ele-ficou-com-meus-documentos-e-meu-dinheiro-violencia-patrimonial",
+    "area": "medida-protetiva",
+    "date": "2026-12-07",
+    "summary": "Reter ou destruir documentos, bens e dinheiro é violência patrimonial. Veja as medidas de proteção patrimonial da Lei Maria da Penha.",
+    "cover": "img/ele-ficou-com-meus-documentos-e-meu-dinheiro-violencia-patrimonial.webp",
+    "coverAlt": "Carteira aberta e vazia sobre uma mesa escura, ao lado de um documento de identidade e uma chave, sob luz azul",
+    "reading": 2
+  },
+  {
+    "title": "Ele manda recados e ameaças por parentes e amigos. Como provar?",
+    "slug": "ameacas-por-parentes-e-amigos-como-provar",
+    "area": "medida-protetiva",
+    "date": "2026-12-07",
+    "summary": "Ameaças e recados enviados por terceiros podem ser crime e violar a medida protetiva. Veja como documentar e o que pedir.",
+    "cover": "img/ameacas-por-parentes-e-amigos-como-provar.webp",
+    "coverAlt": "Dois celulares sobre uma mesa escura, um com mensagem recebida, iluminados por luz azul, sem rostos na cena",
+    "reading": 2
+  },
+  {
+    "title": "Posso ser preso sem ter recebido intimação?",
+    "slug": "posso-ser-preso-sem-ter-recebido-intimacao",
+    "area": "criminal",
+    "date": "2026-12-07",
+    "summary": "Ninguém é preso sem flagrante ou ordem judicial, mas a ordem pode ser cumprida sem intimação prévia. Entenda quando e o que fazer.",
+    "cover": "img/posso-ser-preso-sem-ter-recebido-intimacao.webp",
+    "coverAlt": "Porta de casa vista do corredor escuro, com a luz azul de uma viatura refletida no chão, sem pessoas visíveis",
+    "reading": 2
+  },
+  {
+    "title": "Fui preso em flagrante. Posso sair pagando fiança?",
+    "slug": "fui-preso-em-flagrante-posso-sair-pagando-fianca",
+    "area": "criminal",
+    "date": "2026-12-07",
+    "summary": "A fiança pode ser concedida pelo delegado em crimes com pena máxima de até 4 anos; nos demais casos, pelo juiz. Veja as exceções.",
+    "cover": "img/fui-preso-em-flagrante-posso-sair-pagando-fianca.webp",
+    "coverAlt": "Balcão de delegacia à noite com papéis e uma caneta, iluminado por luz azul fria, sem pessoas visíveis",
+    "reading": 2
+  },
+  {
+    "title": "Prints de conversa podem me condenar?",
+    "slug": "prints-de-conversa-podem-me-condenar",
+    "area": "criminal",
+    "date": "2026-12-07",
+    "summary": "Prints são prova frágil: podem ser editados ou tirados de contexto. Veja os limites legais e como a defesa trabalha com eles.",
+    "cover": "img/prints-de-conversa-podem-me-condenar.webp",
+    "coverAlt": "Várias capturas de tela impressas espalhadas sobre uma mesa escura, com uma lupa e luz azul lateral",
+    "reading": 2
+  },
+  {
+    "title": "A polícia bateu na minha porta. Sou obrigado a abrir?",
+    "slug": "a-policia-bateu-na-minha-porta-sou-obrigado-a-abrir",
+    "area": "criminal",
+    "date": "2026-12-07",
+    "summary": "A casa é inviolável, salvo flagrante, desastre, socorro ou mandado judicial cumprido de dia. Veja o que fazer em cada situação.",
+    "cover": "img/a-policia-bateu-na-minha-porta-sou-obrigado-a-abrir.webp",
+    "coverAlt": "Porta de madeira fechada vista de dentro de casa, com a luz azul de uma viatura passando pela fresta inferior",
+    "reading": 2
+  },
+  {
+    "title": "Recebi uma denúncia criminal. Agora sou réu?",
+    "slug": "recebi-uma-denuncia-criminal-agora-sou-reu",
+    "area": "criminal",
+    "date": "2026-12-07",
+    "summary": "Investigado, indiciado e réu são etapas diferentes. Você vira réu quando o juiz recebe a denúncia. Veja o que muda e o prazo de defesa.",
+    "cover": "img/recebi-uma-denuncia-criminal-agora-sou-reu.webp",
+    "coverAlt": "Pasta de processo fechada sobre uma mesa escura com a etiqueta em branco, iluminada por luz azul de luminária",
+    "reading": 2
+  },
+  {
+    "title": "Já respondi à acusação. O que acontece até a sentença?",
+    "slug": "ja-respondi-a-acusacao-o-que-acontece-ate-a-sentenca",
+    "area": "criminal",
+    "date": "2026-12-07",
+    "summary": "Depois da resposta à acusação: absolvição sumária ou audiência, depois alegações, sentença e apelação em 5 dias. Veja cada etapa.",
+    "cover": "img/ja-respondi-a-acusacao-o-que-acontece-ate-a-sentenca.webp",
+    "coverAlt": "Corredor de fórum vazio à noite, com bancos de madeira e portas fechadas, iluminado por luz azul",
+    "reading": 2
+  },
+  {
+    "title": "Fui absolvido. O processo some dos meus registros?",
+    "slug": "fui-absolvido-o-processo-some-dos-meus-registros",
+    "area": "criminal",
+    "date": "2026-12-07",
+    "summary": "A absolvição encerra as medidas cautelares. O que aparece em certidões depende do órgão emissor. Veja como conferir e corrigir.",
+    "cover": "img/fui-absolvido-o-processo-some-dos-meus-registros.webp",
+    "coverAlt": "Folha de sentença sobre uma mesa de madeira escura ao lado de óculos, iluminada pela luz azul de uma janela ao amanhecer",
+    "reading": 2
+  },
+  {
+    "title": "O inquérito foi arquivado. Posso voltar a ser investigado?",
+    "slug": "o-inquerito-foi-arquivado-posso-voltar-a-ser-investigado",
+    "area": "criminal",
+    "date": "2026-12-07",
+    "summary": "O arquivamento por falta de provas permite reabrir a investigação com notícia de provas novas (CPP, art. 18; STF, Súmula 524).",
+    "cover": "img/o-inquerito-foi-arquivado-posso-voltar-a-ser-investigado.webp",
+    "coverAlt": "Arquivo de metal com uma gaveta entreaberta e pastas escuras, iluminado por uma faixa de luz azul numa sala vazia",
+    "reading": 2
+  },
+  {
+    "title": "Fui acusado de crime sexual. O que fazer antes do depoimento?",
+    "slug": "fui-acusado-de-crime-sexual-o-que-fazer-antes-do-depoimento",
+    "area": "criminal",
+    "date": "2026-12-07",
+    "summary": "Diante de acusação de crime sexual: não procurar a vítima, cumprir medidas, preservar provas e conhecer os autos antes de depor.",
+    "cover": "img/fui-acusado-de-crime-sexual-o-que-fazer-antes-do-depoimento.webp",
+    "coverAlt": "Mesa vazia numa sala escura com uma cadeira afastada e um copo de água, sob uma lâmpada fria de luz azul",
+    "reading": 3
+  },
+  {
+    "title": "A acusação contra mim está circulando no trabalho e nas redes. O que posso fazer?",
+    "slug": "a-acusacao-esta-circulando-no-trabalho-e-nas-redes",
+    "area": "criminal",
+    "date": "2026-12-07",
+    "summary": "Acusação exposta nas redes ou no trabalho: preservar provas, não responder no impulso e usar os caminhos legais de remoção e reparação.",
+    "cover": "img/a-acusacao-esta-circulando-no-trabalho-e-nas-redes.webp",
+    "coverAlt": "Celular com várias notificações acesas sobre uma mesa escura de escritório, iluminado por luz azul, sem rostos visíveis",
+    "reading": 2
+  },
+  {
     "title": "Sam Altman e a OpenAI: o conselho que o demitiu e a empresa que o trouxe de volta",
     "slug": "sam-altman-e-a-openai-o-conselho-que-demitiu-e-a-empresa-que-o-trouxe-de-volta",
     "area": "mundo-em-disputa",
