@@ -213,3 +213,13 @@
   content-visibility: auto;
   contain-intrinsic-size: auto 22rem;
 }
+
+/* Header no celular: o botão Conversar cabe sem cortar o nome e a OAB. */
+@media (max-width: 430px) {
+  .site-header .header-inner { gap: .5rem; }
+  .site-header .brand { gap: .5rem; }
+  .header-cta { gap: .3rem; }
+  .header-cta .btn-wa { width: 2.4rem; min-height: 2.4rem; }
+  .brand-name { font-size: .88rem; }
+  .brand-meta { font-size: .66rem; letter-spacing: 0; }
+}
