@@ -78,7 +78,12 @@
     rail.addEventListener('scroll', function () { requestAnimationFrame(upd); }, { passive: true }); upd();
     w.addEventListener('resize', upd);
   }
-  (w.requestIdleCallback || function (f) { setTimeout(f, 200); })(function () { d.querySelectorAll('.row').forEach(arrows); });
+  (w.requestIdleCallback || function (f) { setTimeout(f, 200); })(function () {
+    var rows = [].slice.call(d.querySelectorAll('.row'));
+    if (!('IntersectionObserver' in w)) { rows.forEach(arrows); return; }
+    var ao = new IntersectionObserver(function (es) { es.forEach(function (e) { if (e.isIntersecting) { ao.unobserve(e.target); arrows(e.target); } }); }, { rootMargin: '400px 0px' });
+    rows.forEach(function (r) { ao.observe(r); });
+  });
 
 
   var KEY = 'rp-continue', rowC = d.getElementById('fileira-continue'), railC = d.getElementById('continueRail');
