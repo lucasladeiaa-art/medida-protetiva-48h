@@ -35,6 +35,8 @@ var EXTRA={
   {k:'Consumidor',title:'Nome em cadastro por dívida que eu não reconheço: o que fazer?',summary:'O cadastro precisa ser verdadeiro e comunicado por escrito antes da inscrição.',href:GP+'meu-nome-foi-incluido-em-cadastro-por-divida-que-nao-reconheco.html'},
   {k:'Guia do Passageiro',title:'Compromisso perdido por atraso: indenização',summary:'Lucros cessantes e perda de uma chance: o que diferencia as duas e que provas reunir.',href:GP+'voo-atrasado-compromisso-perdido-indenizacao.html'}],
  con:[
+  {k:'Conexão',title:'Ver o mundo como ele é, segundo Maquiavel',summary:'Maquiavel: ver o mundo como ele é, não como gostaríamos.',href:u('../../conexao/maquiavel-ver-o-mundo-como-ele-e.html')},
+  {k:'Conexão',title:'Clarice Lispector e o silêncio antes de mudar',summary:'Clarice Lispector: o silêncio que vem antes de uma vida mudar.',href:u('../../conexao/clarice-lispector-o-silencio-antes-de-mudar.html')},
   {k:'Conexão',title:'A mente que conta histórias',summary:'Susan David: quando o pensamento soa como verdade.',href:u('../../conexao/agilidade-emocional-como-a-mente-fabrica-historias.html')},
   {k:'Conexão',title:'Como se afastar do pensamento sem fugir dele',summary:'Susan David: nomear a emoção e abrir espaço antes de agir.',href:u('../../conexao/agilidade-emocional-a-tecnica-de-se-afastar-do-pensamento.html')},
   {k:'Conexão',title:'Falar de fora e atravessar a crise',summary:'Susan David e Ethan Kross: a voz de fora nas horas difíceis.',href:u('../../conexao/agilidade-emocional-falar-de-fora-e-atravessar-a-crise.html')},
