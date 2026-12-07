@@ -62,6 +62,8 @@ function acende(){sec.classList.add('viva');bitmap('img/ceu/lua-320.webp',functi
 var rt=0;w.addEventListener('resize',function(){clearTimeout(rt);rt=setTimeout(mede,120)});
 if('IntersectionObserver'in w)new IntersectionObserver(function(es){sec.classList.toggle('fora',!es[0].isIntersecting)}).observe(sec);
 var last=get(KEY),li=IDS.indexOf(last);if(li>0){cenas[0].classList.remove('on');idx=li;carrega(cena(li));cena(li).classList.add('on')}
-mede();chega(true);astro();if(d.fonts&&d.fonts.ready)d.fonts.ready.then(mede);
+chega(false);astro();
+function arranca(){mede();if(d.fonts&&d.fonts.ready)d.fonts.ready.then(mede)}
+(w.requestIdleCallback||function(f){setTimeout(f,200)})(arranca,{timeout:800});
 if(d.readyState==='complete')setTimeout(acende,300);else w.addEventListener('load',function(){(w.requestIdleCallback||function(f){setTimeout(f,300)})(acende)});
 })();

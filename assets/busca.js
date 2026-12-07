@@ -199,7 +199,6 @@
     else open();
   }
 
-  injectCss();
   btn.addEventListener('click', function (e) {
     e.preventDefault();
     toggle();
