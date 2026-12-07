@@ -1,5 +1,43 @@
 [
   {
+    "title": "Sam Altman e a OpenAI: o conselho que o demitiu e a empresa que o trouxe de volta",
+    "slug": "sam-altman-e-a-openai-o-conselho-que-demitiu-e-a-empresa-que-o-trouxe-de-volta",
+    "area": "mundo-em-disputa",
+    "date": "2026-12-07",
+    "summary": "O conselho da OpenAI demitiu Sam Altman em novembro de 2023. Quatro dias depois, um acordo previa a volta dele. Em 2026, a ação de Elon Musk foi extinta por ter sido ajuizada fora do prazo.",
+    "cover": "img/sam-altman-e-a-openai-o-conselho-que-demitiu-e-a-empresa-que-o-trouxe-de-volta.webp",
+    "coverAlt": "Sala de reunião envidraçada e vazia à noite, com cadeiras de couro, um notebook aceso e um crachá em branco sobre a mesa, e a cidade sob chuva na janela",
+    "reading": 4,
+    "linha": "B",
+    "tagline": "O papel dava o poder ao conselho. A empresa decidiu outra coisa.",
+    "posterTitle": "O Conselho",
+    "related": [
+      "scarlett-johansson-a-voz-que-ela-recusou-emprestar",
+      "taylor-swift-e-os-deepfakes-quando-a-imagem-falsa-tem-o-seu-rosto",
+      "o-dano-ja-aconteceu-o-que-documentar-para-pedir-indenizacao"
+    ],
+    "ordem": 17
+  },
+  {
+    "title": "Elizabeth Holmes e a Theranos: a fraude, a condenação e a pena",
+    "slug": "elizabeth-holmes-e-a-theranos-a-fraude-a-condenacao-e-a-pena",
+    "area": "mundo-em-disputa",
+    "date": "2026-12-07",
+    "summary": "Elizabeth Holmes foi condenada em 2022 por fraudar investidores da Theranos e absolvida das acusações relativas a pacientes. A pena, de 11 anos e 3 meses, foi depois reduzida. Ela cumpre a sentença no Texas.",
+    "cover": "img/elizabeth-holmes-e-a-theranos-a-fraude-a-condenacao-e-a-pena.webp",
+    "coverAlt": "Laboratório vazio à noite, com uma lamparina de mesa acesa sobre um frasco de sangue, um aparelho fechado e papéis em branco, e chuva na janela",
+    "reading": 4,
+    "linha": "D",
+    "tagline": "A promessa era uma gota de sangue. A condenação foi por o que se disse aos investidores.",
+    "posterTitle": "Theranos",
+    "related": [
+      "escola-base-a-acusacao-que-a-imprensa-condenou-antes-da-justica",
+      "robinho-a-pena-italiana-cumprida-no-brasil",
+      "o-dano-ja-aconteceu-o-que-documentar-para-pedir-indenizacao"
+    ],
+    "ordem": 18
+  },
+  {
     "title": "Escola Base: a acusação que a imprensa condenou antes da Justiça",
     "slug": "escola-base-a-acusacao-que-a-imprensa-condenou-antes-da-justica",
     "area": "mundo-em-disputa",
