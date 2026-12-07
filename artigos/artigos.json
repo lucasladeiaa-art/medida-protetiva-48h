@@ -1,5 +1,35 @@
 [
   {
+    "title": "Herdei uma arma. Como regularizar?",
+    "slug": "cac-arma-herdada-como-regularizar",
+    "area": "cac",
+    "date": "2026-12-07",
+    "summary": "Arma herdada não passa automaticamente ao herdeiro. Comunique a morte em 90 dias e escolha: transferência autorizada ou entrega à PF.",
+    "cover": "img/cac-arma-herdada-como-regularizar.webp",
+    "coverAlt": "Estojo de madeira antigo fechado sobre uma mesa escura, ao lado de um relógio de bolso, sob luz azul fria",
+    "reading": 2
+  },
+  {
+    "title": "Minha arma foi apreendida. Como recuperar?",
+    "slug": "cac-arma-apreendida-como-recuperar",
+    "area": "cac",
+    "date": "2026-12-07",
+    "summary": "A arma apreendida pode voltar se não interessar mais ao processo e se os requisitos do Estatuto estiverem cumpridos. Veja o pedido.",
+    "cover": "img/cac-arma-apreendida-como-recuperar.webp",
+    "coverAlt": "Maleta preta fechada com uma etiqueta em branco numa prateleira metálica de depósito escuro, sob luz azul",
+    "reading": 3
+  },
+  {
+    "title": "Sou CAC. Posso responder por posse ilegal de arma?",
+    "slug": "cac-posso-responder-por-posse-ilegal-de-arma",
+    "area": "cac",
+    "date": "2026-12-07",
+    "summary": "CAC também responde por posse ou porte ilegal. Registro vencido, cassação sem providência e transporte irregular são os riscos.",
+    "cover": "img/cac-posso-responder-por-posse-ilegal-de-arma.webp",
+    "coverAlt": "Cofre de armas fechado num quarto escuro, com uma pasta de documentos em cima, iluminado por luz azul e violeta",
+    "reading": 3
+  },
+  {
     "title": "Posso perder a guarda do meu filho?",
     "slug": "posso-perder-a-guarda-do-meu-filho",
     "area": "familia",

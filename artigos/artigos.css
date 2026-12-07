@@ -412,3 +412,6 @@ body.artigo { background: var(--bg); }
 .aba-celular-lista-nao li::before{top:.24rem}
 .aba-celular-prazo{margin-top:.7rem;padding:.55rem .75rem;font-size:.95rem}
 .aba-celular-foot{margin-top:.6rem}
+/* nota de conferência de normas (2026-12) */
+.nota-conferencia{margin:0 0 1.5rem;padding:1rem 1.15rem;border-left:4px solid #8ab4ff;background:rgba(120,150,255,.12);border-radius:10px;font-size:1.05rem;line-height:1.55}
+.nota-conferencia strong{display:block;color:#fff;font-size:1.12rem;margin-bottom:.25rem}
