@@ -22,7 +22,6 @@ Conteúdo informativo, de caráter geral: não substitui consulta com advogado, 
 - [Pensão alimentícia, triagem](https://lucasladeia.com.br/pensao/): três perguntas, com base no CPC, no Código Civil e na Lei 5.478/1968.
 - [União estável, triagem](https://lucasladeia.com.br/uniao-estavel/): três perguntas, com base nos arts. 1.723 e 1.725 do Código Civil.
 - [CAC](https://lucasladeia.com.br/cac/): posse, porte, entrega ou apreensão de arma de CAC e a medida protetiva, com a documentação do acervo.
-- [Guias de Proteção em e-book](https://lucasladeia.com.br/materiais/): medida protetiva, CAC e medida protetiva, e Direito de Família.
 - [Caixa de Ferramentas](https://lucasladeia.com.br/caixa-de-ferramentas/): ferramentas gratuitas que rodam no próprio aparelho para organizar prova, como juntar prints em PDF, juntar e separar PDFs, diminuir PDF e converter vídeo para MP4.
 - [Índice de artigos](https://lucasladeia.com.br/artigos/): todos os artigos do site.
 - [Política de privacidade](https://lucasladeia.com.br/privacidade/): como o site trata dados pessoais.
