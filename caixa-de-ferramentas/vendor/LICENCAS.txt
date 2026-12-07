@@ -1,0 +1,10 @@
+Bibliotecas de terceiros usadas pela Caixa de Ferramentas (lucasladeia.com.br/caixa-de-ferramentas/).
+Todas rodam no navegador de quem usa. Nenhum arquivo é enviado a servidor.
+
+- pdf-lib 1.17.1 · licença MIT · https://github.com/Hopding/pdf-lib
+- JSZip 3.10.1 · licença MIT (ou GPLv3) · https://github.com/Stuk/jszip
+- PDF.js (pdfjs-dist) 3.11.174 · licença Apache-2.0 · https://github.com/mozilla/pdf.js
+- @ffmpeg/ffmpeg 0.12.10 · licença MIT · https://github.com/ffmpegwasm/ffmpeg.wasm
+- @ffmpeg/core 0.12.6 (FFmpeg compilado em WebAssembly, com x264) · licença GPL-2.0-or-later
+  Código-fonte correspondente: https://github.com/ffmpegwasm/ffmpeg.wasm/tree/v0.12.6 e https://ffmpeg.org/download.html
+  Pacote publicado: https://www.npmjs.com/package/@ffmpeg/core/v/0.12.6
