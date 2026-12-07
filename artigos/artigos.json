@@ -1,5 +1,315 @@
 [
   {
+    "title": "Recebi uma medida protetiva. Vou ser preso?",
+    "slug": "recebi-uma-medida-protetiva-vou-ser-preso",
+    "area": "medida-protetiva",
+    "date": "2026-12-07",
+    "summary": "A medida protetiva não é prisão nem condenação. O risco de prisão aparece quando a ordem é descumprida.",
+    "cover": "img/recebi-uma-medida-protetiva-vou-ser-preso.webp",
+    "coverAlt": "Envelope oficial com carimbo sobre uma mesa escura, ao lado de um molho de chaves, sob a luz azul da lua vinda da janela",
+    "reading": 2
+  },
+  {
+    "title": "A medida protetiva vale em outra cidade ou estado?",
+    "slug": "medida-protetiva-vale-em-outra-cidade",
+    "area": "medida-protetiva",
+    "date": "2026-12-07",
+    "summary": "A proibição de aproximação e de contato acompanha as pessoas, não o endereço. Mudar de cidade não encerra a medida.",
+    "cover": "img/medida-protetiva-vale-em-outra-cidade.webp",
+    "coverAlt": "Rodovia molhada à noite com placa de saída da cidade e prédios iluminados ao fundo, sob luz azul e violeta",
+    "reading": 2
+  },
+  {
+    "title": "Qual a distância que preciso manter com medida protetiva?",
+    "slug": "medida-protetiva-qual-a-distancia-que-preciso-manter",
+    "area": "medida-protetiva",
+    "date": "2026-12-07",
+    "summary": "A distância não é fixa na lei: é a que o juiz escreveu na decisão. Veja como cumprir e o que fazer se ela se aproximar.",
+    "cover": "img/medida-protetiva-qual-a-distancia-que-preciso-manter.webp",
+    "coverAlt": "Calçada vazia de uma avenida à noite com uma faixa pintada no chão marcando um limite, sob postes de luz azul e névoa violeta",
+    "reading": 2
+  },
+  {
+    "title": "A medida protetiva pode me obrigar a fazer curso ou acompanhamento psicológico?",
+    "slug": "medida-protetiva-pode-obrigar-a-curso-ou-acompanhamento-psicologico",
+    "area": "medida-protetiva",
+    "date": "2026-12-07",
+    "summary": "A Lei Maria da Penha prevê programas de reeducação e acompanhamento psicossocial. Veja o que significa e como cumprir.",
+    "cover": "img/medida-protetiva-pode-obrigar-a-curso-ou-acompanhamento-psicologico.webp",
+    "coverAlt": "Sala comunitária vazia com cadeiras dispostas em círculo, ao entardecer, com luz azul fria entrando pelas janelas",
+    "reading": 2
+  },
+  {
+    "title": "Tenho medida protetiva. Como pago a pensão sem fazer contato?",
+    "slug": "tenho-medida-protetiva-como-pagar-a-pensao-sem-contato",
+    "area": "medida-protetiva",
+    "date": "2026-12-07",
+    "summary": "A proibição de contato não suspende a pensão. Pague pela forma da decisão, sem mensagens; se não houver forma definida, peça ao juiz.",
+    "cover": "img/tenho-medida-protetiva-como-pagar-a-pensao-sem-contato.webp",
+    "coverAlt": "Celular virado para baixo ao lado de um comprovante de depósito e de um giz de cera infantil, sobre uma mesa escura sob luz azul",
+    "reading": 2
+  },
+  {
+    "title": "Homem pode pedir medida protetiva?",
+    "slug": "homem-pode-pedir-medida-protetiva",
+    "area": "medida-protetiva",
+    "date": "2026-12-07",
+    "summary": "A Lei Maria da Penha protege a mulher. O homem ameaçado ou perseguido tem outros caminhos legais de proteção.",
+    "cover": "img/homem-pode-pedir-medida-protetiva.webp",
+    "coverAlt": "Porta de apartamento fechada com corrente de segurança, vista de um corredor escuro, com uma linha de luz azul por baixo",
+    "reading": 2
+  },
+  {
+    "title": "Fui acusado falsamente. Posso processar quem me acusou?",
+    "slug": "fui-acusado-falsamente-posso-processar-quem-me-acusou",
+    "area": "criminal",
+    "date": "2026-12-07",
+    "summary": "Pode, quando a pessoa sabia que você era inocente. Arquivamento ou absolvição por falta de prova não provam má-fé.",
+    "cover": "img/fui-acusado-falsamente-posso-processar-quem-me-acusou.webp",
+    "coverAlt": "Pilha de documentos com uma caneta-tinteiro sobre a mesa escura, ao lado de um caco de espelho que reflete luz azul",
+    "reading": 2
+  },
+  {
+    "title": "Me ofenderam nas redes. É calúnia, difamação ou injúria?",
+    "slug": "me-ofenderam-nas-redes-calunia-difamacao-ou-injuria",
+    "area": "criminal",
+    "date": "2026-12-07",
+    "summary": "Calúnia, difamação e injúria são crimes diferentes. Nas redes, a pena é triplicada, e o prazo para a queixa é curto.",
+    "cover": "img/me-ofenderam-nas-redes-calunia-difamacao-ou-injuria.webp",
+    "coverAlt": "Celular sobre mesa escura à noite com a tela acesa mostrando balões de comentários desfocados, sob luz azul e violeta",
+    "reading": 2
+  },
+  {
+    "title": "Uma ameaça dita no calor da discussão é crime?",
+    "slug": "ameaca-dita-numa-discussao-e-crime",
+    "area": "criminal",
+    "date": "2026-12-07",
+    "summary": "Ameaça é prometer mal injusto e grave. Contra a mulher, em violência doméstica, a pena dobra e o processo não depende da vítima.",
+    "cover": "img/ameaca-dita-numa-discussao-e-crime.webp",
+    "coverAlt": "Cozinha escura à noite com duas cadeiras afastadas da mesa e um copo d’água derramado, sob luz azul da janela",
+    "reading": 2
+  },
+  {
+    "title": "Fui intimado para o Juizado Especial Criminal. O que é transação penal?",
+    "slug": "fui-intimado-para-o-juizado-especial-criminal-o-que-e-transacao-penal",
+    "area": "criminal",
+    "date": "2026-12-07",
+    "summary": "O Juizado julga infrações de pena máxima até 2 anos. A transação penal é um acordo com o Ministério Público, que não gera reincidência.",
+    "cover": "img/fui-intimado-para-o-juizado-especial-criminal-o-que-e-transacao-penal.webp",
+    "coverAlt": "Sala de audiências simples e vazia, com mesa de madeira, cadeiras e um microfone, sob luz azul que entra pelas persianas",
+    "reading": 2
+  },
+  {
+    "title": "O promotor ofereceu suspensão do processo. O que acontece se eu aceitar?",
+    "slug": "o-promotor-ofereceu-suspensao-condicional-do-processo",
+    "area": "criminal",
+    "date": "2026-12-07",
+    "summary": "Nos crimes com pena mínima de até 1 ano, o processo pode ser suspenso por 2 a 4 anos. Cumpridas as condições, o caso termina.",
+    "cover": "img/o-promotor-ofereceu-suspensao-condicional-do-processo.webp",
+    "coverAlt": "Ampulheta com areia escorrendo sobre uma mesa escura, ao lado de uma pasta de processo amarrada com barbante, sob luz azul",
+    "reading": 2
+  },
+  {
+    "title": "Fui condenado. Vou para a cadeia?",
+    "slug": "fui-condenado-vou-para-a-cadeia",
+    "area": "criminal",
+    "date": "2026-12-07",
+    "summary": "Nem toda condenação leva à prisão. Depende da pena, do regime, da reincidência e da violência.",
+    "cover": "img/fui-condenado-vou-para-a-cadeia.webp",
+    "coverAlt": "Corredor longo e vazio de um fórum ao entardecer, com piso polido refletindo a luz azul das janelas altas e um banco junto à parede",
+    "reading": 2
+  },
+  {
+    "title": "Quanto tempo a polícia tem para concluir o inquérito?",
+    "slug": "quanto-tempo-a-policia-tem-para-concluir-o-inquerito",
+    "area": "criminal",
+    "date": "2026-12-07",
+    "summary": "O CPP fixa 10 dias se o investigado estiver preso e 30 se estiver solto. Com o investigado solto, o prazo pode ser prorrogado.",
+    "cover": "img/quanto-tempo-a-policia-tem-para-concluir-o-inquerito.webp",
+    "coverAlt": "Calendário de parede com dias riscados acima de uma mesa com uma pasta de inquérito fechada, sob a luz azul de uma luminária",
+    "reading": 2
+  },
+  {
+    "title": "Crime prescreve? Em quanto tempo?",
+    "slug": "crime-prescreve-em-quanto-tempo",
+    "area": "criminal",
+    "date": "2026-12-07",
+    "summary": "A maioria dos crimes prescreve, em prazos de 3 a 20 anos conforme a pena máxima. Vários atos do processo interrompem a contagem.",
+    "cover": "img/crime-prescreve-em-quanto-tempo.webp",
+    "coverAlt": "Caixas de arquivo antigas empilhadas em estantes metálicas numa sala escura, com poeira flutuando num feixe de luz azul",
+    "reading": 2
+  },
+  {
+    "title": "Fui condenado. Posso recorrer em liberdade?",
+    "slug": "fui-condenado-posso-recorrer-em-liberdade",
+    "area": "criminal",
+    "date": "2026-12-07",
+    "summary": "Em regra, sim: a prisão como pena depende do trânsito em julgado. No Tribunal do Júri, o STF admite execução imediata.",
+    "cover": "img/fui-condenado-posso-recorrer-em-liberdade.webp",
+    "coverAlt": "Escadaria de pedra de um fórum à noite vista de baixo, com a porta no alto iluminada em azul sob um céu violeta",
+    "reading": 2
+  },
+  {
+    "title": "Divulgaram minha foto íntima sem autorização. O que fazer?",
+    "slug": "divulgaram-minha-foto-intima-sem-autorizacao-o-que-fazer",
+    "area": "criminal",
+    "date": "2026-12-07",
+    "summary": "Divulgar cena íntima sem consentimento é crime com pena de 4 a 10 anos. Veja como pedir a remoção e preservar a prova.",
+    "cover": "img/divulgaram-minha-foto-intima-sem-autorizacao-o-que-fazer.webp",
+    "coverAlt": "Celular sobre lençol escuro com um ícone de escudo de proteção aceso na tela, ao lado de um notebook fechado, sob luz azul",
+    "reading": 2
+  },
+  {
+    "title": "O que é importunação sexual?",
+    "slug": "o-que-e-importunacao-sexual",
+    "area": "criminal",
+    "date": "2026-12-07",
+    "summary": "É praticar ato libidinoso contra alguém sem anuência. Pena de 1 a 5 anos. Veja como difere do assédio e do estupro.",
+    "cover": "img/o-que-e-importunacao-sexual.webp",
+    "coverAlt": "Interior vazio de um ônibus urbano à noite, com bancos e alças de apoio, sob luz fluorescente azul e reflexos violeta nas janelas",
+    "reading": 2
+  },
+  {
+    "title": "A pensão é 30% do salário?",
+    "slug": "a-pensao-e-30-por-cento-do-salario",
+    "area": "familia",
+    "date": "2026-12-07",
+    "summary": "Não existe percentual fixo na lei. A pensão é fixada pela necessidade de quem recebe e pela possibilidade de quem paga.",
+    "cover": "img/a-pensao-e-30-por-cento-do-salario.webp",
+    "coverAlt": "Calculadora, um contracheque e um tênis infantil sobre a mesa escura de uma cozinha, com luz azul vinda da janela",
+    "reading": 2
+  },
+  {
+    "title": "Tenho que pagar pensão para a minha ex?",
+    "slug": "tenho-que-pagar-pensao-para-a-minha-ex",
+    "area": "familia",
+    "date": "2026-12-07",
+    "summary": "Ex-cônjuges podem pedir alimentos um ao outro, se houver necessidade. Não é automático e cessa com nova união de quem recebe.",
+    "cover": "img/tenho-que-pagar-pensao-para-a-minha-ex.webp",
+    "coverAlt": "Duas canecas em pontas opostas de uma mesa escura, com uma cadeira vazia ao fundo, sob a luz azul da manhã entrando pelas persianas",
+    "reading": 2
+  },
+  {
+    "title": "Ela está grávida. Tenho que pagar pensão antes do nascimento?",
+    "slug": "ela-esta-gravida-tenho-que-pagar-pensao-antes-do-nascimento",
+    "area": "familia",
+    "date": "2026-12-07",
+    "summary": "São os alimentos gravídicos: cobrem a gravidez, com base em indícios de paternidade. Depois do nascimento, viram pensão.",
+    "cover": "img/ela-esta-gravida-tenho-que-pagar-pensao-antes-do-nascimento.webp",
+    "coverAlt": "Exame de ultrassom ao lado de um par de meias de bebê sobre uma mesa de madeira escura, sob a luz azul da janela",
+    "reading": 2
+  },
+  {
+    "title": "Sou obrigado a fazer exame de DNA?",
+    "slug": "sou-obrigado-a-fazer-exame-de-dna",
+    "area": "familia",
+    "date": "2026-12-07",
+    "summary": "A recusa ao DNA gera presunção de paternidade, avaliada com as demais provas. O exame também pode ser feito em parentes.",
+    "cover": "img/sou-obrigado-a-fazer-exame-de-dna.webp",
+    "coverAlt": "Envelope de amostra de laboratório lacrado e um tubo com cotonete de coleta sobre uma mesa escura, sob luz azul clínica",
+    "reading": 2
+  },
+  {
+    "title": "Descobri que o filho não é meu. Posso parar de pagar pensão?",
+    "slug": "descobri-que-o-filho-nao-e-meu-posso-parar-de-pagar-pensao",
+    "area": "familia",
+    "date": "2026-12-07",
+    "summary": "Não por conta própria. A pensão só muda por decisão judicial, e o registro só se altera provando erro ou falsidade.",
+    "cover": "img/descobri-que-o-filho-nao-e-meu-posso-parar-de-pagar-pensao.webp",
+    "coverAlt": "Quarto infantil vazio à noite, com uma cama pequena, um ursinho de pelúcia e um porta-retratos na mesa de cabeceira, sob luz azul da lua",
+    "reading": 2
+  },
+  {
+    "title": "Como me divorciar sem saber onde o outro está?",
+    "slug": "como-me-divorciar-sem-saber-onde-o-outro-esta",
+    "area": "familia",
+    "date": "2026-12-07",
+    "summary": "O divórcio não depende do outro. Se ele não é encontrado, o juiz busca o endereço e, sem sucesso, cita por edital.",
+    "cover": "img/como-me-divorciar-sem-saber-onde-o-outro-esta.webp",
+    "coverAlt": "Aliança de casamento ao lado de um envelope fechado com carimbo postal de devolução, sobre uma mesa escura sob luz azul",
+    "reading": 2
+  },
+  {
+    "title": "Meu cônjuge fez dívidas. Tenho que pagar?",
+    "slug": "meu-conjuge-fez-dividas-tenho-que-pagar",
+    "area": "familia",
+    "date": "2026-12-07",
+    "summary": "Dívidas para a economia doméstica obrigam os dois. Dívidas de um, em benefício próprio, não atingem os bens comuns.",
+    "cover": "img/meu-conjuge-fez-dividas-tenho-que-pagar.webp",
+    "coverAlt": "Dois cartões de crédito e uma pilha de envelopes de contas sobre a mesa escura, com uma aliança ao lado, sob a luz azul de uma luminária",
+    "reading": 2
+  },
+  {
+    "title": "Meu cônjuge vendeu um imóvel ou deu fiança sem minha assinatura. Vale?",
+    "slug": "meu-conjuge-vendeu-ou-deu-fianca-sem-minha-assinatura",
+    "area": "familia",
+    "date": "2026-12-07",
+    "summary": "Vender imóvel, dar fiança ou aval e doar bens comuns exigem autorização do cônjuge. Sem ela, o ato é anulável.",
+    "cover": "img/meu-conjuge-vendeu-ou-deu-fianca-sem-minha-assinatura.webp",
+    "coverAlt": "Escritura de imóvel com a linha de assinatura vazia, uma caneta ao lado e uma chave de casa sobre o papel, numa mesa escura sob luz azul",
+    "reading": 2
+  },
+  {
+    "title": "Meu pai morreu. Qual o prazo para abrir o inventário?",
+    "slug": "meu-pai-morreu-qual-o-prazo-para-abrir-o-inventario",
+    "area": "familia",
+    "date": "2026-12-07",
+    "summary": "O CPC fixa 2 meses da morte para abrir o inventário e 12 meses para concluir. Com todos de acordo, pode ser em cartório.",
+    "cover": "img/meu-pai-morreu-qual-o-prazo-para-abrir-o-inventario.webp",
+    "coverAlt": "Poltrona vazia junto à janela ao entardecer, com óculos de leitura e um relógio de pulso sobre a mesa lateral, sob luz azul e violeta",
+    "reading": 2
+  },
+  {
+    "title": "Meu pai morreu sem testamento. Quem herda?",
+    "slug": "meu-pai-morreu-sem-testamento-quem-herda",
+    "area": "familia",
+    "date": "2026-12-07",
+    "summary": "Sem testamento, herdam filhos, pais, cônjuge e parentes até o 4º grau, nessa ordem. Companheiro tem os mesmos direitos do cônjuge.",
+    "cover": "img/meu-pai-morreu-sem-testamento-quem-herda.webp",
+    "coverAlt": "Mesa de jantar de família à noite com várias cadeiras vazias e um álbum de fotografias antigo fechado ao centro, sob luz azul da janela",
+    "reading": 2
+  },
+  {
+    "title": "Posso deserdar um filho?",
+    "slug": "posso-deserdar-um-filho",
+    "area": "familia",
+    "date": "2026-12-07",
+    "summary": "Só por testamento, com causa expressa prevista em lei. Depois da morte, a causa precisa ser provada em até 4 anos.",
+    "cover": "img/posso-deserdar-um-filho.webp",
+    "coverAlt": "Envelope selado com lacre de cera vermelha sobre uma escrivaninha antiga, ao lado de uma caneta-tinteiro e de um tinteiro, sob luz azul",
+    "reading": 2
+  },
+  {
+    "title": "Meu pai doou um bem em vida para um irmão. Os outros têm direito?",
+    "slug": "doacao-em-vida-para-um-filho-os-outros-tem-direito",
+    "area": "familia",
+    "date": "2026-12-07",
+    "summary": "A doação de pai para filho é adiantamento da herança. No inventário, o valor é conferido para igualar as partes.",
+    "cover": "img/doacao-em-vida-para-um-filho-os-outros-tem-direito.webp",
+    "coverAlt": "Molho de chaves de carro e uma chave de casa sendo colocados numa caixa de madeira entalhada, sobre uma mesa escura sob luz azul",
+    "reading": 2
+  },
+  {
+    "title": "Posso vender minha parte da herança antes do inventário?",
+    "slug": "posso-vender-minha-parte-da-heranca-antes-do-inventario",
+    "area": "familia",
+    "date": "2026-12-07",
+    "summary": "Pode ceder a sua quota por escritura pública. Não pode vender um bem específico da herança sem autorização judicial.",
+    "cover": "img/posso-vender-minha-parte-da-heranca-antes-do-inventario.webp",
+    "coverAlt": "Chaves antigas de latão dispostas em círculo sobre uma mesa redonda de madeira escura, apontando para o centro, sob luz azul",
+    "reading": 2
+  },
+  {
+    "title": "Minha casa pode ser penhorada por dívida?",
+    "slug": "minha-casa-pode-ser-penhorada-por-divida",
+    "area": "familia",
+    "date": "2026-12-07",
+    "summary": "Em regra, não: a casa da família é impenhorável. Há exceções, como pensão alimentícia, IPTU, financiamento e fiança em locação.",
+    "cover": "img/minha-casa-pode-ser-penhorada-por-divida.webp",
+    "coverAlt": "Fachada de uma casa simples à noite com uma janela iluminada e um portão de ferro fechado, sob a luz azul da rua",
+    "reading": 2
+  },
+  {
     "title": "Herdei uma arma. Como regularizar?",
     "slug": "cac-arma-herdada-como-regularizar",
     "area": "cac",
