@@ -3,7 +3,7 @@ var d=document,w=window,sec=d.getElementById('mapa');if(!sec)return;
 var reduce=w.matchMedia&&w.matchMedia('(prefers-reduced-motion: reduce)').matches;
 var cenas=[].slice.call(sec.querySelectorAll('.cena')),IDS=cenas.map(function(c){return c.dataset.id});
 var nav=[].slice.call(sec.querySelectorAll('.lugares button[data-go]'));
-var porta=sec.querySelector('.umbral'),placa=porta.querySelector('small'),brincar=sec.querySelector('.brincar'),bt=brincar.querySelector('span'),hud=sec.querySelector('.hud'),topo=d.querySelector('header');
+var porta=sec.querySelector('.umbral'),placa=porta.querySelector('small'),hud=sec.querySelector('.hud'),topo=d.querySelector('header');
 var barcaImg=sec.querySelector('.barca image.rl');if(barcaImg&&barcaImg.getAttribute('data-src')){barcaImg.setAttribute('href',barcaImg.getAttribute('data-src'));barcaImg.removeAttribute('data-src')}
 var KEY='rp-travessia-ultima',CK='rp-constelacao',idx=0,via=0,tc=0;
 function get(k){try{return localStorage.getItem(k)}catch(e){return null}}
@@ -11,11 +11,9 @@ function set(k,v){try{localStorage.setItem(k,v)}catch(e){}}
 function cena(i){return cenas[i]}
 function carrega(c){if(!c)return;[].forEach.call(c.querySelectorAll('[data-srcset]'),function(n){n.setAttribute('srcset',n.getAttribute('data-srcset'));n.removeAttribute('data-srcset')})}
 function rotula(){var c=cena(idx);placa.textContent=c.dataset.t;porta.href=c.dataset.href;porta.setAttribute('aria-label','Entrar em '+c.dataset.t);
- bt.textContent=c.dataset.acao;brincar.setAttribute('title',c.dataset.acao+' · '+c.dataset.t);
  nav.forEach(function(b){b.setAttribute('aria-pressed',b.dataset.go===c.dataset.id?'true':'false')});sec.dataset.ativo=c.dataset.id}
 function chega(anima){rotula();estrela(cena(idx).dataset.id);set(KEY,cena(idx).dataset.id);depois(function(){carrega(cena(idx+1));carrega(cena(idx-1))});
- if(anima&&!reduce){sec.classList.remove('chegou');void sec.offsetWidth;sec.classList.add('chegou');clearTimeout(tc);tc=setTimeout(function(){sec.classList.remove('chegou')},2800)}
- var m=jogos[cena(idx).dataset.id];if(m&&!cena(idx).dataset.link)depois(function(){(w.requestIdleCallback||setTimeout)(function(){motor(cena(idx).dataset.id)})})}
+ if(anima&&!reduce){sec.classList.remove('chegou');void sec.offsetWidth;sec.classList.add('chegou');clearTimeout(tc);tc=setTimeout(function(){sec.classList.remove('chegou')},2800)}}
 var carregou=d.readyState==='complete',fila=[];function depois(f){if(carregou)f();else fila.push(f)}
 if(!carregou)w.addEventListener('load',function(){setTimeout(function(){carregou=true;fila.splice(0).forEach(function(f){f()})},1200)});
 function vai(i){if(i<0||i>=cenas.length||i===idx&&!via)return;var de=idx;idx=i;carrega(cena(i));clearTimeout(via);
@@ -29,11 +27,11 @@ var x0=null,y0=0;
 sec.addEventListener('touchstart',function(e){if(e.target.closest('.hud,a,button'))return;x0=e.touches[0].clientX;y0=e.touches[0].clientY},{passive:true});
 sec.addEventListener('touchend',function(e){if(x0==null)return;var t=e.changedTouches[0],dx=t.clientX-x0,dy=t.clientY-y0;x0=null;if(Math.abs(dx)>50&&Math.abs(dx)>Math.abs(dy)*1.4)vai(Math.max(0,Math.min(cenas.length-1,idx+(dx<0?1:-1))))},{passive:true});
 sec.addEventListener('keydown',function(e){if(e.target.closest('input,textarea'))return;if(e.key==='ArrowRight')vai(Math.min(cenas.length-1,idx+1));else if(e.key==='ArrowLeft')vai(Math.max(0,idx-1))});
-var JB=(d.currentScript&&d.currentScript.src)||location.href,JG={},jogos={prot:'crim',crim:1,fam:1,arq:1,ter:1};
-function motor(id){if(typeof jogos[id]==='string')id=jogos[id];if(!JG[id])JG[id]=import(new URL('../jogos/'+id+'.js?v=20261124j6',JB).href);return JG[id]}
-function joga(e){var c=cena(idx);if(sec.classList.contains('viajando'))return;if(e)e.preventDefault();if(c.dataset.link){location.href=c.dataset.link;return}motor(c.dataset.id).then(function(m){m.default(c.dataset.id)}).catch(function(){})}
-brincar.addEventListener('click',joga);
-sec.querySelector('.mergulhar').addEventListener('click',function(){motor('mar').then(function(m){m.default(cena(idx).dataset.id)}).catch(function(){})});
+var JB=(d.currentScript&&d.currentScript.src)||location.href,GV=null;
+function gaveta(){if(!GV)GV=import(new URL('gaveta.js?v=20261207m1',JB).href).catch(function(e){GV=null;throw e});return GV}
+sec.querySelector('.lado-maleta').addEventListener('click',function(){gaveta().then(function(m){m.maleta(cena(idx).dataset.id)}).catch(function(){location.href=new URL('../../caixa-de-ferramentas/',JB).href})});
+sec.querySelector('.lado-triagem').addEventListener('click',function(){gaveta().then(function(m){m.triagem()}).catch(function(){})});
+[].forEach.call(sec.querySelectorAll('.lado'),function(b){b.addEventListener('pointerenter',function(){gaveta().catch(function(){})},{once:true})});
 function acendePortal(on){sec.classList.toggle('portal-ativo',!!on)}
 porta.addEventListener('pointerenter',function(){acendePortal(true)});
 porta.addEventListener('pointerleave',function(){if(!porta.classList.contains('aberta'))acendePortal(false)});

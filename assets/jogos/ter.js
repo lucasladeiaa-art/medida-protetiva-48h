@@ -1,8 +1,7 @@
 import {palco,diz} from './palco.js?v=20261124j5';
 var G='https://consumidor.lucasladeia.com.br/artigos/';
 var D=[
- ['ATRASO 1H','COMUNICAÇÃO','INTERNET E FONE','Voo atrasou mais de 1 hora?','A companhia deve garantir meios de comunicação.','quais-sao-os-direitos-do-passageiro-em-atraso-ou-cancelamento-de-voo'],
- ['ATRASO 2H','ALIMENTAÇÃO','VOUCHER/REFEIÇÃO','O atraso passou de 2 horas?','Você tem direito a alimentação adequada ao horário e à espera.','quais-sao-os-direitos-do-passageiro-em-atraso-ou-cancelamento-de-voo'],
+ ['ATRASO 2H','ALIMENTAÇÃO','VOUCHER/REFEIÇÃO','O atraso passou de 2 horas?','A companhia deve dar alimentação adequada: refeição, crédito para alimentação ou solução equivalente.','quais-sao-os-direitos-do-passageiro-em-atraso-ou-cancelamento-de-voo'],
  ['ATRASO 4H','HOSPEDAGEM','VOO OU REEMBOLSO','Mais de 4 horas esperando no aeroporto?','Você escolhe: outro voo, reembolso ou outro transporte. Se houver pernoite, hospedagem e traslado.','quais-sao-os-direitos-do-passageiro-em-atraso-ou-cancelamento-de-voo'],
  ['CANCELADO','REACOMODAÇÃO','OU REEMBOLSO','Seu voo foi cancelado?','Outro voo, reembolso integral ou outro transporte, à sua escolha.','meu-voo-foi-cancelado-quais-sao-meus-direitos'],
  ['BAGAGEM','EXTRAVIADA','7 DIAS NACIONAL','Sua mala não chegou?','A companhia tem até 7 dias, em voo nacional, e 21 dias, em internacional, para devolver.','minha-mala-nao-chegou-quanto-tempo-a-companhia-tem-para-devolver'],
@@ -22,7 +21,7 @@ export default function(){
   var alvo=(d[0].padEnd(COL)+d[1].padEnd(COL)+d[2].padEnd(COL)).split('');
   cel.forEach(function(s,k){var fim=alvo[k]||' ';if(p.calmo){s.textContent=fim;return}var n=4+Math.floor(Math.random()*6)+(k%COL)*.4|0;
    for(var j=0;j<=n;j++)(function(j){tm.push(setTimeout(function(){s.textContent=j===n?fim:AZ[Math.random()*AZ.length|0];s.classList.remove('vira');void s.offsetWidth;s.classList.add('vira')},j*70+(k%COL)*18+Math.floor(k/COL)*60))})(j)});
-  diz(p,'<h3>'+d[0]+'</h3><p>'+d[3]+'</p><small>'+d[4]+' Resolução ANAC nº 400/2016.</small><a href="'+G+d[5]+'.html" rel="noopener">Ler a resposta completa</a>');p.dica.style.opacity='0'}
+  diz(p,'<h3>'+d[0]+'</h3><p>'+d[3]+'</p><small>'+d[4]+' Resolução ANAC nº 400/2016, com a redação da Resolução nº 813/2026.</small><a href="'+G+d[5]+'.html" rel="noopener">Ler a resposta completa</a>');p.dica.style.opacity='0'}
  b.addEventListener('click',mostra);
  setTimeout(mostra,p.calmo?0:700);
  return p;

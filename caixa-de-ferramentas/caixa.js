@@ -482,7 +482,7 @@ var sha256=async function(f){
   function desenha(){
     lista.textContent='';var acima=0;
     itens.forEach(function(it,i){
-      var lim=midia(it.f)?200*MB:10*MB,ok=it.f.size<=lim;if(!ok)acima++;
+      var lim=10*MB,ok=it.f.size<=lim;if(!ok)acima++;
       var box=el('div','pj'),l1=el('div','l1'),inf=el('div','info');
       var b=el('b',null,it.f.name);inf.appendChild(b);
       var s=el('span',null,tam(it.f.size)+' · limite de referência '+(lim/MB)+' MB');inf.appendChild(s);
@@ -502,7 +502,7 @@ var sha256=async function(f){
       var ac=el('div','acoes');ac.style.margin='.2rem 0 0';
       var bb=el('button','btn','Baixar este arquivo renomeado');bb.type='button';bb.addEventListener('click',function(){baixa(it.f,nomeNovo(it,itens.indexOf(it)))});ac.appendChild(bb);
       box.appendChild(ac);
-      if(!ok)box.appendChild(el('p','nota alerta',midia(it.f)?'Mídia acima de 200 MB: divida o vídeo ou reduza a qualidade (a ferramenta 4 pode recompactar em 720p).':'Documento acima de 10 MB: use a ferramenta 3 para diminuir o PDF, ou divida o arquivo em partes com a ferramenta 2.'));
+      if(!ok)box.appendChild(el('p','nota alerta',midia(it.f)?'Mídia acima de 10 MB, o limite por anexo no PJe do TJMA: reduza com a ferramenta 4 (720p) ou divida o vídeo. Vídeo maior pode seguir pelo PJe Mídias, enviado pelo advogado do processo.':'Documento acima de 10 MB: use a ferramenta 3 para diminuir o PDF, ou divida o arquivo em partes com a ferramenta 2.'));
       lista.appendChild(box);
     });
     zipB.disabled=!itens.length;
