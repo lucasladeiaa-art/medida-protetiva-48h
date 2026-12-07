@@ -166,7 +166,7 @@ body.artigo { background: var(--bg); }
 .post-body .nota { padding: 1.1rem 1.2rem; border-radius: 14px; background: rgba(231,213,181,.06); border: 1px solid var(--line); font-size: .9em; line-height: 1.6; }
 
 .author { display: flex; gap: 1.1rem; align-items: center; margin-top: 2.6rem; padding: 1.3rem; border-radius: 18px; border: 1px solid var(--line); background: rgba(28,19,14,.6); }
-.author img { flex: none; width: 5.2rem; height: 5.2rem; border-radius: 50%; object-fit: cover; object-position: 50% 20%; border: 2px solid var(--champagne); }
+.author img { flex: none; width: 5.2rem; height: 5.2rem; border-radius: 50%; object-fit: cover; object-position: 50% 50%; border: 2px solid var(--champagne); }
 .author-name { margin: 0; font-family: var(--font-display); font-size: 1.3rem; color: #fff; }
 .author-oab { margin: .1rem 0 0; font-size: .78rem; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; color: var(--champagne); }
 .author p.author-bio { margin: .5rem 0 0; font-size: .98rem; line-height: 1.5; color: var(--muted); }
