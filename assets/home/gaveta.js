@@ -1,5 +1,5 @@
 /* Maleta e Triagem: gavetas da home. Carregadas só ao tocar no botão. Nada sai do aparelho. */
-var V='20261214a',d=document,w=window;
+var V='20261214b',d=document,w=window;
 var calmo=w.matchMedia&&w.matchMedia('(prefers-reduced-motion: reduce)').matches;
 function u(p){return new URL(p,import.meta.url).href}
 function art(s){return u('../../artigos/'+s+'.html')}
@@ -250,3 +250,5 @@ export function triagem(){
   return g;
  });
 }
+
+export {ferramentaPdf,carregaPdfLib,css as carregaCss};
