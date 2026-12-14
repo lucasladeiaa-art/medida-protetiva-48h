@@ -93,7 +93,8 @@ var d=document,w=window,reduce=w.matchMedia&&w.matchMedia("(prefers-reduced-moti
 })();
 /* /#provas abre direto o Organizador de provas. Os destaques levam a origem na URL. */
 (function(){
- function abre(){if(location.hash!=='#provas')return;var b=document.querySelector('.lado-maleta');if(b)setTimeout(function(){b.click()},60)}
+ var GU=new URL('/assets/home/gaveta.js?v=20261214e',location.href).href;
+ function abre(){if(location.hash!=='#provas'||document.querySelector('.gv-maleta'))return;setTimeout(function(){import(GU).then(function(m){if(!document.querySelector('.gv-maleta'))return m.maleta('prot')}).catch(function(){})},60)}
  abre();window.addEventListener('hashchange',abre);
 })();
 
