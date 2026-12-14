@@ -109,11 +109,14 @@ function htmlPasso(id){
 function sec(id,titulo,sub,corpo,aberto){return '<details class="gv-sec-d" id="'+id+'"'+(aberto?' open':'')+'><summary><span class="gv-st">'+esc(titulo)+'</span><span class="gv-ss">'+esc(sub)+'</span></summary><div class="gv-dc">'+corpo+'</div></details>'}
 export function maleta(cenaId){
  return css().then(function(){
-  var area=areaPara(cenaId),g=gaveta('maleta','Guardar minhas provas','Provas e primeiro passo');
+  var area=areaPara(cenaId),g=gaveta('maleta','Organizar minhas provas','Prints de WhatsApp, fotos e vídeos');
   var chips='<div class="gv-chips" role="group" aria-label="Escolha a área">'+['prot','crim','fam','ter'].map(function(k){return '<button type="button" data-a="'+k+'" aria-pressed="'+(k===area)+'">'+NOME[k]+'</button>'}).join('')+'</div>';
-  var passo='<p class="gv-l">Escolha a área. O que vem aqui é o primeiro passo, com a fonte de cada número.</p>'+chips+'<div class="gv-passo" aria-live="polite">'+(area?htmlPasso(area):'')+'</div>';
-  var pdf='<p class="gv-l">Escolha os prints ou as fotos, na ordem. O PDF é montado no seu aparelho: nenhuma imagem sai daqui.</p>'+
-   '<label class="gv-bt gv-pri gv-file"><input type="file" accept="image/*" multiple id="gv-img">Escolher imagens</label>'+
+  var passo='<p class="gv-l">Se quiser, escolha a área. Aparece o primeiro passo, com a fonte de cada número.</p>'+chips+'<div class="gv-passo" aria-live="polite">'+(area?htmlPasso(area):'')+'</div>';
+  var ICI='<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="4.5" width="17" height="15" rx="2.5"/><circle cx="9" cy="10" r="1.8"/><path d="M4 17l5-4.5 3.5 3 3-2.5 4.5 4"/></svg>',ICV='<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="6" width="13" height="12" rx="2.5"/><path d="M16 10.5l5-3v9l-5-3z"/></svg>';
+  var topo='<div class="gv-tiles"><label class="gv-tile gv-file">'+ICI+'<input type="file" accept="image/*" multiple id="gv-img" aria-label="Escolher prints ou fotos para montar um PDF"><b>Prints e fotos</b><span>Viram um PDF, na ordem que você escolher</span></label>'+
+   '<a class="gv-tile" href="'+u('../../caixa-de-ferramentas/#f-video')+'">'+ICV+'<b>Vídeo</b><span>Vira MP4, o formato aceito no PJe</span></a></div>'+
+   '<p class="gv-seg gv-seg-topo">Tudo acontece no seu aparelho. Nenhum arquivo é enviado.</p>';
+  var pdf=
    '<ol class="gv-mini" id="gv-lista"></ol><div class="gv-row"><button type="button" class="gv-bt gv-pri" id="gv-pdf" disabled>Gerar PDF</button><button type="button" class="gv-bt gv-sec" id="gv-limpa" hidden>Limpar</button></div><p class="gv-st2" id="gv-st" aria-live="polite"></p><div class="gv-saida" id="gv-saida" hidden></div>'+
    '<p class="gv-nota">No PJe do Tribunal de Justiça do Maranhão, cada arquivo anexado vai até 10 MB, em PDF, PNG, MP3, OGG ou MP4. Cada tribunal define o seu limite.</p>'+fontes(['pje']);
   var vid='<ol class="gv-ol"><li>Guarde o vídeo original como está. Converta sempre uma cópia.</li><li>O formato aceito no PJe do TJMA é MP4, até 10 MB por anexo.</li><li>Vídeo curto: o conversor da Caixa de Ferramentas transforma em MP4 no próprio aparelho. Vídeo longo: use o computador.</li><li>Vídeo maior que o limite pode seguir pelo PJe Mídias, enviado pelo advogado do processo, também em MP4.</li></ol>'+
@@ -121,8 +124,7 @@ export function maleta(cenaId){
   var prova='<ol class="gv-ol"><li>Não apague a mensagem, o áudio ou a foto, nem os que parecem contra você.</li><li>Faça o backup do celular e guarde uma cópia em outro lugar, como um computador ou um pendrive.</li><li>No print, deixe aparecer o nome ou o número do contato, a data e a hora.</li><li>Não edite o original. Gere a impressão digital (hash) do arquivo e guarde o relatório.</li><li>Ata notarial: o tabelião atesta o que está na tela, inclusive imagem e som (Código de Processo Civil, art. 384).</li></ol>'+
    '<ul class="gv-links"><li><a href="'+art('o-print-nao-basta-ata-notarial-e-codigo-hash')+'">O print não basta. Quando usar ata notarial e o código hash?'+ICO.seta+'</a></li></ul>'+fontes(['cpc']);
   var mais='<div class="gv-grade">'+[['f-integridade','Provar que o arquivo não mudou'],['f-pje','Deixar os arquivos no padrão do PJe'],['f-diminuir','Diminuir um PDF pesado'],['f-linha','Montar a linha do tempo dos fatos']].map(function(t){return '<a href="'+u('../../caixa-de-ferramentas/#'+t[0])+'">'+esc(t[1])+ICO.seta+'</a>'}).join('')+'</div>';
-  g.corpo.innerHTML=sec('gv-s1','Primeiro passo',area?NOME[area]:'Escolha a área',passo,true)+sec('gv-s2','Prints e fotos num PDF','Pronto em segundos',pdf)+sec('gv-s3','Vídeo em MP4','Para juntar ao processo',vid)+sec('gv-s4','Preservar a prova','Antes de qualquer passo',prova)+sec('gv-s5','Mais ferramentas','Caixa de Ferramentas',mais)+
-   '<p class="gv-seg">Tudo roda no seu navegador. Nenhum arquivo é enviado nem guardado.</p>'+aviso();
+  g.corpo.innerHTML=topo+'<div class="gv-pdfbox">'+pdf+'</div>'+sec('gv-s4','Preservar a prova','Antes de qualquer passo',prova)+sec('gv-s3','Vídeo: o que saber','Original, cópia e limite do PJe',vid)+sec('gv-s1','Primeiro passo da sua área',area?NOME[area]+' · opcional':'Opcional',passo)+sec('gv-s5','Mais ferramentas','Hash, linha do tempo, PDF pesado',mais)+aviso();
   var box=g.corpo.querySelector('.gv-passo'),ss=g.corpo.querySelector('#gv-s1 .gv-ss');
   [].forEach.call(g.corpo.querySelectorAll('.gv-chips button'),function(b){b.addEventListener('click',function(){var k=b.dataset.a;[].forEach.call(b.parentNode.children,function(x){x.setAttribute('aria-pressed',String(x===b))});box.innerHTML=htmlPasso(k);ss.textContent=NOME[k]})});
   ferramentaPdf(g.corpo);
@@ -235,7 +237,7 @@ export function triagem(){
     '<p class="gv-porta">Porta: <a href="'+ph+'">'+esc(porta[0])+'</a></p>'+
     '<a class="gv-art" href="'+href+'"><span class="gv-k">Comece por este texto</span><span class="gv-at">'+esc(r.q2[0])+'</span>'+ICO.seta+'</a>'+
     (r.q1[0]==='prp'?urg:'')+
-    '<button type="button" class="gv-bt gv-sec gv-abre-maleta">Guardar provas · '+esc(NOME[area])+'</button>'+
+    '<button type="button" class="gv-bt gv-sec gv-abre-maleta">Organizar provas · '+esc(NOME[area])+'</button>'+
     (r.adv?'<p class="gv-l">Leve o texto e as provas organizadas ao seu advogado. É ele quem conhece o processo.</p>':'<p class="gv-l">Cada caso tem detalhes que um texto não alcança. Se quiser, fale com o advogado.</p>')+
     '<a class="gv-bt gv-zap" data-cta="whatsapp-triagem" href="'+zap('triagem',NOME[area])+'" rel="noopener">Falar com o advogado</a>'+
     '<button type="button" class="gv-volta gv-recomeca">Recomeçar</button>'+aviso();
