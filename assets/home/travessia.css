@@ -530,3 +530,24 @@
  .tempo-calmo .tc-b .tc-cena{transform:scale(1.13)}.tempo-calmo .tc-frente{transform:none}
  .js .tempo-calmo .tempo-frase>*{transition:none;opacity:1!important;transform:none!important}
 }
+
+/* ===== cena-mestra: cena viva, lamparina da avo, ampulheta maior ===== */
+.mapa .noite .cv-vida{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;transform-origin:50% 0}
+.mapa .noite img{transform-origin:50% 0;will-change:transform;animation:none!important}
+.mapa .nt-sirene{display:none!important}
+.mapa .lua .lua-nuvem{position:absolute;z-index:2;left:-240%;right:-240%;top:-40%;bottom:-40%;pointer-events:none;background:radial-gradient(ellipse 9% 13% at 18% 46%,rgba(16,20,36,.8),transparent 70%),radial-gradient(ellipse 13% 7% at 30% 58%,rgba(160,172,205,.12),transparent 70%),radial-gradient(ellipse 11% 9% at 44% 40%,rgba(20,24,42,.62),transparent 72%),radial-gradient(ellipse 16% 6% at 58% 55%,rgba(18,22,38,.7),transparent 70%),radial-gradient(ellipse 10% 5% at 59% 50%,rgba(170,180,210,.10),transparent 70%),radial-gradient(ellipse 8% 10% at 80% 44%,rgba(22,26,44,.6),transparent 70%);animation:lua-nuvem 95s linear infinite}
+@keyframes lua-nuvem{from{transform:translateX(34%)}to{transform:translateX(-34%)}}
+.mapa .umbral .um-lamp{width:5.6rem;height:5.6rem}
+.mapa .umbral .um-lamp .cm-chama{position:absolute;inset:0;z-index:2;width:100%;height:100%;pointer-events:none}
+.mapa .umbral .um-lamp.cm-viva .cm-chama-svg{opacity:0}
+.mapa .umbral .um-lamp .lamp-luz{top:60%}
+.mapa .umbral .placa{position:relative}
+.mapa .umbral .placa::before{content:"";position:absolute;left:-18%;right:-18%;top:-55%;bottom:-25%;z-index:-1;pointer-events:none;background:radial-gradient(ellipse 50% 55% at 50% 25%,rgba(255,176,84,.2),transparent 72%);opacity:var(--fl,.6)}
+.hs .brand-emblem path[fill="#FF8A14"],.hs .brand-emblem path[fill="#FFE566"],.hs .brand-emblem ellipse[fill="#FFF6C8"]{transform-box:fill-box;transform-origin:50% 100%;animation:cm-logo 3.7s ease-in-out infinite}
+.hs .brand-emblem path[fill="#FFE566"],.hs .brand-emblem ellipse[fill="#FFF6C8"]{animation-duration:2.3s;animation-delay:-.7s}
+@keyframes cm-logo{0%,100%{transform:scale(1,1)}17%{transform:scale(.97,1.05) skewX(-2deg)}31%{transform:scale(1.02,.96)}52%{transform:scale(.98,1.07) skewX(2deg)}74%{transform:scale(1.01,.98)}}
+.tempo-calmo .tc-cena .tc-vida{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+@media (max-width:899px){.tempo-calmo[data-v="b"]{--sobe:14vw}
+ .tempo-calmo .tc-b .tc-cena{transform:translate3d(0,var(--py,0),0) scale(1.03)}
+ .tempo-calmo .tc-b{-webkit-mask-image:linear-gradient(180deg,transparent 0,#000 7%,#000 84%,transparent 99%);mask-image:linear-gradient(180deg,transparent 0,#000 7%,#000 84%,transparent 99%)}}
+@media (prefers-reduced-motion:reduce){.mapa .lua .lua-nuvem,.hs .brand-emblem *{animation:none!important}.mapa .noite img{will-change:auto}}

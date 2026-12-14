@@ -48,7 +48,7 @@ var ceuV=[];try{ceuV=JSON.parse(get(CK)||'[]')||[]}catch(e){ceuV=[]}
 function astro(){var cs=sec.querySelector('.constelacao');if(!cs)return;[].forEach.call(cs.querySelectorAll('.est'),function(e){e.classList.toggle('acesa',ceuV.indexOf(e.getAttribute('data-id'))>=0)});[].forEach.call(cs.querySelectorAll('line'),function(l){l.classList.toggle('acesa',ceuV.indexOf(l.getAttribute('data-a'))>=0&&ceuV.indexOf(l.getAttribute('data-b'))>=0)});cs.classList.toggle('vista',ceuV.length>0);cs.classList.toggle('completa',ceuV.length>=IDS.length)}
 function estrela(id){if(ceuV.indexOf(id)>=0)return;ceuV.push(id);set(CK,JSON.stringify(ceuV));astro();var e=sec.querySelector('.constelacao .est[data-id="'+id+'"]');if(e){e.classList.add('nasce');setTimeout(function(){e.classList.remove('nasce')},2400)}}
 var luaEl=sec.querySelector('.lua'),luaCv=luaEl.querySelector('canvas'),luaImg=null,luaR=0;
-function mede(){var W=sec.clientWidth,H=sec.clientHeight,sr=sec.getBoundingClientRect(),hb=topo?Math.max(0,topo.getBoundingClientRect().bottom-sr.top):0,r,x,y,topo0;
+function mede(){var W=sec.clientWidth,H=sec.clientHeight,sr=sec.getBoundingClientRect(),hb=topo?topo.offsetHeight:0,r,x,y,topo0;
  if(W<900){r=Math.max(20,Math.min(28,W*.065));x=W-r-Math.max(18,W*.07);topo0=hb+8}
  else{r=Math.max(28,Math.min(44,H*.05));x=W*.84;topo0=hb+10}
  y=topo0+r;
