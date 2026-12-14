@@ -395,3 +395,58 @@ body.s-hist-aberta .s-aero{display:none}
  .s-circ a b{font-size:.92rem;line-height:1.15;text-align:center}
  .sala-fam .s-circ ul.wrap{justify-content:flex-start}
 }
+
+/* ===== 14/12f: "Entender o meu caso" com a lamparina acesa ===== */
+.s-acao-lamp{flex-direction:row;align-items:center;gap:.55rem;position:relative;overflow:visible}
+.s-acao-lamp .s-lamp{position:relative;flex:none;display:block;width:2.7rem;height:2.7rem}
+.s-acao-lamp .s-lamp svg{position:relative;z-index:1;display:block;width:100%;height:100%;overflow:visible;filter:drop-shadow(0 3px 6px rgba(0,0,0,.55))}
+.s-acao-lamp .lamp-luz{position:absolute;left:50%;top:62%;width:210%;aspect-ratio:1;transform:translate(-50%,-50%);border-radius:50%;background:radial-gradient(circle,rgba(255,214,140,.5) 0,rgba(255,176,80,.2) 32%,transparent 70%);pointer-events:none;animation:s-lamp-pulso 2.6s ease-in-out infinite}
+.s-acao-lamp .s-lamp-txt{display:flex;flex-direction:column;gap:.15rem;min-width:0}
+.s-acao-lamp .chama-viva{transform-box:fill-box;transform-origin:50% 100%;transition:transform .18s ease,filter .18s ease}
+.s-acao-lamp .chama-halo{transform-box:fill-box;transform-origin:50% 50%;animation:s-chama-halo 2.6s ease-in-out infinite}
+.s-acao-lamp .chama-fora,.s-acao-lamp .lamp-chama{transform-box:fill-box;transform-origin:50% 100%;animation:s-chama-fora 1.9s ease-in-out infinite}
+.s-acao-lamp .chama-meio{transform-box:fill-box;transform-origin:50% 100%;animation:s-chama-meio 1.35s ease-in-out infinite}
+.s-acao-lamp .chama-nucleo{transform-box:fill-box;transform-origin:50% 100%;animation:s-chama-nucleo .95s ease-in-out infinite}
+@keyframes s-lamp-pulso{0%,100%{opacity:.65;transform:translate(-50%,-50%) scale(.96)}50%{opacity:1;transform:translate(-50%,-50%) scale(1.12)}}
+@keyframes s-chama-halo{0%,100%{opacity:.7;transform:scale(1)}38%{opacity:1;transform:scale(1.08)}64%{opacity:.82;transform:scale(.97)}}
+@keyframes s-chama-fora{0%,100%{transform:scale(1,1) skewX(0)}22%{transform:scale(.97,1.05) skewX(-3deg)}48%{transform:scale(1.03,.97) skewX(2.4deg)}73%{transform:scale(.99,1.03) skewX(-1.6deg)}}
+@keyframes s-chama-meio{0%,100%{transform:scale(1,1) skewX(0)}30%{transform:scale(.95,1.08) skewX(3.5deg)}55%{transform:scale(1.05,.94) skewX(-3deg)}80%{transform:scale(.98,1.04) skewX(1.5deg)}}
+@keyframes s-chama-nucleo{0%,100%{transform:scale(1,1)}35%{transform:scale(.92,1.1)}70%{transform:scale(1.06,.93)}}
+.s-acao-lamp.acesa .chama-viva,.s-acao-lamp:active .chama-viva{transform:scale(1.16);filter:brightness(1.35) drop-shadow(0 0 8px rgba(255,190,90,.9))}
+.s-acao-lamp:focus-visible{outline:3px solid #FFE6BE;outline-offset:3px}
+@media (max-width:360px){.s-acao-lamp{gap:.35rem;padding-left:.5rem;padding-right:.45rem}.s-acao-lamp .s-lamp{width:2.2rem;height:2.2rem}}
+@media (prefers-reduced-motion:reduce){.s-acao-lamp .lamp-luz,.s-acao-lamp .chama-halo,.s-acao-lamp .chama-fora,.s-acao-lamp .lamp-chama,.s-acao-lamp .chama-meio,.s-acao-lamp .chama-nucleo{animation:none!important}.s-acao-lamp.acesa .chama-viva,.s-acao-lamp:active .chama-viva{transform:none}}
+
+/* ===== 14/12f: céu vivo e sutil nas cenas das áreas ===== */
+.s-cena .s-vivo,.s-cena .s-vivo2{position:absolute;inset:0;pointer-events:none;display:block}
+.s-cena .s-vivo{transform:translate3d(calc(var(--plx,0) * 4px),calc(var(--ply,0) * 3px),0)}
+/* estrelas cintilando */
+.sala-prot .s-vivo,.sala-crim .s-vivo,.sala-fam .s-vivo{background-image:radial-gradient(1.2px 1.2px at 12% 18%,rgba(255,255,255,.9),transparent 60%),radial-gradient(1px 1px at 28% 9%,rgba(220,230,255,.8),transparent 60%),radial-gradient(1.4px 1.4px at 47% 22%,rgba(255,255,255,.85),transparent 60%),radial-gradient(1px 1px at 63% 12%,rgba(230,236,255,.75),transparent 60%),radial-gradient(1.3px 1.3px at 81% 20%,rgba(255,255,255,.85),transparent 60%),radial-gradient(1px 1px at 90% 8%,rgba(255,255,255,.7),transparent 60%),radial-gradient(1px 1px at 38% 30%,rgba(255,255,255,.6),transparent 60%),radial-gradient(1.1px 1.1px at 72% 32%,rgba(255,255,255,.65),transparent 60%);animation:s-cintila 5.5s ease-in-out infinite alternate}
+@keyframes s-cintila{0%{opacity:.35}50%{opacity:.95}100%{opacity:.5}}
+/* protetiva: reflexo da luz da viatura, contido */
+.sala-prot .s-vivo2{background:radial-gradient(ellipse 38% 30% at 70% 62%,rgba(255,60,70,.22),transparent 70%),radial-gradient(ellipse 34% 28% at 82% 60%,rgba(60,110,255,.2),transparent 70%);mix-blend-mode:screen;animation:s-viatura 3.2s ease-in-out infinite}
+@keyframes s-viatura{0%,100%{opacity:.25}18%{opacity:.8}32%{opacity:.35}50%{opacity:.7}68%{opacity:.3}}
+/* criminal: névoa lenta sobre o fórum */
+.sala-crim .s-vivo2{background:linear-gradient(100deg,transparent 0,rgba(180,200,235,.10) 30%,transparent 55%,rgba(180,200,235,.08) 78%,transparent 100%);background-size:220% 100%;animation:s-nevoa 26s linear infinite}
+@keyframes s-nevoa{from{background-position:0 0}to{background-position:220% 0}}
+/* família: luz quente das janelas respirando */
+.sala-fam .s-vivo2{background:radial-gradient(ellipse 40% 36% at 50% 70%,rgba(255,196,120,.16),transparent 72%);mix-blend-mode:screen;animation:s-janela 7s ease-in-out infinite}
+@keyframes s-janela{0%,100%{opacity:.55}50%{opacity:1}}
+/* consumidor: nuvens passando devagar no céu claro */
+.sala-ter .s-vivo{background:radial-gradient(ellipse 34% 16% at 20% 22%,rgba(255,255,255,.34),transparent 70%),radial-gradient(ellipse 28% 12% at 62% 14%,rgba(255,255,255,.26),transparent 70%),radial-gradient(ellipse 40% 14% at 88% 30%,rgba(255,244,230,.28),transparent 70%);background-size:160% 100%;animation:s-nuvens 48s linear infinite}
+.sala-ter .s-vivo2{background:linear-gradient(180deg,rgba(255,214,160,.0),rgba(255,190,130,.10));animation:s-janela 9s ease-in-out infinite}
+@keyframes s-nuvens{from{background-position:0 0}to{background-position:160% 0}}
+@media (prefers-reduced-motion:reduce){.s-cena .s-vivo,.s-cena .s-vivo2{animation:none!important}}
+
+/* ===== 14/12g: céu mais vivo, ainda sutil ===== */
+.s-cena .s-vivo,.s-cena .s-vivo2{z-index:1}
+.sala-prot .s-vivo,.sala-crim .s-vivo,.sala-fam .s-vivo{background-image:radial-gradient(1.6px 1.6px at 12% 18%,rgba(255,255,255,.95),transparent 62%),radial-gradient(1.3px 1.3px at 28% 9%,rgba(220,230,255,.9),transparent 62%),radial-gradient(1.8px 1.8px at 47% 22%,rgba(255,255,255,.95),transparent 62%),radial-gradient(1.3px 1.3px at 63% 12%,rgba(230,236,255,.85),transparent 62%),radial-gradient(1.7px 1.7px at 81% 20%,rgba(255,255,255,.95),transparent 62%),radial-gradient(1.3px 1.3px at 90% 8%,rgba(255,255,255,.8),transparent 62%),radial-gradient(1.3px 1.3px at 38% 30%,rgba(255,255,255,.75),transparent 62%),radial-gradient(1.5px 1.5px at 72% 32%,rgba(255,255,255,.8),transparent 62%),radial-gradient(1.2px 1.2px at 55% 6%,rgba(255,255,255,.8),transparent 62%),radial-gradient(1.4px 1.4px at 20% 34%,rgba(235,240,255,.7),transparent 62%);animation:s-cintila 4.2s ease-in-out infinite alternate}
+@keyframes s-cintila{0%{opacity:.25}50%{opacity:1}100%{opacity:.4}}
+.sala-prot .s-vivo2{background:radial-gradient(ellipse 42% 55% at 72% 30%,rgba(255,50,64,.30),transparent 70%),radial-gradient(ellipse 38% 50% at 86% 28%,rgba(50,100,255,.28),transparent 70%);animation-duration:2.8s}
+.sala-crim .s-vivo2{background:radial-gradient(ellipse 30% 60% at 20% 30%,rgba(190,205,235,.16),transparent 70%),radial-gradient(ellipse 26% 50% at 60% 20%,rgba(190,205,235,.13),transparent 70%),radial-gradient(ellipse 32% 55% at 90% 35%,rgba(190,205,235,.14),transparent 70%);background-size:200% 100%;animation:s-nevoa 22s linear infinite}
+.sala-fam .s-vivo2{background:radial-gradient(ellipse 46% 60% at 50% 62%,rgba(255,196,120,.22),transparent 72%)}
+.sala-ter .s-vivo{background:radial-gradient(ellipse 30% 22% at 18% 30%,rgba(255,255,255,.55),transparent 70%),radial-gradient(ellipse 24% 18% at 58% 18%,rgba(255,255,255,.45),transparent 70%),radial-gradient(ellipse 34% 20% at 86% 38%,rgba(255,246,232,.48),transparent 70%);background-size:170% 100%;animation:s-nuvens 36s linear infinite}
+.sala-ter .s-vivo2{overflow:hidden}
+.sala-ter .s-vivo2::before{content:"";position:absolute;left:-18%;top:26%;width:13%;height:9%;background:radial-gradient(ellipse at 50% 50%,rgba(30,34,52,.55),rgba(30,34,52,.25) 55%,transparent 72%);border-radius:50%;animation:s-aviao 26s linear infinite}
+@keyframes s-aviao{0%{transform:translateX(0);opacity:0}6%{opacity:.7}90%{opacity:.7}100%{transform:translateX(980%);opacity:0}}
+@media (prefers-reduced-motion:reduce){.sala-ter .s-vivo2::before{animation:none!important;opacity:0}}

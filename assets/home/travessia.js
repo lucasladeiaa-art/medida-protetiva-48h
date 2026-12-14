@@ -96,3 +96,11 @@ var d=document,w=window,reduce=w.matchMedia&&w.matchMedia("(prefers-reduced-moti
  function abre(){if(location.hash!=='#provas')return;var b=document.querySelector('.lado-maleta');if(b)setTimeout(function(){b.click()},60)}
  abre();window.addEventListener('hashchange',abre);
 })();
+
+/* Chama do botão-lamparina: cresce e brilha ao toque, com vibração curta. */
+(function(){var b=document.querySelector('.mapa .umbral');if(!b)return;var calmo=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
+ function on(){b.classList.add('acesa');try{if(navigator.vibrate&&!calmo)navigator.vibrate(10)}catch(e){}}
+ function off(){b.classList.remove('acesa')}
+ b.addEventListener('pointerdown',on,{passive:true});
+ ['pointerup','pointercancel','pointerleave'].forEach(function(ev){b.addEventListener(ev,off,{passive:true})});
+})();

@@ -201,3 +201,11 @@ w.addEventListener('hashchange',function(){if(!ABERTO)abrePedido()});
  function rolagem(){var vh=w.innerHeight;els.forEach(function(el){var r=el.getBoundingClientRect();if(r.bottom<0||r.top>vh)return;var k=((r.top+r.height/2)-vh/2)/vh;el.style.setProperty('--sy',k.toFixed(3))})}
  w.addEventListener('scroll',function(){requestAnimationFrame(rolagem)},{passive:true});rolagem();
 })();
+
+/* Lamparina do botão "Entender o meu caso": cresce e brilha ao toque, com vibração curta. */
+(function(){var b=d.querySelector('.s-acao-lamp');if(!b)return;
+ function on(){b.classList.add('acesa');vibra(10)}
+ function off(){b.classList.remove('acesa')}
+ b.addEventListener('pointerdown',on,{passive:true});
+ ['pointerup','pointercancel','pointerleave'].forEach(function(ev){b.addEventListener(ev,off,{passive:true})});
+})();

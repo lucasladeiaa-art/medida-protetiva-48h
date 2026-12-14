@@ -264,3 +264,48 @@
 @media (max-height:720px){.mapa .destaque{min-height:4.1rem}.mapa .lamp-centro{width:clamp(5rem,22vw,7rem)}}
 @media (prefers-reduced-motion:reduce){.mapa .lamp-luz,.mapa .lamp-chama,.mapa .destaque{animation:none!important}.mapa .destaque img{transform:none}}
 .mapa .umbral .placa small{display:none}
+
+/* ===== 14/12e: o botão central "Entender o meu caso" é a própria lamparina ===== */
+.mapa .umbral{display:flex;flex-direction:column;align-items:center;justify-content:flex-end;gap:.15rem;min-width:6.4rem;min-height:6.4rem;padding:.1rem .2rem .2rem;border-radius:18px;text-decoration:none;cursor:pointer}
+.mapa .umbral .um-lamp{position:relative;display:block;width:4.3rem;height:4.3rem;aspect-ratio:auto}
+.mapa .umbral .um-lamp .lamp-svg{position:relative;z-index:1;display:block;width:100%;height:100%;overflow:visible;filter:drop-shadow(0 6px 12px rgba(0,0,0,.6))}
+.mapa .umbral .um-lamp .lamp-luz{position:absolute;left:50%;top:62%;width:230%;aspect-ratio:1;transform:translate(-50%,-50%);border-radius:50%;background:radial-gradient(circle,rgba(255,214,140,.55) 0,rgba(255,176,80,.24) 30%,rgba(170,120,255,.08) 55%,transparent 72%);mix-blend-mode:screen;animation:lamp-convite 2.6s ease-in-out infinite;pointer-events:none}
+.mapa .umbral .um-lamp .lamp-chao{position:absolute;left:50%;bottom:-6%;width:140%;height:20%;transform:translateX(-50%);border-radius:50%;background:radial-gradient(ellipse,rgba(255,196,110,.45),transparent 70%);filter:blur(3px);pointer-events:none}
+.mapa .umbral .um-lamp .lamp-chama{transform-box:fill-box;transform-origin:50% 100%;animation:lamp-tremula 2.3s ease-in-out infinite}
+.mapa .umbral .um-cena::after{display:none}
+@keyframes lamp-convite{0%,100%{opacity:.7;transform:translate(-50%,-50%) scale(.96)}50%{opacity:1;transform:translate(-50%,-50%) scale(1.12)}}
+.mapa .umbral .placa{padding:.1rem .1rem 0}
+.mapa .umbral .placa b{max-width:8.2rem;font:700 1.12rem/1.12 var(--sans);letter-spacing:0;color:#FFF4DC;text-shadow:0 1px 3px #000,0 0 14px rgba(0,0,0,.95),0 0 18px rgba(255,180,80,.35)}
+.mapa .umbral:hover .placa b,.mapa .umbral:focus-visible .placa b,.mapa .umbral.aberta .placa b{color:#fff}
+.mapa .umbral:focus-visible{outline:3px solid #FFE6BE;outline-offset:3px}
+.mapa .umbral:focus-visible .placa{outline:none}
+.mapa .umbral:active .um-lamp{transform:scale(.96)}
+@media (prefers-reduced-motion:reduce){.mapa .umbral .um-lamp .lamp-luz,.mapa .umbral .um-lamp .lamp-chama{animation:none!important}}
+
+/* ===== 14/12f: chama viva no botão-lamparina ===== */
+.mapa .umbral .chama-viva{transform-box:fill-box;transform-origin:50% 100%;transition:transform .18s ease,filter .18s ease}
+.mapa .umbral .chama-halo{transform-box:fill-box;transform-origin:50% 50%;animation:chama-halo 2.6s ease-in-out infinite}
+.mapa .umbral .chama-fora{animation:chama-fora 1.9s ease-in-out infinite}
+.mapa .umbral .chama-meio{transform-box:fill-box;transform-origin:50% 100%;animation:chama-meio 1.35s ease-in-out infinite}
+.mapa .umbral .chama-nucleo{transform-box:fill-box;transform-origin:50% 100%;animation:chama-nucleo .95s ease-in-out infinite}
+@keyframes chama-halo{0%,100%{opacity:.7;transform:scale(1)}38%{opacity:1;transform:scale(1.08)}64%{opacity:.82;transform:scale(.97)}}
+@keyframes chama-fora{0%,100%{transform:scale(1,1) skewX(0) translateX(0)}22%{transform:scale(.97,1.05) skewX(-3deg) translateX(-1px)}48%{transform:scale(1.03,.97) skewX(2.4deg) translateX(1px)}73%{transform:scale(.99,1.03) skewX(-1.6deg) translateX(-.5px)}}
+@keyframes chama-meio{0%,100%{transform:scale(1,1) skewX(0)}30%{transform:scale(.95,1.08) skewX(3.5deg)}55%{transform:scale(1.05,.94) skewX(-3deg)}80%{transform:scale(.98,1.04) skewX(1.5deg)}}
+@keyframes chama-nucleo{0%,100%{transform:scale(1,1) translateY(0)}35%{transform:scale(.92,1.1) translateY(-1.5px)}70%{transform:scale(1.06,.93) translateY(.5px)}}
+.mapa .umbral.acesa .chama-viva,.mapa .umbral:active .chama-viva{transform:scale(1.16);filter:brightness(1.35) drop-shadow(0 0 10px rgba(255,190,90,.9))}
+.mapa .umbral.acesa .lamp-luz,.mapa .umbral:active .lamp-luz{opacity:1;filter:brightness(1.5)}
+@media (prefers-reduced-motion:reduce){.mapa .umbral .chama-halo,.mapa .umbral .chama-fora,.mapa .umbral .chama-meio,.mapa .umbral .chama-nucleo,.mapa .umbral .um-lamp .lamp-luz{animation:none!important}.mapa .umbral.acesa .chama-viva,.mapa .umbral:active .chama-viva{transform:none}}
+
+/* ===== 14/12f: cartões de situação mais claros, texto legível por cima ===== */
+.mapa .destaque:not(.dz-ter) img{filter:brightness(1) saturate(1.06) contrast(1.03)}
+.mapa .destaque:not(.dz-ter)::before{background:linear-gradient(180deg,rgba(5,6,13,.04),rgba(5,6,13,.28) 42%,rgba(5,6,13,.78))}
+.mapa .destaque .dz-txt b{text-shadow:0 1px 2px rgba(0,0,0,.95),0 2px 12px rgba(0,0,0,.9)}
+.mapa .destaque .dz-txt small{color:#FFF3DC;text-shadow:0 1px 2px rgba(0,0,0,.95),0 1px 8px rgba(0,0,0,.9)}
+.mapa .dz-prot img{object-position:50% 30%}
+.mapa .dz-crim img{object-position:50% 34%}
+.mapa .dz-fam img{object-position:50% 46%}
+.mapa .dz-con img{object-position:50% 36%}
+
+/* ===== 14/12g: cartões no nível do avião: imagem clara, sombra só atrás do texto ===== */
+.mapa .destaque:not(.dz-ter)::before{background:linear-gradient(90deg,rgba(5,6,13,.62) 0,rgba(5,6,13,.40) 46%,rgba(5,6,13,.10) 78%,rgba(5,6,13,.04)),linear-gradient(180deg,transparent 55%,rgba(5,6,13,.30))}
+.mapa .destaque:not(.dz-ter) img{filter:brightness(1.02) saturate(1.08) contrast(1.02)}
