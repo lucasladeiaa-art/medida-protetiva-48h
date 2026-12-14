@@ -200,3 +200,28 @@
 .mapa[data-ativo="con"] .lado-triagem span{color:#fff;text-shadow:0 1px 12px rgba(0,0,0,.96),0 0 18px rgba(0,0,0,.8)}
 .mapa[data-ativo="con"] .lado-triagem .selo-lado{border-color:rgba(170,150,255,.55);color:#E6DEFF}
 @media (max-width:420px){.mapa .lado-maleta,.mapa .lado-triagem{font-size:.84rem;letter-spacing:.14em}}
+
+/* Ações da home · rótulos simples, toque seguro, microinterações (20261214) */
+.mapa .hud{padding-bottom:calc(1.15rem + env(safe-area-inset-bottom))}
+.mapa .acoes{gap:.5rem;align-items:end}
+.mapa .lado-maleta,.mapa .lado-triagem{position:relative;justify-content:flex-start;gap:.5rem;min-height:4.2rem;min-width:0;padding:.35rem .25rem .3rem;border-radius:16px;text-decoration:none;text-transform:none;letter-spacing:0;font:700 .98rem/1.18 var(--sans);color:#fff;touch-action:manipulation;transition:transform .22s cubic-bezier(.2,.8,.2,1),color .3s ease,opacity .3s ease}
+.mapa .lado-maleta>span,.mapa .lado-triagem>span{max-width:9.2rem;text-wrap:balance}
+.mapa .selo-lado{letter-spacing:.14em;transition:border-color .3s ease,box-shadow .3s ease,transform .22s cubic-bezier(.2,.8,.2,1)}
+.mapa .lado:active{transform:scale(.955)}
+.mapa .lado:active .selo-lado{transform:translateY(1px)}
+.mapa .lado:focus-visible{outline:2px solid rgba(255,235,200,.9);outline-offset:3px}
+.mapa .lado:focus-visible span{text-decoration:none}
+.mapa .lado[aria-busy="true"] .selo-lado{animation:lado-espera 1s ease-in-out infinite}
+@keyframes lado-espera{50%{box-shadow:0 0 0 1px rgba(0,0,0,.35),0 0 22px rgba(255,210,140,.45)}}
+.mapa .umbral{touch-action:manipulation;transition:transform .22s cubic-bezier(.2,.8,.2,1),opacity .8s}
+.mapa .umbral:active{transform:scale(.96)}
+.mapa .umbral .placa{white-space:normal;text-align:center;gap:.22rem}
+.mapa .umbral .placa b{display:block;max-width:8.6rem;font:600 1.02rem/1.15 var(--serif);letter-spacing:.01em;text-wrap:balance}
+.mapa .umbral .placa small{font-size:.62rem;color:rgba(240,236,226,.82)}
+@media (max-width:420px){.mapa .lado-maleta,.mapa .lado-triagem{font-size:.92rem;letter-spacing:0}.mapa .lado-maleta>span,.mapa .lado-triagem>span{max-width:7.4rem}}
+@media (max-width:370px){.mapa .lado-maleta,.mapa .lado-triagem{font-size:.86rem}.mapa .selo-lado{font-size:.6rem;letter-spacing:.1em}.mapa .umbral .placa b{font-size:.94rem;max-width:7.4rem}}
+@media (prefers-reduced-motion:reduce){.mapa .lado,.mapa .umbral{transition:none}.mapa .lado:active,.mapa .umbral:active{transform:none}.mapa .lado[aria-busy="true"] .selo-lado{animation:none}}
+
+.mapa .hud{padding-bottom:calc(1.7rem + env(safe-area-inset-bottom))}
+.mapa .selo-lado{white-space:nowrap}
+@media (max-width:370px){.mapa .lado-triagem .selo-lado{letter-spacing:.08em}}

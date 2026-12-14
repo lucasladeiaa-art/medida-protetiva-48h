@@ -1,5 +1,5 @@
 /* Maleta e Triagem: gavetas da home. Carregadas só ao tocar no botão. Nada sai do aparelho. */
-var V='20261207m2',d=document,w=window;
+var V='20261214a',d=document,w=window;
 var calmo=w.matchMedia&&w.matchMedia('(prefers-reduced-motion: reduce)').matches;
 function u(p){return new URL(p,import.meta.url).href}
 function art(s){return u('../../artigos/'+s+'.html')}
@@ -39,7 +39,7 @@ var PASSO={
   blocos:[['Intimado, acusado ou investigado',[
     'Você tem o direito de permanecer calado (Constituição, art. 5º, LXIII, e Código de Processo Penal, art. 186). Leia a intimação antes de falar.',
     'Se chegou uma citação, a resposta à acusação é por escrito, no prazo de 10 dias (Código de Processo Penal, art. 396).',
-    'Não fale do caso com a outra parte nem nas redes. Anote fatos, datas e testemunhas na linha do tempo da maleta.'
+    'Não fale do caso com a outra parte nem nas redes. Anote fatos, datas e testemunhas na linha do tempo das provas.'
    ],[['intimado-depor-delegacia-direito-ao-silencio','Fui intimado para depor. Sou obrigado a ir?'],['fui-acusado-hoje-o-que-preservar-nas-primeiras-24-horas','Fui acusado hoje. O que preservar nas primeiras 24 horas?']]]],
   fontes:['cf','cpp']},
  fam:{
@@ -67,7 +67,7 @@ var ICO={
 };
 function fontes(ks){return '<p class="gv-fontes">Fontes: '+ks.map(function(k){return '<a href="'+F[k][1]+'" target="_blank" rel="noopener">'+esc(F[k][0])+'</a>'}).join(' · ')+'</p>'}
 function aviso(){return '<p class="gv-aviso">Conteúdo informativo, que não substitui consulta jurídica e não constitui oferta de serviços. Lucas Brito Ladeia, advogado · OAB/MA 16.091.</p>'}
-function zap(origem,area){var a=d.querySelector('[data-cta="whatsapp-header"]'),h=a?a.href:'';if(!h)return '';try{var x=new URL(h);x.searchParams.set('text','Vim pelo site, pela '+origem+' da página inicial'+(area?' ('+area+')':'')+'. Gostaria de orientação.');h=x.href}catch(e){}return h}
+function zap(origem,area){var a=d.querySelector('[data-cta="whatsapp-header"]'),h=a?a.href:'';if(!h)return '';try{var x=new URL(h);x.searchParams.set('text','Vim pelo site da Rede de Proteção'+(area?' ('+area+')':'')+'. Quero falar sobre o meu caso.');h=x.href}catch(e){}return h}
 function telBtns(){return '<div class="gv-tel"><a class="gv-bt gv-urg" href="tel:190">'+ICO.tel+'Ligar 190</a><a class="gv-bt gv-urg2" href="tel:180">'+ICO.tel+'Ligar 180</a></div>'}
 
 /* ---------- moldura comum ---------- */
@@ -109,7 +109,7 @@ function htmlPasso(id){
 function sec(id,titulo,sub,corpo,aberto){return '<details class="gv-sec-d" id="'+id+'"'+(aberto?' open':'')+'><summary><span class="gv-st">'+esc(titulo)+'</span><span class="gv-ss">'+esc(sub)+'</span></summary><div class="gv-dc">'+corpo+'</div></details>'}
 export function maleta(cenaId){
  return css().then(function(){
-  var area=areaPara(cenaId),g=gaveta('maleta','Maleta','Prova e primeiro passo');
+  var area=areaPara(cenaId),g=gaveta('maleta','Guardar minhas provas','Provas e primeiro passo');
   var chips='<div class="gv-chips" role="group" aria-label="Escolha a área">'+['prot','crim','fam','ter'].map(function(k){return '<button type="button" data-a="'+k+'" aria-pressed="'+(k===area)+'">'+NOME[k]+'</button>'}).join('')+'</div>';
   var passo='<p class="gv-l">Escolha a área. O que vem aqui é o primeiro passo, com a fonte de cada número.</p>'+chips+'<div class="gv-passo" aria-live="polite">'+(area?htmlPasso(area):'')+'</div>';
   var pdf='<p class="gv-l">Escolha os prints ou as fotos, na ordem. O PDF é montado no seu aparelho: nenhuma imagem sai daqui.</p>'+
@@ -218,7 +218,7 @@ function titulo(slug){if(TIT[slug])return Promise.resolve(TIT[slug]);if(slug.ind
  return fetch(u('../../artigos/artigos.json')).then(function(r){return r.json()}).then(function(l){l.forEach(function(a){TIT[a.slug]=a.title});return TIT[slug]||null}).catch(function(){return null})}
 export function triagem(){
  return css().then(function(){
-  var g=gaveta('triagem','Triagem','Três toques até o caminho'),c=g.corpo,r={};
+  var g=gaveta('triagem','Conte o seu caso','Em 3 perguntas'),c=g.corpo,r={};
   function passo(n,total){return '<p class="gv-prog" aria-label="Passo '+n+' de '+total+'">'+[1,2,3].map(function(i){return '<i class="'+(i<=n?'on':'')+'"></i>'}).join('')+'</p>'}
   function opcoes(lista){return '<div class="gv-opts">'+lista.map(function(o,i){return '<button type="button" data-i="'+i+'">'+esc(o)+ICO.seta+'</button>'}).join('')+'</div>'}
   var urg='<div class="gv-urgente"><p><b>Em perigo agora?</b> Ligue 190. Violência contra a mulher: Ligue 180, gratuito, 24 horas.</p>'+telBtns()+'</div>';
@@ -235,7 +235,7 @@ export function triagem(){
     '<p class="gv-porta">Porta: <a href="'+ph+'">'+esc(porta[0])+'</a></p>'+
     '<a class="gv-art" href="'+href+'"><span class="gv-k">Comece por este texto</span><span class="gv-at">'+esc(r.q2[0])+'</span>'+ICO.seta+'</a>'+
     (r.q1[0]==='prp'?urg:'')+
-    '<button type="button" class="gv-bt gv-sec gv-abre-maleta">Abrir a maleta de '+esc(NOME[area])+'</button>'+
+    '<button type="button" class="gv-bt gv-sec gv-abre-maleta">Guardar provas · '+esc(NOME[area])+'</button>'+
     (r.adv?'<p class="gv-l">Leve o texto e as provas organizadas ao seu advogado. É ele quem conhece o processo.</p>':'<p class="gv-l">Cada caso tem detalhes que um texto não alcança. Se quiser, fale com o advogado.</p>')+
     '<a class="gv-bt gv-zap" data-cta="whatsapp-triagem" href="'+zap('triagem',NOME[area])+'" rel="noopener">Falar com o advogado</a>'+
     '<button type="button" class="gv-volta gv-recomeca">Recomeçar</button>'+aviso();

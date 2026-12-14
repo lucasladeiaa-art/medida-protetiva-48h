@@ -10,7 +10,7 @@ function get(k){try{return localStorage.getItem(k)}catch(e){return null}}
 function set(k,v){try{localStorage.setItem(k,v)}catch(e){}}
 function cena(i){return cenas[i]}
 function carrega(c){if(!c)return;[].forEach.call(c.querySelectorAll('[data-srcset]'),function(n){n.setAttribute('srcset',n.getAttribute('data-srcset'));n.removeAttribute('data-srcset')})}
-function rotula(){var c=cena(idx);placa.textContent=c.dataset.t;porta.href=c.dataset.href;porta.setAttribute('aria-label','Entrar em '+c.dataset.t);
+function rotula(){var c=cena(idx);placa.textContent=c.dataset.t;porta.href=c.dataset.href;porta.setAttribute('aria-label','Entender o meu caso: '+c.dataset.t);
  nav.forEach(function(b){b.setAttribute('aria-pressed',b.dataset.go===c.dataset.id?'true':'false')});sec.dataset.ativo=c.dataset.id}
 function chega(anima){rotula();estrela(cena(idx).dataset.id);set(KEY,cena(idx).dataset.id);depois(function(){carrega(cena(idx+1));carrega(cena(idx-1))});
  if(anima&&!reduce){sec.classList.remove('chegou');void sec.offsetWidth;sec.classList.add('chegou');clearTimeout(tc);tc=setTimeout(function(){sec.classList.remove('chegou')},2800)}}
@@ -27,11 +27,17 @@ var x0=null,y0=0;
 sec.addEventListener('touchstart',function(e){if(e.target.closest('.hud,a,button'))return;x0=e.touches[0].clientX;y0=e.touches[0].clientY},{passive:true});
 sec.addEventListener('touchend',function(e){if(x0==null)return;var t=e.changedTouches[0],dx=t.clientX-x0,dy=t.clientY-y0;x0=null;if(Math.abs(dx)>50&&Math.abs(dx)>Math.abs(dy)*1.4)vai(Math.max(0,Math.min(cenas.length-1,idx+(dx<0?1:-1))))},{passive:true});
 sec.addEventListener('keydown',function(e){if(e.target.closest('input,textarea'))return;if(e.key==='ArrowRight')vai(Math.min(cenas.length-1,idx+1));else if(e.key==='ArrowLeft')vai(Math.max(0,idx-1))});
-var JB=(d.currentScript&&d.currentScript.src)||location.href,GV=null;
-function gaveta(){if(!GV)GV=import(new URL('gaveta.js?v=20261207m2',JB).href).catch(function(e){GV=null;throw e});return GV}
-sec.querySelector('.lado-maleta').addEventListener('click',function(){gaveta().then(function(m){m.maleta(cena(idx).dataset.id)}).catch(function(){location.href=new URL('../../caixa-de-ferramentas/',JB).href})});
-sec.querySelector('.lado-triagem').addEventListener('click',function(){gaveta().then(function(m){m.triagem()}).catch(function(){})});
-[].forEach.call(sec.querySelectorAll('.lado'),function(b){b.addEventListener('pointerenter',function(){gaveta().catch(function(){})},{once:true})});
+/* Botões de ação: links reais (funcionam mesmo sem JS); a gaveta abre por cima quando carrega. */
+var GVU=new URL('/assets/home/gaveta.js?v=20261214a',location.href).href,GV=null,IMP=null;
+try{IMP=new Function('u','return import(u)')}catch(e){IMP=null}
+function gaveta(){if(!GV){if(!IMP)return Promise.reject(new Error('sem import'));GV=Promise.resolve().then(function(){return IMP(GVU)}).catch(function(e){GV=null;throw e})}return GV}
+function aquece(){gaveta().catch(function(){})}
+['touchstart','pointerdown','scroll','keydown'].forEach(function(ev){w.addEventListener(ev,aquece,{once:true,passive:true})});
+function abre(b,f){if(!b)return;b.addEventListener('click',function(e){if(e.metaKey||e.ctrlKey||e.shiftKey||e.altKey||e.button)return;e.preventDefault();var h=b.href,ok=false;b.setAttribute('aria-busy','true');
+ var t=setTimeout(function(){if(!ok){b.removeAttribute('aria-busy');location.href=h}},4500);
+ gaveta().then(f).then(function(){ok=true;clearTimeout(t);b.removeAttribute('aria-busy')}).catch(function(){clearTimeout(t);b.removeAttribute('aria-busy');location.href=h})})}
+abre(sec.querySelector('.lado-maleta'),function(m){return m.maleta(cena(idx).dataset.id)});
+abre(sec.querySelector('.lado-triagem'),function(m){return m.triagem(cena(idx).dataset.id)});
 function acendePortal(on){sec.classList.toggle('portal-ativo',!!on)}
 porta.addEventListener('pointerenter',function(){acendePortal(true)});
 porta.addEventListener('pointerleave',function(){if(!porta.classList.contains('aberta'))acendePortal(false)});
