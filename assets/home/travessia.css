@@ -552,6 +552,4 @@
  .tempo-calmo .tc-b{-webkit-mask-image:linear-gradient(180deg,transparent 0,#000 7%,#000 84%,transparent 99%);mask-image:linear-gradient(180deg,transparent 0,#000 7%,#000 84%,transparent 99%)}}
 @media (prefers-reduced-motion:reduce){.mapa .lua .lua-nuvem,.hs .brand-emblem *{animation:none!important}.mapa .noite img{will-change:auto}}
 
-.mapa .lua .lua-morcego{position:absolute;z-index:3;left:25%;top:32%;width:50%;height:22%;pointer-events:none}
-.mapa .lua .lua-morcego svg{display:block;width:100%;height:100%;fill:#06070B;animation:bat-asa .19s ease-in-out infinite alternate;transform-origin:50% 45%}
-@keyframes bat-asa{from{transform:scaleY(1)}to{transform:scaleY(.38)}}
+.mapa .lua .lua-gato{position:absolute;z-index:3;left:-150%;top:-60%;width:400%;height:160%;pointer-events:none;opacity:1!important;transition:none}
