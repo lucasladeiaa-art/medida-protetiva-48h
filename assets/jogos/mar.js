@@ -44,7 +44,7 @@ var EXTRA={
   {k:'Conexão',title:'Marco Aurélio e a cidadela interior',summary:'Marco Aurélio: o refúgio que ninguém tira de você.',href:u('../../conexao/marco-aurelio-a-cidadela-interior.html')},
   {k:'Conexão',title:'Machado de Assis e o autoengano elegante',summary:'Machado de Assis: as desculpas que contamos a nós mesmos.',href:u('../../conexao/machado-de-assis-o-autoengano-elegante.html')},
   {k:'Conexão',title:'Medo da falsa acusação: o que fazer agora',summary:'O que o medo faz com quem foi acusado e o primeiro passo para atravessá-lo.',href:u('../../conexao/medo.html')},
-  {k:'Conexão',title:'Raiva: o que fazer antes de responder',summary:'O impulso de responder agora e o preço que ele cobra no processo.',href:u('../../conexao/raiva.html')},
+  {k:'Conexão',title:'Raiva: o que fazer antes de responder',summary:'O impulso de responder agora e o preço que ele custa no processo.',href:u('../../conexao/raiva.html')},
   {k:'Conexão',title:'Ciúme e traição: o que fazer antes de decidir o divórcio',summary:'Decidir com a cabeça fria, antes de qualquer passo jurídico.',href:u('../../conexao/ciume.html')},
   {k:'Conexão',title:'Medo de ser preso: o que é real e o que fazer agora',summary:'Separar o que é risco real do que é pânico.',href:u('../../conexao/medo-de-ser-preso.html')},
   {k:'Conexão',title:'Vergonha: quando todo mundo ficou sabendo',summary:'Como atravessar a exposição sem piorar a situação.',href:u('../../conexao/vergonha.html')},
