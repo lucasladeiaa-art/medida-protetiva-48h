@@ -28,7 +28,7 @@ sec.addEventListener('touchstart',function(e){if(e.target.closest('.hud,a,button
 sec.addEventListener('touchend',function(e){if(x0==null)return;var t=e.changedTouches[0],dx=t.clientX-x0,dy=t.clientY-y0;x0=null;if(Math.abs(dx)>50&&Math.abs(dx)>Math.abs(dy)*1.4)vai(Math.max(0,Math.min(cenas.length-1,idx+(dx<0?1:-1))))},{passive:true});
 sec.addEventListener('keydown',function(e){if(e.target.closest('input,textarea'))return;if(e.key==='ArrowRight')vai(Math.min(cenas.length-1,idx+1));else if(e.key==='ArrowLeft')vai(Math.max(0,idx-1))});
 /* Botões de ação: links reais (funcionam mesmo sem JS); a gaveta abre por cima quando carrega. */
-var GVU=new URL('/assets/home/gaveta.js?v=20261214d',location.href).href,GV=null,IMP=null;
+var GVU=new URL('/assets/home/gaveta.js?v=20261214e',location.href).href,GV=null,IMP=null;
 try{IMP=new Function('u','return import(u)')}catch(e){IMP=null}
 function gaveta(){if(!GV){if(!IMP)return Promise.reject(new Error('sem import'));GV=Promise.resolve().then(function(){return IMP(GVU)}).catch(function(e){GV=null;throw e})}return GV}
 function aquece(){gaveta().catch(function(){})}

@@ -46,7 +46,7 @@ var PASSO={
   blocos:[['Separação, filhos e pensão',[
     'Antes de sair de casa ou assinar qualquer acordo, entenda o que muda com a guarda e com o imóvel.',
     'Pensão se paga por transferência identificada. Guarde cada comprovante.',
-    'Combine a convivência por escrito, em mensagens respeitosas: elas mostram quem facilita e quem impede.',
+    'Combine a convivência por escrito, em mensagens respeitosas, e guarde essas mensagens.',
     'O divórcio em cartório exige consenso e advogado. Também é possível quando há filhos menores ou incapazes, desde que a guarda, a convivência e os alimentos deles já tenham sido resolvidos na Justiça (Resolução CNJ nº 571/2024).'
    ],[['sair-de-casa-antes-do-divorcio-abandono-de-lar','Sair de casa antes do divórcio é abandono de lar?'],['convivencia-com-o-filho-como-exigir','Não me deixam ver meu filho. Como exigir a convivência?']]]],
   fontes:['cpc']},
@@ -121,10 +121,10 @@ export function maleta(cenaId){
    '<p class="gv-nota">No PJe do Tribunal de Justiça do Maranhão, cada arquivo anexado vai até 10 MB, em PDF, PNG, MP3, OGG ou MP4. Cada tribunal define o seu limite.</p>'+fontes(['pje']);
   var vid='<ol class="gv-ol"><li>Guarde o vídeo original como está. Converta sempre uma cópia.</li><li>O formato aceito no PJe do TJMA é MP4, até 10 MB por anexo.</li><li>Vídeo curto: o conversor da Caixa de Ferramentas transforma em MP4 no próprio aparelho. Vídeo longo: use o computador.</li><li>Vídeo maior que o limite pode seguir pelo PJe Mídias, enviado pelo advogado do processo, também em MP4.</li></ol>'+
    '<a class="gv-bt gv-pri" href="'+u('../../caixa-de-ferramentas/#f-video')+'">Abrir o conversor de vídeo</a>'+fontes(['pje','pjm']);
-  var prova='<ol class="gv-ol"><li>Não apague a mensagem, o áudio ou a foto, nem os que parecem contra você.</li><li>Faça o backup do celular e guarde uma cópia em outro lugar, como um computador ou um pendrive.</li><li>No print, deixe aparecer o nome ou o número do contato, a data e a hora.</li><li>Não edite o original. Gere a impressão digital (hash) do arquivo e guarde o relatório.</li><li>Ata notarial: o tabelião atesta o que está na tela, inclusive imagem e som (Código de Processo Civil, art. 384).</li></ol>'+
-   '<ul class="gv-links"><li><a href="'+art('o-print-nao-basta-ata-notarial-e-codigo-hash')+'">O print não basta. Quando usar ata notarial e o código hash?'+ICO.seta+'</a></li></ul>'+fontes(['cpc']);
-  var mais='<div class="gv-grade">'+[['f-integridade','Provar que o arquivo não mudou'],['f-pje','Deixar os arquivos no padrão do PJe'],['f-diminuir','Diminuir um PDF pesado'],['f-linha','Montar a linha do tempo dos fatos']].map(function(t){return '<a href="'+u('../../caixa-de-ferramentas/#'+t[0])+'">'+esc(t[1])+ICO.seta+'</a>'}).join('')+'</div>';
-  g.corpo.innerHTML=topo+'<div class="gv-pdfbox">'+pdf+'</div>'+sec('gv-s4','Preservar a prova','Antes de qualquer passo',prova)+sec('gv-s3','Vídeo: o que saber','Original, cópia e limite do PJe',vid)+sec('gv-s1','Primeiro passo da sua área',area?NOME[area]+' · opcional':'Opcional',passo)+sec('gv-s5','Mais ferramentas','Hash, linha do tempo, PDF pesado',mais)+aviso();
+  var prova='<ol class="gv-ol"><li>Não apague a mensagem, o áudio ou a foto, nem os que parecem contra você.</li><li>Faça o backup do celular e guarde uma cópia em outro lugar, como um computador ou um pendrive.</li><li>No print, deixe aparecer o nome ou o número do contato, a data e a hora.</li><li>Não edite o original. Se precisar mexer em alguma coisa, trabalhe numa cópia.</li><li>Ata notarial: o tabelião atesta o que está na tela, inclusive imagem e som (Código de Processo Civil, art. 384).</li></ol>'+
+   fontes(['cpc']);
+  var mais='<div class="gv-grade">'+[['f-pje','Deixar os arquivos no padrão do PJe'],['f-diminuir','Diminuir um PDF pesado'],['f-linha','Montar a linha do tempo dos fatos']].map(function(t){return '<a href="'+u('../../caixa-de-ferramentas/#'+t[0])+'">'+esc(t[1])+ICO.seta+'</a>'}).join('')+'</div>';
+  g.corpo.innerHTML=topo+'<div class="gv-pdfbox">'+pdf+'</div>'+sec('gv-s4','Preservar a prova','Antes de qualquer passo',prova)+sec('gv-s3','Vídeo: o que saber','Original, cópia e limite do PJe',vid)+sec('gv-s1','Primeiro passo da sua área',area?NOME[area]+' · opcional':'Opcional',passo)+sec('gv-s5','Mais ferramentas','Linha do tempo, PDF pesado',mais)+aviso();
   var box=g.corpo.querySelector('.gv-passo'),ss=g.corpo.querySelector('#gv-s1 .gv-ss');
   [].forEach.call(g.corpo.querySelectorAll('.gv-chips button'),function(b){b.addEventListener('click',function(){var k=b.dataset.a;[].forEach.call(b.parentNode.children,function(x){x.setAttribute('aria-pressed',String(x===b))});box.innerHTML=htmlPasso(k);ss.textContent=NOME[k]})});
   ferramentaPdf(g.corpo);

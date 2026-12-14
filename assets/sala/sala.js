@@ -1,7 +1,7 @@
 /* Salas da Rede: ferramentas de prova por área. Tudo roda no aparelho; nenhum arquivo é enviado. */
 var reduz=window.matchMedia&&matchMedia("(prefers-reduced-motion: reduce)").matches;
 var d=document,w=window;
-var GV=null;function gv(){if(!GV)GV=import(new URL('/assets/home/gaveta.js?v=20261214d',location.href).href).catch(function(e){GV=null;throw e});return GV}
+var GV=null;function gv(){if(!GV)GV=import(new URL('/assets/home/gaveta.js?v=20261214e',location.href).href).catch(function(e){GV=null;throw e});return GV}
 function esc(s){return String(s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
 function dois(n){return String(n).padStart(2,'0')}
 function dataBR(dt){return dois(dt.getDate())+'/'+dois(dt.getMonth()+1)+'/'+dt.getFullYear()+' '+dois(dt.getHours())+':'+dois(dt.getMinutes())}
