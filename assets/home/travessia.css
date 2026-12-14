@@ -309,3 +309,56 @@
 /* ===== 14/12g: cartões no nível do avião: imagem clara, sombra só atrás do texto ===== */
 .mapa .destaque:not(.dz-ter)::before{background:linear-gradient(90deg,rgba(5,6,13,.62) 0,rgba(5,6,13,.40) 46%,rgba(5,6,13,.10) 78%,rgba(5,6,13,.04)),linear-gradient(180deg,transparent 55%,rgba(5,6,13,.30))}
 .mapa .destaque:not(.dz-ter) img{filter:brightness(1.02) saturate(1.08) contrast(1.02)}
+
+/* ===== 14/12h: o refúgio noturno, fundo próprio da porta da Rede (sem cenas de área, sem aeroporto, sem sol) ===== */
+.mapa .refugio{position:absolute;z-index:1;inset:0;pointer-events:none;overflow:hidden;background:#05061A}
+.mapa .refugio picture,.mapa .refugio img{position:absolute;inset:0;display:block;width:100%;height:100%;max-width:none;object-fit:cover;object-position:50% 38%}
+.mapa .refugio img{animation:ref-respira 28s ease-in-out infinite alternate;transform-origin:50% 45%}
+@keyframes ref-respira{from{transform:scale(1.02) translate3d(0,0,0)}to{transform:scale(1.07) translate3d(0,-1.2%,0)}}
+.mapa .ref-nevoa{position:absolute;left:-20%;right:-20%;height:16%;pointer-events:none;mix-blend-mode:screen;filter:blur(10px)}
+.mapa .ref-nevoa.n1{top:40%;background:linear-gradient(90deg,transparent,rgba(176,190,255,.16) 25%,rgba(214,206,255,.22) 50%,rgba(160,180,255,.14) 75%,transparent);animation:ref-nevoa 46s ease-in-out infinite alternate}
+.mapa .ref-nevoa.n2{top:47%;height:12%;background:linear-gradient(90deg,transparent,rgba(150,170,240,.12) 30%,rgba(200,190,255,.16) 60%,transparent);animation:ref-nevoa 62s ease-in-out infinite alternate-reverse}
+@keyframes ref-nevoa{from{transform:translate3d(-6%,0,0);opacity:.6}to{transform:translate3d(6%,0,0);opacity:1}}
+.mapa .ref-veu{position:absolute;inset:0;background:linear-gradient(180deg,rgba(4,5,16,.42) 0,rgba(4,5,16,.05) 16%,transparent 34%,transparent 52%,rgba(4,5,14,.30) 70%,rgba(3,4,12,.55) 100%),radial-gradient(ellipse 70% 40% at 50% 100%,rgba(3,4,12,.35),transparent 70%)}
+.mapa .firmamento{z-index:2}
+.mapa .cosmos{display:none}
+.mapa .alvorada{display:none!important}
+.mapa .agua,.mapa .ceu-ev,.mapa .lua,.mapa .constelacao,.mapa .lua-agua{display:none!important}
+.mapa .cintila{opacity:.55}
+
+/* ===== 14/12h: a ampulheta, peça-assinatura, e a frase do tempo ===== */
+.mapa .tempo{position:absolute;z-index:6;top:calc(var(--hh,4.1rem) + .55rem);left:max(.9rem,env(safe-area-inset-left));right:.9rem;display:flex;align-items:center;gap:.85rem;pointer-events:none}
+.mapa .amp{position:relative;display:block;flex:none;width:clamp(3.6rem,16vw,4.6rem)}
+.mapa .amp-svg{display:block;width:100%;height:auto;overflow:visible;filter:drop-shadow(0 8px 14px rgba(0,0,0,.55))}
+.mapa .tempo-frase{margin:0;font:600 clamp(1.22rem,5.4vw,1.6rem)/1.18 Fraunces,Georgia,serif;letter-spacing:-.005em;color:#F6F1FF;text-shadow:0 1px 2px rgba(0,0,0,.9),0 2px 16px rgba(0,0,0,.85),0 0 22px rgba(120,100,255,.25);text-wrap:balance}
+.mapa .tempo-frase em{font-style:italic;color:#FFD79A;text-shadow:0 1px 2px rgba(0,0,0,.9),0 0 18px rgba(255,180,90,.35)}
+/* ciclo da ampulheta: 24 s (areia escorre ~20 s, pausa, virada suave). O mesmo relógio rege a lamparina. */
+.mapa .amp-corpo{transform-box:view-box;transform-origin:60px 92px;animation:amp-vira 24s cubic-bezier(.6,.02,.25,1) infinite}
+@keyframes amp-vira{0%,86%{transform:rotate(0)}96.5%{transform:rotate(180deg)}100%{transform:rotate(180deg)}}
+.mapa .amp-topo-areia{animation:amp-topo 24s linear infinite}
+@keyframes amp-topo{0%{transform:translateY(0)}80%,100%{transform:translateY(48px)}}
+.mapa .amp-topo-sup{animation:amp-topo-sup 24s linear infinite}
+@keyframes amp-topo-sup{0%{transform:translateY(0);opacity:.7}78%{transform:translateY(44px);opacity:0}100%{transform:translateY(44px);opacity:0}}
+.mapa .amp-base-areia{animation:amp-base 24s linear infinite}
+@keyframes amp-base{0%{transform:translateY(40px)}80%,100%{transform:translateY(0)}}
+.mapa .amp-fio{animation:amp-fio 24s linear infinite}
+@keyframes amp-fio{0%,1%{opacity:0}4%,79%{opacity:.9}83%,100%{opacity:0}}
+.mapa .amp-grao{animation:amp-grao 1.1s linear infinite}
+.mapa .amp-grao.g2{animation-delay:-.3s;animation-duration:1.25s}.mapa .amp-grao.g3{animation-delay:-.62s;animation-duration:.95s}.mapa .amp-grao.g4{animation-delay:-.85s;animation-duration:1.35s}
+@keyframes amp-grao{0%{transform:translateY(0);opacity:0}12%{opacity:1}85%{opacity:.95}100%{transform:translateY(46px);opacity:0}}
+.mapa .amp-halo{transform-box:fill-box;transform-origin:50% 50%;animation:amp-halo 24s ease-in-out infinite}
+@keyframes amp-halo{0%,84%{opacity:.55;transform:scale(1)}90%{opacity:1;transform:scale(1.12)}97%,100%{opacity:.55;transform:scale(1)}}
+.mapa .amp-reflexo{animation:amp-reflexo 12s ease-in-out infinite}
+@keyframes amp-reflexo{0%,100%{transform:skewX(-18deg) translateX(0);opacity:.06}50%{transform:skewX(-18deg) translateX(120px);opacity:.16}}
+/* a lamparina responde: a cada virada da ampulheta, a chama cresce e brilha */
+.mapa .umbral .um-lamp .lamp-luz{animation:lamp-responde 24s ease-in-out infinite}
+@keyframes lamp-responde{0%,82%{opacity:.7;transform:translate(-50%,-50%) scale(.96)}87%{opacity:.92;transform:translate(-50%,-50%) scale(1.1)}91%{opacity:1;transform:translate(-50%,-50%) scale(1.26)}95%{opacity:.9;transform:translate(-50%,-50%) scale(1.08)}100%{opacity:.7;transform:translate(-50%,-50%) scale(.96)}}
+.mapa .umbral .chama-viva{animation:chama-responde 24s ease-in-out infinite}
+@keyframes chama-responde{0%,83%,100%{filter:brightness(1)}91%{filter:brightness(1.45) drop-shadow(0 0 9px rgba(255,190,90,.85))}}
+.mapa .umbral .placa b{max-width:7.6rem;font-size:1.04rem}
+@media (prefers-reduced-motion:reduce){.mapa .refugio img,.mapa .ref-nevoa,.mapa .amp-corpo,.mapa .amp-topo-areia,.mapa .amp-topo-sup,.mapa .amp-base-areia,.mapa .amp-fio,.mapa .amp-grao,.mapa .amp-halo,.mapa .amp-reflexo,.mapa .umbral .um-lamp .lamp-luz,.mapa .umbral .chama-viva{animation:none!important}.mapa .amp-topo-areia{transform:translateY(16px)}.mapa .amp-base-areia{transform:translateY(18px)}}
+.mapa .amp{width:clamp(4.2rem,19vw,5.4rem)}
+.mapa .tempo{gap:.8rem}
+@keyframes lamp-responde{0%,82%{opacity:.66;transform:translate(-50%,-50%) scale(.94)}87%{opacity:.95;transform:translate(-50%,-50%) scale(1.14)}91%{opacity:1;transform:translate(-50%,-50%) scale(1.42)}95%{opacity:.92;transform:translate(-50%,-50%) scale(1.1)}100%{opacity:.66;transform:translate(-50%,-50%) scale(.94)}}
+@keyframes chama-responde{0%,83%,100%{filter:brightness(1)}91%{filter:brightness(1.7) drop-shadow(0 0 12px rgba(255,190,90,.95))}}
+@media (min-width:900px){.mapa .tempo{left:50%;right:auto;transform:translateX(-50%);width:min(58rem,92vw);justify-content:center;top:calc(var(--hh,4.1rem) + 1rem)}.mapa .amp{width:6.2rem}.mapa .tempo-frase{font-size:2rem}.mapa .tempo-frase br:first-of-type{display:none}}

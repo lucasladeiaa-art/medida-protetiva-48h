@@ -10,9 +10,9 @@ function get(k){try{return localStorage.getItem(k)}catch(e){return null}}
 function set(k,v){try{localStorage.setItem(k,v)}catch(e){}}
 function cena(i){return cenas[i]}
 function carrega(c){if(!c)return;[].forEach.call(c.querySelectorAll('[data-srcset]'),function(n){n.setAttribute('srcset',n.getAttribute('data-srcset'));n.removeAttribute('data-srcset')})}
-function rotula(){var c=cena(idx);placa.textContent=c.dataset.t;porta.href=c.dataset.href;porta.setAttribute('aria-label','Entender o meu caso: '+c.dataset.t);
+function rotula(){var c=cena(idx);if(!c)return;placa.textContent=c.dataset.t;porta.href=c.dataset.href;porta.setAttribute('aria-label','Preciso de informação sobre isso');
  nav.forEach(function(b){b.setAttribute('aria-pressed',b.dataset.go===c.dataset.id?'true':'false')});sec.dataset.ativo=c.dataset.id}
-function chega(anima){rotula();estrela(cena(idx).dataset.id);set(KEY,cena(idx).dataset.id);depois(function(){carrega(cena(idx+1));carrega(cena(idx-1))});
+function chega(anima){rotula();if(cena(idx)){estrela(cena(idx).dataset.id);set(KEY,cena(idx).dataset.id);}depois(function(){carrega(cena(idx+1));carrega(cena(idx-1))});
  if(anima&&!reduce){sec.classList.remove('chegou');void sec.offsetWidth;sec.classList.add('chegou');clearTimeout(tc);tc=setTimeout(function(){sec.classList.remove('chegou')},2800)}}
 var carregou=d.readyState==='complete',fila=[];function depois(f){if(carregou)f();else fila.push(f)}
 if(!carregou)w.addEventListener('load',function(){setTimeout(function(){carregou=true;fila.splice(0).forEach(function(f){f()})},1200)});
@@ -36,8 +36,8 @@ function aquece(){gaveta().catch(function(){})}
 function abre(b,f){if(!b)return;b.addEventListener('click',function(e){if(e.metaKey||e.ctrlKey||e.shiftKey||e.altKey||e.button)return;e.preventDefault();var h=b.href,ok=false;b.setAttribute('aria-busy','true');
  var t=setTimeout(function(){if(!ok){b.removeAttribute('aria-busy');location.href=h}},4500);
  gaveta().then(f).then(function(){ok=true;clearTimeout(t);b.removeAttribute('aria-busy')}).catch(function(){clearTimeout(t);b.removeAttribute('aria-busy');location.href=h})})}
-abre(sec.querySelector('.lado-maleta'),function(m){return m.maleta(cena(idx).dataset.id)});
-abre(sec.querySelector('.lado-triagem'),function(m){return m.triagem(cena(idx).dataset.id)});
+abre(sec.querySelector('.lado-maleta'),function(m){return m.maleta(cena(idx)?cena(idx).dataset.id:'prot')});
+abre(sec.querySelector('.lado-triagem'),function(m){return m.triagem(cena(idx)?cena(idx).dataset.id:'prot')});
 function acendePortal(on){sec.classList.toggle('portal-ativo',!!on)}
 porta.addEventListener('pointerenter',function(){acendePortal(true)});
 porta.addEventListener('pointerleave',function(){if(!porta.classList.contains('aberta'))acendePortal(false)});
@@ -65,7 +65,7 @@ function acende(){sec.classList.add('viva');bitmap('img/ceu/lua-320.webp',functi
 ['pointerdown','touchstart','keydown','wheel','scroll'].forEach(function(t){w.addEventListener(t,function(){sec.classList.add('tocou')},{once:true,passive:true})});
 var rt=0;w.addEventListener('resize',function(){clearTimeout(rt);rt=setTimeout(mede,120)});
 if('IntersectionObserver'in w)new IntersectionObserver(function(es){sec.classList.toggle('fora',!es[0].isIntersecting)}).observe(sec);
-var last=get(KEY),li=IDS.indexOf(last);if(li>0){cenas[0].classList.remove('on');idx=li;carrega(cena(li));cena(li).classList.add('on')}
+/* 14/12h: a home tem um fundo próprio e fixo (refúgio noturno); não volta mais à última cena, nem à do aeroporto. */
 chega(false);astro();
 function arranca(){mede();if(d.fonts&&d.fonts.ready)d.fonts.ready.then(mede)}
 (w.requestIdleCallback||function(f){setTimeout(f,200)})(arranca,{timeout:800});
