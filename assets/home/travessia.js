@@ -28,7 +28,7 @@ sec.addEventListener('touchstart',function(e){if(e.target.closest('.hud,a,button
 sec.addEventListener('touchend',function(e){if(x0==null)return;var t=e.changedTouches[0],dx=t.clientX-x0,dy=t.clientY-y0;x0=null;if(Math.abs(dx)>50&&Math.abs(dx)>Math.abs(dy)*1.4)vai(Math.max(0,Math.min(cenas.length-1,idx+(dx<0?1:-1))))},{passive:true});
 sec.addEventListener('keydown',function(e){if(e.target.closest('input,textarea'))return;if(e.key==='ArrowRight')vai(Math.min(cenas.length-1,idx+1));else if(e.key==='ArrowLeft')vai(Math.max(0,idx-1))});
 /* Botões de ação: links reais (funcionam mesmo sem JS); a gaveta abre por cima quando carrega. */
-var GVU=new URL('/assets/home/gaveta.js?v=20261214b',location.href).href,GV=null,IMP=null;
+var GVU=new URL('/assets/home/gaveta.js?v=20261214d',location.href).href,GV=null,IMP=null;
 try{IMP=new Function('u','return import(u)')}catch(e){IMP=null}
 function gaveta(){if(!GV){if(!IMP)return Promise.reject(new Error('sem import'));GV=Promise.resolve().then(function(){return IMP(GVU)}).catch(function(e){GV=null;throw e})}return GV}
 function aquece(){gaveta().catch(function(){})}
@@ -70,4 +70,29 @@ chega(false);astro();
 function arranca(){mede();if(d.fonts&&d.fonts.ready)d.fonts.ready.then(mede)}
 (w.requestIdleCallback||function(f){setTimeout(f,200)})(arranca,{timeout:800});
 if(d.readyState==='complete')setTimeout(acende,300);else w.addEventListener('load',function(){(w.requestIdleCallback||function(f){setTimeout(f,300)})(acende)});
+})();
+
+(function(){
+var d=document,w=window,reduce=w.matchMedia&&w.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+/* 14/12c: vida nos destaques. Brilho que segue o toque, microvibração e paralaxe leve (inclinação do aparelho ou dedo). */
+(function(){
+ var sec=d.getElementById('mapa');if(!sec)return;
+ var dz=[].slice.call(sec.querySelectorAll('.destaque'));if(!dz.length)return;
+ var suave=reduce;
+ sec.addEventListener('pointerdown',function(e){var t=e.target.closest('.destaque,.lado,.umbral');if(!t)return;var r=t.getBoundingClientRect();t.style.setProperty('--tx',Math.round(e.clientX-r.left)+'px');t.style.setProperty('--ty',Math.round(e.clientY-r.top)+'px');t.classList.add('tocado');
+  try{if(navigator.vibrate&&!suave)navigator.vibrate(10)}catch(x){}},{passive:true});
+ ['pointerup','pointercancel','pointerleave'].forEach(function(ev){sec.addEventListener(ev,function(){dz.concat([].slice.call(sec.querySelectorAll('.tocado'))).forEach(function(t){t.classList.remove('tocado')})},{passive:true})});
+ if(suave)return;
+ var px=0,py=0,raf=0,orient=false;
+ function ap(){raf=0;sec.style.setProperty('--plx',px.toFixed(3));sec.style.setProperty('--ply',py.toFixed(3))}
+ function ag(){if(!raf)raf=requestAnimationFrame(ap)}
+ w.addEventListener('deviceorientation',function(e){if(e.gamma==null)return;orient=true;px=Math.max(-1,Math.min(1,e.gamma/25));py=Math.max(-1,Math.min(1,((e.beta||45)-45)/25));ag()},{passive:true});
+ sec.addEventListener('pointermove',function(e){if(orient)return;var r=sec.getBoundingClientRect();px=((e.clientX-r.left)/r.width-.5)*2;py=((e.clientY-r.top)/r.height-.5)*2;ag()},{passive:true});
+})();
+})();
+/* /#provas abre direto o Organizador de provas. Os destaques levam a origem na URL. */
+(function(){
+ function abre(){if(location.hash!=='#provas')return;var b=document.querySelector('.lado-maleta');if(b)setTimeout(function(){b.click()},60)}
+ abre();window.addEventListener('hashchange',abre);
 })();

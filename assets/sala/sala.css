@@ -262,3 +262,136 @@ body.sala{padding-bottom:calc(4.6rem + env(safe-area-inset-bottom))}
 .s-anel svg{width:1.75rem;height:1.75rem;fill:none;stroke:var(--acc);stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round;filter:drop-shadow(0 0 6px color-mix(in srgb,var(--acc) 45%,transparent))}
 .s-hc{z-index:auto}.s-hc a,.s-hc button,.s-hc .s-tel a{position:relative}
 .s-hn{z-index:0}.s-hc{z-index:1}
+
+/* ===== 14/12c: sem barco, fotos novas, stories cheios, luz que respira ===== */
+.s-capa .s-barca{display:none}
+.s-circ button,.s-circ a{display:grid;justify-items:center;gap:.45rem;width:5.2rem;padding:0;border:0;background:none;color:var(--tx);cursor:pointer;touch-action:manipulation;text-decoration:none}
+.s-circ a.visto .s-anel,.s-circ button.visto .s-anel{background:rgba(255,255,255,.28)}
+.s-anel{position:relative}
+.s-anel::before{content:"";position:absolute;inset:-5px;border-radius:50%;box-shadow:0 0 0 1px color-mix(in srgb,var(--acc) 55%,transparent),0 0 18px 2px color-mix(in srgb,var(--acc) 40%,transparent);opacity:.35;animation:s-pulsa 3.8s ease-in-out infinite;pointer-events:none}
+.s-circ li:nth-child(2) .s-anel::before{animation-delay:-.9s}
+.s-circ li:nth-child(3) .s-anel::before{animation-delay:-1.9s}
+.s-circ li:nth-child(4) .s-anel::before{animation-delay:-2.8s}
+@keyframes s-pulsa{0%,100%{opacity:.25;transform:scale(.98)}50%{opacity:.9;transform:scale(1.04)}}
+.sala-prot .s-anel::before,.sala-crim .s-anel::before{animation-duration:5.6s}
+.sala-prot .s-anel::before,.sala-crim .s-anel::before{box-shadow:0 0 0 1px color-mix(in srgb,var(--acc) 45%,transparent),0 0 12px 1px color-mix(in srgb,var(--acc) 28%,transparent)}
+.s-av{animation:s-avpulsa 4.6s ease-in-out infinite}
+@keyframes s-avpulsa{0%,100%{box-shadow:0 10px 30px rgba(0,0,0,.55),0 0 18px color-mix(in srgb,var(--acc) 25%,transparent)}50%{box-shadow:0 10px 30px rgba(0,0,0,.55),0 0 34px color-mix(in srgb,var(--acc) 55%,transparent)}}
+.sala-prot .s-av,.sala-crim .s-av{animation-duration:6.5s}
+
+/* duas entradas da protetiva */
+.s-lado{display:grid;grid-template-columns:1fr 1fr;gap:.55rem;margin-top:1rem}
+.s-lado a{display:flex;flex-direction:column;justify-content:center;gap:.25rem;min-height:4.6rem;padding:.8rem .9rem;border-radius:16px;text-decoration:none;background:linear-gradient(160deg,rgba(255,255,255,.08),rgba(255,255,255,.03));box-shadow:inset 0 0 0 1px var(--line),0 8px 22px rgba(0,0,0,.3)}
+.s-lado b{font:700 1.06rem/1.2 var(--sans);color:#fff}
+.s-lado span{font-size:.9rem;line-height:1.3;color:var(--tx2)}
+
+/* cards com profundidade e paralaxe leve */
+.s-card{position:relative;overflow:hidden;transform:perspective(900px) rotateX(calc(var(--sy,0) * -3deg)) translateZ(0);box-shadow:inset 0 0 0 1px var(--line),0 14px 30px rgba(0,0,0,.35)}
+.s-card::before{content:"";position:absolute;inset:-12%;z-index:0;background:radial-gradient(60% 80% at calc(50% + var(--plx,0) * 30%) calc(20% + var(--ply,0) * 20%),color-mix(in srgb,var(--acc) 16%,transparent),transparent 70%);transform:translate3d(calc(var(--plx,0) * 6px),calc(var(--sy,0) * -10px),0);pointer-events:none}
+.s-card>*{position:relative;z-index:1}
+.s-card::after,.s-acao::after,.s-lado a::after{content:"";position:absolute;inset:0;border-radius:inherit;background:radial-gradient(circle 9rem at var(--tx,50%) var(--ty,50%),rgba(255,255,255,.22),transparent 65%);opacity:0;transition:opacity .35s ease;pointer-events:none}
+.s-card.tocado::after,.s-acao.tocado::after,.s-lado a.tocado::after{opacity:1;transition:opacity .05s}
+.s-acao,.s-lado a{position:relative;overflow:hidden}
+
+/* story cheio */
+.s-hist{background:#05060D;overflow:hidden}
+.s-hbg{position:absolute;inset:-4%;z-index:0;background-size:cover;background-position:50% 40%;filter:brightness(.55) saturate(1.05);transform:scale(1.08);transition:transform 1.2s var(--ease),filter .6s ease}
+.s-hist.vivo .s-hbg{transform:scale(1)}
+.s-hist::after{content:"";position:absolute;inset:0;z-index:0;background:linear-gradient(180deg,rgba(5,6,13,.82) 0%,rgba(5,6,13,.55) 22%,rgba(5,6,13,.72) 55%,rgba(5,6,13,.94) 100%);pointer-events:none}
+.s-hist.saindo .s-hbg{filter:brightness(.3) blur(6px);transform:scale(1.06)}
+.s-hb,.s-hh,.s-hc,.s-toque{position:relative;z-index:2}
+.s-hh p{font-size:1rem;text-shadow:0 1px 8px rgba(0,0,0,.8)}
+.s-hx{background:rgba(5,6,13,.55);box-shadow:inset 0 0 0 1px rgba(255,255,255,.2)}
+.s-hc{justify-content:center;gap:.9rem;padding:1rem 1.3rem 4.2rem;overflow-y:auto}
+.s-hc h2{font-size:clamp(1.9rem,8.2vw,2.7rem);line-height:1.1;text-shadow:0 2px 18px rgba(0,0,0,.7)}
+.s-hc p.t{font-size:1.22rem;line-height:1.5;color:#F4F1EA;text-shadow:0 1px 10px rgba(0,0,0,.7)}
+.s-hc .k{font-size:.86rem;color:var(--acc);text-shadow:0 1px 8px rgba(0,0,0,.8)}
+.s-hc.av{animation:s-zav .55s var(--ease) both}
+.s-hc.vt{animation:s-zvt .55s var(--ease) both}
+@keyframes s-zav{from{opacity:0;transform:scale(1.06);filter:blur(10px)}to{opacity:1;transform:none;filter:blur(0)}}
+@keyframes s-zvt{from{opacity:0;transform:scale(.94);filter:blur(10px)}to{opacity:1;transform:none;filter:blur(0)}}
+.s-quem{display:flex;align-items:center;gap:.7rem;align-self:flex-start}
+.s-quem img{width:2.9rem;height:2.9rem;border-radius:50%;object-fit:cover;box-shadow:0 0 0 2px var(--acc),0 0 16px color-mix(in srgb,var(--acc) 45%,transparent)}
+.s-quem span{display:flex;flex-direction:column;line-height:1.2}
+.s-quem b{font:700 1.02rem/1.2 var(--sans);color:#fff}
+.s-quem small{font:600 .86rem/1.3 var(--sans);color:rgba(244,241,234,.85)}
+.s-lei{display:grid;gap:.8rem;padding:1.1rem 1.1rem 1.2rem;border-radius:22px;background:linear-gradient(160deg,rgba(20,18,40,.86),rgba(8,8,18,.9));box-shadow:inset 0 0 0 1px color-mix(in srgb,var(--acc) 45%,transparent),0 18px 40px rgba(0,0,0,.45);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px)}
+.s-lei-topo{display:flex;flex-wrap:wrap;align-items:baseline;gap:.3rem .8rem;padding-bottom:.7rem;border-bottom:1px solid rgba(255,255,255,.14)}
+.s-lei-n{font:600 clamp(2.1rem,9.5vw,3rem)/1 var(--serif);color:var(--acc);letter-spacing:-.01em;animation:s-leiin .7s var(--ease) both}
+.s-lei-l{font:700 1.02rem/1.25 var(--sans);color:#fff;animation:s-leiin .7s .12s var(--ease) both}
+@keyframes s-leiin{from{opacity:0;transform:translateY(12px) scale(.92);filter:blur(4px)}to{opacity:1;transform:none;filter:none}}
+.s-lei p.t{text-shadow:none}
+.s-hc ol.s-pz{gap:.6rem;counter-reset:none}
+.s-hc ol.s-pz li{display:grid;grid-template-columns:2.5rem 1fr;gap:.8rem;align-items:start;padding:.85rem .95rem;border-radius:16px;background:linear-gradient(160deg,rgba(22,20,42,.88),rgba(8,8,18,.9));box-shadow:inset 0 0 0 1px rgba(255,255,255,.14),0 10px 26px rgba(0,0,0,.35);font-size:1.14rem;line-height:1.42;color:#F4F1EA;animation:s-passo .5s var(--ease) both;animation-delay:calc(var(--k,0) * .09s + .1s)}
+.s-hc ol.s-pz li b{display:grid;place-items:center;width:2.5rem;height:2.5rem;border-radius:50%;font:700 1.2rem/1 var(--sans);color:#120C02;background:linear-gradient(180deg,var(--bt1,#FFE0A6),var(--bt2,#E2A74E))}
+@keyframes s-passo{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+.s-fimbt{display:grid;gap:.6rem;margin-top:.4rem}
+.s-hc .s-fimbt .bt{min-height:3.6rem;font-size:1.12rem}
+.s-hc .bt-sec{background:rgba(10,10,22,.7);box-shadow:inset 0 0 0 1px rgba(255,255,255,.28)}
+.s-hc .s-fontes{color:rgba(244,241,234,.85)}
+.s-toque{position:absolute;left:0;right:0;bottom:calc(.9rem + env(safe-area-inset-bottom));z-index:2;margin:0;display:flex;justify-content:center;align-items:center;gap:.4rem;font:700 1rem/1 var(--sans);color:rgba(244,241,234,.92);pointer-events:none;text-shadow:0 1px 8px #000}
+.s-toque i{font-style:normal;font-size:1.4rem;animation:s-toque 1.8s ease-in-out infinite}
+@keyframes s-toque{50%{transform:translateX(5px);opacity:.6}}
+.s-toque[hidden]{display:none}
+
+/* atalho do aeroporto */
+.s-aero{position:fixed;right:.8rem;bottom:calc(4.6rem + env(safe-area-inset-bottom) + .7rem);z-index:29;display:inline-flex;align-items:center;gap:.5rem;min-height:2.9rem;padding:0 .95rem;border-radius:999px;text-decoration:none;font:700 .98rem/1 var(--sans);color:#FFF4D6;background:rgba(8,14,34,.86);box-shadow:inset 0 0 0 1px rgba(244,199,106,.55),0 10px 26px rgba(0,0,0,.45);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px)}
+.s-aero i{width:.62rem;height:.62rem;border-radius:50%;background:#F4C76A;box-shadow:0 0 10px 2px rgba(244,199,106,.6);animation:s-pulsa 3.8s ease-in-out infinite}
+body.s-hist-aberta .s-aero{display:none}
+
+@media (prefers-reduced-motion:reduce){.s-anel::before,.s-av,.s-aero i,.s-toque i,.s-lei-n,.s-lei-l,.s-hc ol.s-pz li,.s-hc.av,.s-hc.vt{animation:none!important}.s-card{transform:none}.s-card::before{transform:none}.s-hbg{transition:none}}
+@media (max-height:700px){.s-hc h2{font-size:clamp(1.6rem,7vw,2.1rem)}.s-hc p.t{font-size:1.12rem}.s-quem img{width:2.5rem;height:2.5rem}}
+.s-aero{position:sticky;top:auto;right:auto;bottom:calc(4.6rem + env(safe-area-inset-bottom) + .6rem);display:flex;width:max-content;margin:.9rem 1.25rem 0 auto;z-index:29}
+/* protetiva: as duas entradas cabem com os círculos acima da barra inferior */
+.sala-prot .s-capa{height:clamp(9.5rem,27svh,15rem)}
+.sala-prot .s-lado{margin-top:.8rem}
+.sala-prot .s-lado a{min-height:4.2rem;padding:.65rem .8rem}
+.sala-prot .s-circ{margin-top:1rem}
+
+
+/* ===== Ajustes 14/12 (parecer): hero curto, círculos diferentes dos cards, destaque do link direto ===== */
+@media (max-width:700px){
+ .s-capa{height:clamp(7.6rem,19svh,11rem)}
+ .sala-prot .s-capa{height:clamp(6.6rem,15svh,8.6rem)}
+ .s-perfil{margin-top:-2.6rem}
+ .s-av{width:4.9rem;height:4.9rem}
+ .s-perfil h1{font-size:clamp(1.55rem,6.6vw,1.9rem);line-height:1.08}
+ .s-bio{margin-top:.55rem;font-size:1.02rem;line-height:1.35}
+ .s-acoes{margin-top:.7rem;gap:.55rem}
+ .s-acao{min-height:3.5rem;padding:.55rem .75rem}
+ .s-acao b{font-size:1.02rem}
+ .s-acao span{font-size:.86rem}
+ .s-circ{margin-top:.75rem}
+ .sala-prot .s-lado{margin-top:.55rem}
+ .sala-prot .s-lado a{min-height:3.5rem;padding:.5rem .7rem}
+ .sala-prot .s-circ{margin-top:.6rem}
+ .s-agora{padding-top:1.1rem}
+ .s-aero{margin-top:.55rem;min-height:2.6rem}
+}
+/* círculos: se o último fica cortado, a borda direita desbota e mostra que dá para rolar */
+.s-circ{position:relative}
+.s-circ.s-rola::after{content:"";position:absolute;top:0;right:0;bottom:0;width:3.2rem;pointer-events:none;background:linear-gradient(90deg,rgba(5,6,14,0),rgba(5,6,14,.92) 78%)}
+.s-circ.s-rola::before{content:"›";position:absolute;right:.35rem;top:1.55rem;z-index:2;pointer-events:none;font:700 1.8rem/1 var(--sans);color:#fff;text-shadow:0 0 10px #000}
+.s-circ a.s-destacado .s-anel{box-shadow:0 0 0 3px #fff,0 0 0 7px var(--acc,#f4c76a),0 0 28px 6px var(--acc,#f4c76a)}
+.s-circ a.s-destacado b{color:#fff;text-decoration:underline;text-underline-offset:.25em}
+/* cards = artigo completo */
+.s-selo-card{display:flex;flex-wrap:wrap;gap:.35rem;margin-bottom:.45rem}
+.s-selo-card b,.s-selo-card span{font:700 .78rem/1 var(--sans);letter-spacing:.04em;text-transform:uppercase;padding:.32rem .5rem;border-radius:.4rem}
+.s-selo-card b{color:#0b0d18;background:#f4c76a}
+.s-selo-card span{color:#e8ecff;background:rgba(120,140,255,.16);box-shadow:inset 0 0 0 1px rgba(160,175,255,.35)}
+.s-card .s-cm[hidden]{display:none}
+/* story: vários artigos na tela da lei */
+.s-leis{display:grid;gap:.6rem;width:100%}
+.s-leis .s-lei{padding:.8rem .9rem}
+.s-leis .s-lei p.t{font-size:1.08rem;line-height:1.32}
+.s-lei-nome{margin:.2rem 0 0;font:700 1rem/1.2 var(--sans);letter-spacing:.06em;text-transform:uppercase;color:#f4c76a}
+.s-fimbt .bt{display:grid;gap:.15rem;justify-items:center;text-align:center}
+.s-fimbt .bt small{font-size:.92rem;font-weight:600;opacity:.9}
+/* quatro círculos cabem inteiros em 390 px; o aviso de rolagem só aparece se ainda sobrar corte */
+@media (max-width:430px){
+ .s-circ ul.wrap{width:100%;padding-inline:.55rem;gap:.4rem;justify-content:flex-start}
+ .s-circ li{flex:1 1 0;min-width:0;display:flex;justify-content:center}
+ .s-circ a{width:100%;max-width:5.4rem}
+ .s-circ a b{font-size:.92rem;line-height:1.15;text-align:center}
+ .sala-fam .s-circ ul.wrap{justify-content:flex-start}
+}

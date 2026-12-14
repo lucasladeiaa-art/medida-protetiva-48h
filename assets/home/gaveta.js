@@ -1,5 +1,5 @@
 /* Maleta e Triagem: gavetas da home. Carregadas só ao tocar no botão. Nada sai do aparelho. */
-var V='20261214b',d=document,w=window;
+var V='20261214d',d=document,w=window;
 var calmo=w.matchMedia&&w.matchMedia('(prefers-reduced-motion: reduce)').matches;
 function u(p){return new URL(p,import.meta.url).href}
 function art(s){return u('../../artigos/'+s+'.html')}
@@ -47,7 +47,7 @@ var PASSO={
     'Antes de sair de casa ou assinar qualquer acordo, entenda o que muda com a guarda e com o imóvel.',
     'Pensão se paga por transferência identificada. Guarde cada comprovante.',
     'Combine a convivência por escrito, em mensagens respeitosas: elas mostram quem facilita e quem impede.',
-    'O divórcio em cartório só é possível quando há consenso e não há nascituro nem filhos incapazes (Código de Processo Civil, art. 733).'
+    'O divórcio em cartório exige consenso e advogado. Também é possível quando há filhos menores ou incapazes, desde que a guarda, a convivência e os alimentos deles já tenham sido resolvidos na Justiça (Resolução CNJ nº 571/2024).'
    ],[['sair-de-casa-antes-do-divorcio-abandono-de-lar','Sair de casa antes do divórcio é abandono de lar?'],['convivencia-com-o-filho-como-exigir','Não me deixam ver meu filho. Como exigir a convivência?']]]],
   fontes:['cpc']},
  ter:{

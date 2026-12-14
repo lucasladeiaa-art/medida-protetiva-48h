@@ -1,7 +1,7 @@
 /* Salas da Rede: ferramentas de prova por área. Tudo roda no aparelho; nenhum arquivo é enviado. */
 var reduz=window.matchMedia&&matchMedia("(prefers-reduced-motion: reduce)").matches;
 var d=document,w=window;
-var GV=null;function gv(){if(!GV)GV=import(new URL('/assets/home/gaveta.js?v=20261214b',location.href).href).catch(function(e){GV=null;throw e});return GV}
+var GV=null;function gv(){if(!GV)GV=import(new URL('/assets/home/gaveta.js?v=20261214d',location.href).href).catch(function(e){GV=null;throw e});return GV}
 function esc(s){return String(s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
 function dois(n){return String(n).padStart(2,'0')}
 function dataBR(dt){return dois(dt.getDate())+'/'+dois(dt.getMonth()+1)+'/'+dt.getFullYear()+' '+dois(dt.getHours())+':'+dois(dt.getMinutes())}
@@ -96,35 +96,108 @@ else[].forEach.call(d.querySelectorAll('.revela'),function(n){n.classList.add('v
 /* Botão do topo: um toque abre a escolha de arquivos (prints e fotos viram PDF). */
 [].forEach.call(d.querySelectorAll('[data-abre-arquivos]'),function(b){b.addEventListener('click',function(e){var inp=d.getElementById('gv-img');if(!inp)return;e.preventDefault();var det=inp.closest('details');if(det&&!det.open){det.open=true}
  try{inp.click()}catch(x){}var alvo=det||inp;setTimeout(function(){alvo.scrollIntoView({block:'start',behavior:'smooth'})},250)})});
-/* Círculos de urgência: sequência curta em tela cheia. */
+/* Círculos de urgência: sequência curta em tela cheia, com a cena da área ao fundo. Cada sequência tem link direto: #slug ou ?s=slug (os parâmetros UTM são preservados). */
 var HJ=d.getElementById('historias'),HS=[];try{HS=HJ?JSON.parse(HJ.textContent):[]}catch(e){HS=[]}
 var VK='rp-sala-vistos',vistos=[];try{vistos=JSON.parse(localStorage.getItem(VK)||'[]')}catch(e){}
 function marca(id){if(vistos.indexOf(id)<0){vistos.push(id);try{localStorage.setItem(VK,JSON.stringify(vistos))}catch(e){}}}
 var area=(d.body.className.match(/sala-(\w+)/)||[])[1]||'';
-[].forEach.call(d.querySelectorAll('[data-hist]'),function(b){var id=area+b.dataset.hist;if(vistos.indexOf(id)>=0)b.classList.add('visto');b.addEventListener('click',function(){abreHist(+b.dataset.hist,b)})});
-function abreHist(n,origem){var h=HS[n];if(!h)return;var i=0,tm=0,volta=origem,ov=d.createElement('div');ov.className='s-hist';ov.setAttribute('role','dialog');ov.setAttribute('aria-modal','true');ov.setAttribute('aria-label',h.r);
- ov.innerHTML='<div class="s-hb">'+h.s.map(function(){return '<i><b></b></i>'}).join('')+'</div><div class="s-hh"><p>'+esc(h.r)+'</p><button class="s-hx" type="button" aria-label="Fechar">✕</button></div><button class="s-hn ant" type="button" aria-label="Anterior"></button><button class="s-hn prox" type="button" aria-label="Próximo"></button><div class="s-hc" aria-live="polite"></div>';
- d.body.appendChild(ov);d.documentElement.style.overflow='hidden';requestAnimationFrame(function(){ov.classList.add('vivo')});
- var c=ov.querySelector('.s-hc'),bars=[].slice.call(ov.querySelectorAll('.s-hb i'));
+var CENA={prot:'prot2',crim:'crim2',fam:'fam',ter:'term'}[area]||area;
+var ABERTO=null;
+function vibra(ms){try{if(navigator.vibrate&&!reduz)navigator.vibrate(ms||10)}catch(e){}}
+function slugDe(t){return String(t).toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'')}
+HS.forEach(function(h){if(!h.id)h.id=slugDe(h.r)});
+function achaHist(s){if(!s)return -1;s=slugDe(s);for(var k=0;k<HS.length;k++){if(HS[k].id===s)return k}return -1}
+function pedido(){var q='';try{q=new URLSearchParams(location.search).get('s')||''}catch(e){}if(!q&&location.hash.length>1){try{q=decodeURIComponent(location.hash.slice(1))}catch(e){q=location.hash.slice(1)}}return q}
+function comOrigem(href,tipo,slug){try{var u=new URL(href,location.href);if(u.origin!==location.origin&&u.hostname!=='consumidor.lucasladeia.com.br')return href;var atual=new URLSearchParams(location.search);atual.forEach(function(v,k){if(/^utm_/i.test(k)&&!u.searchParams.has(k))u.searchParams.set(k,v)});u.searchParams.set('o',(area||'rede')+'-'+tipo+(slug?'-'+slug:''));if(u.origin===location.origin)return u.pathname+u.search+u.hash;return u.href}catch(e){return href}}
+function linkDireto(id){return location.pathname+location.search+'#'+id}
+[].forEach.call(d.querySelectorAll('[data-hist]'),function(b){var n=+b.dataset.hist,h=HS[n];if(!h)return;var id=area+n;if(vistos.indexOf(id)>=0)b.classList.add('visto');
+ var a=d.createElement('a');a.href=location.pathname+(location.search?location.search+'&':'?')+'o='+area+'-circulo-'+h.id+'#'+h.id;a.dataset.o=area+'-circulo-'+h.id;a.className=b.className;for(var k=0;k<b.attributes.length;k++){var at=b.attributes[k];if(at.name!=='class')a.setAttribute(at.name,at.value)}while(b.firstChild)a.appendChild(b.firstChild);b.parentNode.replaceChild(a,b);
+ a.addEventListener('click',function(e){if(e.metaKey||e.ctrlKey||e.shiftKey||e.altKey)return;e.preventDefault();vibra(10);abreHist(n,a,true)})});
+var aero=d.querySelector('[data-aeroporto]');if(aero)aero.addEventListener('click',function(e){if(e.metaKey||e.ctrlKey)return;var n=achaHist('voo-atrasado');if(n<0)return;e.preventDefault();vibra(10);abreHist(n,aero,true)});
+[].forEach.call(d.querySelectorAll('.s-lado a[href*="#"]'),function(a){a.addEventListener('click',function(e){if(e.metaKey||e.ctrlKey)return;var n=achaHist(a.getAttribute('href').split('#')[1]);if(n<0)return;e.preventDefault();vibra(10);var b=d.querySelector('.s-circ a[data-hist="'+n+'"]');abreHist(n,b||a,true)})});
+
+function leiInfo(p,f){var arts=[],re=/\barts?\.\s*(\d[\d\.]*[º°]?(?:-[A-Z])?)/g,m;while((m=re.exec(p))){var extra=p.slice(m.index+m[0].length).match(/^(,\s*(?:[IVXLC]+|§\s*\d+º?|inciso\s+[IVXLC]+))+/);arts.push(m[0]+(extra?extra[0]:''))}
+ var nomes=((f||[]).map(function(x){return x[0]}).join(' ')+' '+p),lei='';
+ if(/Maria da Penha|11\.340/.test(nomes))lei='Lei Maria da Penha';
+ else if(/Constitui/.test(nomes)&&/Processo Penal/.test(nomes))lei='Constituição Federal e Código de Processo Penal';
+ else if(/Processo Penal/.test(nomes))lei='Código de Processo Penal';
+ else if(/ANAC/.test(nomes))lei='Resolução ANAC nº 400/2016';
+ else if(/C[óo]digo Civil/.test(nomes))lei='Código Civil';
+ else if(f&&f.length)lei=f[0][0];
+ return {arts:arts,lei:lei}}
+function quem(){return '<div class="s-quem"><img src="/assets/sala/av-'+area+'.webp" width="44" height="44" alt=""><span><b>Lucas Brito Ladeia</b><small>Advogado · OAB/MA 16.091</small></span></div>'}
+
+function abreHist(n,origem,mudaUrl){if(ABERTO)ABERTO(true);var h=HS[n];if(!h)return;var i=0,tm=0,volta=origem,antes=location.href,ov=d.createElement('div');ov.className='s-hist';ov.setAttribute('role','dialog');ov.setAttribute('aria-modal','true');ov.setAttribute('aria-label',h.r);
+ ov.innerHTML='<div class="s-hbg" aria-hidden="true" style="background-image:url(/img/cenas/'+CENA+'-v.webp)"></div><div class="s-hb">'+h.s.map(function(){return '<i><b></b></i>'}).join('')+'</div><div class="s-hh"><p>'+esc(h.r)+'</p><button class="s-hx" type="button" aria-label="Fechar">✕</button></div><button class="s-hn ant" type="button" aria-label="Anterior"></button><button class="s-hn prox" type="button" aria-label="Próximo"></button><div class="s-hc" aria-live="polite"></div><p class="s-toque" aria-hidden="true"><span>Toque para avançar</span><i>›</i></p>';
+ d.body.appendChild(ov);d.body.classList.add('s-hist-aberta');d.documentElement.style.overflow='hidden';requestAnimationFrame(function(){ov.classList.add('vivo')});
+ if(mudaUrl){try{history.replaceState(history.state,'',linkDireto(h.id))}catch(e){}}
+ var c=ov.querySelector('.s-hc'),bars=[].slice.call(ov.querySelectorAll('.s-hb i')),dica=ov.querySelector('.s-toque');
  function fonte(f){return f&&f.length?'<p class="s-fontes">Fonte: '+f.map(function(x){return '<a href="'+x[1]+'" target="_blank" rel="noopener">'+esc(x[0])+'</a>'}).join(' · ')+'</p>':''}
- function mostra(){clearTimeout(tm);var s=h.s[i],x='<p class="k">'+esc(s.k)+'</p>';
+ function mostra(dir){clearTimeout(tm);var s=h.s[i],x='';
+  if(i===0&&!s.fim)x+=quem();
+  x+='<p class="k">'+esc(s.k)+'</p>';
   if(s.q)x+='<h2>'+esc(s.q)+'</h2>';
-  if(s.p)x+='<p class="t">'+esc(s.p)+'</p>';
-  if(s.l)x+='<ol>'+s.l.map(function(t){return '<li>'+esc(t)+'</li>'}).join('')+'</ol>';
+  if(s.lei&&s.lei.length){x+='<div class="s-leis">'+s.lei.map(function(t){var L=leiInfo(t,s.f);return '<div class="s-lei"><div class="s-lei-topo">'+(L.arts.length?'<b class="s-lei-n">'+L.arts.map(esc).join(' · ')+'</b>':'')+'</div><p class="t">'+esc(t)+'</p></div>'}).join('')+'</div>';var LF=leiInfo(s.lei.join(' '),s.f);if(LF.lei)x+='<p class="s-lei-nome">'+esc(LF.lei)+'</p>'}
+  else if(s.p&&s.k==='O que diz a lei'){var L=leiInfo(s.p,s.f);
+   x+='<div class="s-lei"><div class="s-lei-topo">'+(L.arts.length?'<b class="s-lei-n">'+L.arts.map(esc).join(' · ')+'</b>':'')+(L.lei?'<span class="s-lei-l">'+esc(L.lei)+'</span>':'')+'</div><p class="t">'+esc(s.p)+'</p></div>'}
+  else if(s.p)x+='<p class="t">'+esc(s.p)+'</p>';
+  if(s.l)x+='<ol class="s-pz">'+s.l.map(function(t,k){return '<li style="--k:'+k+'"><b>'+(k+1)+'</b><span>'+esc(t)+'</span></li>'}).join('')+'</ol>';
   if(s.tel)x+='<div class="s-tel"><a href="tel:190">Ligar 190</a><a href="tel:180">Ligar 180</a></div>';
   if(s.f)x+=fonte(s.f);
-  if(s.fim)x+='<h2>'+esc(s.t)+'</h2><a class="bt bt-pri" href="'+s.href+'">Ler o texto completo</a><button type="button" class="bt bt-sec" data-h-falar>Entender o meu caso</button><a class="bt bt-sec" href="#provas" data-h-provas>Organizar minhas provas</a>';
-  c.innerHTML=x;c.style.animation='none';void c.offsetWidth;c.style.animation='';
+  if(s.fim)x+='<h2>'+esc(s.t)+'</h2><div class="s-fimbt"><a class="bt bt-pri" href="/#provas" data-h-provas><b>Organizar minhas provas</b><small>Prints de WhatsApp, fotos e vídeos</small></a><a class="bt bt-sec" href="'+comOrigem(s.href,'story',h.id)+'">Ler o artigo completo</a></div>';
+  c.innerHTML=x;c.classList.remove('av','vt');void c.offsetWidth;if(dir)c.classList.add(dir<0?'vt':'av');
+  dica.hidden=!!s.fim;
   bars.forEach(function(b,k){b.className=k<i?'on':(k===i&&!s.fim&&!reduz?'agora':(k===i?'on':''))});
-  if(!s.fim&&!reduz)tm=setTimeout(prox,7000);
+  if(!s.fim&&!reduz)tm=setTimeout(function(){prox()},9000);
   var hf=c.querySelector('[data-h-falar]');if(hf)hf.addEventListener('click',function(){fecha();gv().then(function(m){m.triagem()}).catch(function(){location.href='/#contato'})});
   var hp=c.querySelector('[data-h-provas]');if(hp)hp.addEventListener('click',function(){fecha()});
-  if(s.fim)marca(area+n),origem&&origem.classList.add('visto')}
- function prox(){if(i<h.s.length-1){i++;mostra()}}
- function ant(){if(i>0){i--;mostra()}}
- function fecha(){clearTimeout(tm);d.removeEventListener('keydown',tecla);ov.classList.remove('vivo');d.documentElement.style.overflow='';setTimeout(function(){ov.remove();if(volta)volta.focus({preventScroll:true})},220)}
+  if(s.fim)marca(area+n),volta&&volta.classList&&volta.classList.add('visto')}
+ function prox(){if(i<h.s.length-1){i++;mostra(1)}}
+ function ant(){if(i>0){i--;mostra(-1)}}
+ function voltaUrl(){if(!mudaUrl)return;try{history.replaceState(history.state,'',antes.replace(location.origin,''))}catch(e){}}
+ function fecha(semUrl){clearTimeout(tm);d.removeEventListener('keydown',tecla);w.removeEventListener('popstate',voltou);ov.classList.remove('vivo');ov.classList.add('saindo');d.body.classList.remove('s-hist-aberta');d.documentElement.style.overflow='';ABERTO=null;if(!semUrl)voltaUrl();setTimeout(function(){ov.remove();if(volta&&volta.focus)volta.focus({preventScroll:true})},reduz?0:260)}
+ function voltou(){fecha(true)}
  function tecla(e){if(e.key==='Escape')fecha();else if(e.key==='ArrowRight')prox();else if(e.key==='ArrowLeft')ant()}
- d.addEventListener('keydown',tecla);ov.querySelector('.s-hx').addEventListener('click',fecha);ov.querySelector('.s-hn.prox').addEventListener('click',prox);ov.querySelector('.s-hn.ant').addEventListener('click',ant);
+ ABERTO=fecha;
+ d.addEventListener('keydown',tecla);w.addEventListener('popstate',voltou);ov.querySelector('.s-hx').addEventListener('click',function(){fecha()});ov.querySelector('.s-hn.prox').addEventListener('click',function(){vibra(8);prox()});ov.querySelector('.s-hn.ant').addEventListener('click',function(){vibra(8);ant()});
  var x0=null;ov.addEventListener('touchstart',function(e){x0=e.touches[0].clientY},{passive:true});ov.addEventListener('touchend',function(e){if(x0!=null&&e.changedTouches[0].clientY-x0>90)fecha();x0=null},{passive:true});
  mostra();ov.querySelector('.s-hx').focus({preventScroll:true})}
+function destaca(n){[].forEach.call(d.querySelectorAll('.s-circ a'),function(a){a.classList.remove('s-destacado');a.removeAttribute('aria-current')});var b=d.querySelector('.s-circ a[data-hist="'+n+'"]');if(!b)return;b.classList.add('s-destacado');b.setAttribute('aria-current','true');try{b.scrollIntoView({inline:'center',block:'nearest',behavior:reduz?'auto':'smooth'})}catch(e){}}
+var SO_DESTACA=false;try{SO_DESTACA=!!new URLSearchParams(location.search).get('s')&&location.hash.length<2}catch(e){}
+function abrePedido(){var n=achaHist(pedido());if(n<0)return;destaca(n);if(SO_DESTACA){SO_DESTACA=false;return}var b=d.querySelector('.s-circ a[data-hist="'+n+'"]');abreHist(n,b,false)}
+abrePedido();
+(function(){var c=d.querySelector('.s-circ');if(!c)return;function cue(){var mais=c.scrollWidth-c.clientWidth-c.scrollLeft>6;c.classList.toggle('s-rola',mais)}c.addEventListener('scroll',cue,{passive:true});w.addEventListener('resize',cue);if(d.fonts&&d.fonts.ready)d.fonts.ready.then(cue);cue()})();
+/* Origem do toque: cada círculo, botão e card leva sala + tipo + situação, sem apagar UTM. */
+(function(){
+ function marcaLinks(){
+  [].forEach.call(d.querySelectorAll('.s-acoes a,.s-lado a,.s-aero'),function(a){var tipo=a.matches('.s-aero')?'atalho':(a.matches('.s-lado a')?'entrada':'botao');var slug=a.matches('.s-lado a,.s-aero')?slugDe((a.getAttribute('href').split('#')[1]||a.textContent)):'';a.href=comOrigem(a.getAttribute('href'),tipo,slug)});
+  [].forEach.call(d.querySelectorAll('a.s-card'),function(a){var slug=slugDe((a.getAttribute('href').split('/').pop()||'').replace(/\.html$/,''));a.href=comOrigem(a.getAttribute('href'),'card',slug)})}
+ marcaLinks();
+})();
+/* Selos dos cards: artigo completo, diferente do círculo de urgência. */
+(function(){
+ var LEI={prot:'Lei Maria da Penha',crim:'Processo penal',fam:'Família',ter:'Consumidor'};
+ [].forEach.call(d.querySelectorAll('a.s-card'),function(a){
+  if(a.querySelector('.s-selo-card'))return;
+  var meta=a.querySelector('.s-cm'),selo=d.createElement('span');selo.className='s-selo-card';
+  var dt=a.getAttribute('data-data');selo.innerHTML='<b>Artigo completo</b><span>'+(LEI[area]||'Artigo')+'</span>'+(dt?'<span>'+esc(dt)+'</span>':'')+(meta?'<span>'+esc(meta.textContent)+'</span>':'');
+  a.insertBefore(selo,a.firstChild);if(meta)meta.hidden=true});
+})();
+w.addEventListener('hashchange',function(){if(!ABERTO)abrePedido()});
 
+/* Vida e profundidade: brilho que acompanha o toque, microvibração e paralaxe leve. */
+(function(){
+ var alvos='.s-card,.s-acao,.s-anel,.destaque,.porta';
+ d.addEventListener('pointerdown',function(e){var t=e.target.closest&&e.target.closest(alvos);if(!t)return;var r=t.getBoundingClientRect();t.style.setProperty('--tx',Math.round(e.clientX-r.left)+'px');t.style.setProperty('--ty',Math.round(e.clientY-r.top)+'px');t.classList.add('tocado');if(!t.closest('.s-circ'))vibra(9)},{passive:true});
+ ['pointerup','pointercancel','pointerleave'].forEach(function(ev){d.addEventListener(ev,function(e){[].forEach.call(d.querySelectorAll('.tocado'),function(t){if(ev!=='pointerleave'||t===e.target||t.contains(e.target))t.classList.remove('tocado')})},{passive:true})});
+ if(reduz)return;
+ var raiz=d.documentElement,px=0,py=0,raf=0;
+ function aplica(){raf=0;raiz.style.setProperty('--plx',px.toFixed(3));raiz.style.setProperty('--ply',py.toFixed(3))}
+ function agenda(){if(!raf)raf=requestAnimationFrame(aplica)}
+ var teveOrient=false;
+ w.addEventListener('deviceorientation',function(e){if(e.gamma==null)return;teveOrient=true;px=Math.max(-1,Math.min(1,e.gamma/25));py=Math.max(-1,Math.min(1,((e.beta||45)-45)/25));agenda()},{passive:true});
+ w.addEventListener('pointermove',function(e){if(teveOrient)return;px=(e.clientX/w.innerWidth-.5)*2;py=(e.clientY/w.innerHeight-.5)*2;agenda()},{passive:true});
+ var els=[].slice.call(d.querySelectorAll('.s-card,.destaque'));
+ function rolagem(){var vh=w.innerHeight;els.forEach(function(el){var r=el.getBoundingClientRect();if(r.bottom<0||r.top>vh)return;var k=((r.top+r.height/2)-vh/2)/vh;el.style.setProperty('--sy',k.toFixed(3))})}
+ w.addEventListener('scroll',function(){requestAnimationFrame(rolagem)},{passive:true});rolagem();
+})();
